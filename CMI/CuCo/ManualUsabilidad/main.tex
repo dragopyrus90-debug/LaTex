@@ -15,6 +15,7 @@
 \usepackage{hyperref} %% hipervínculos
 \usepackage{textcomp} %% para usar ' 
 \usepackage{array}
+\usepackage[scaled]{helvet} %% letra tipo helvetica 
 %\usepackage{ragged2e} %justificación
 \usepackage[dvipsnames]{xcolor} %color 
 \usepackage{longtable} %% tablas largas
@@ -57,7 +58,8 @@
     {\Large\bfseries\color{alldatum} #1}
   \end{center}
 }
-
+%% ------------ tipo de letra
+\renewcommand{\familydefault}{\sfdefault}
 
 \begin{document}
 %% --------- INICIO --- Redefinir color de secciones y niveles----%%
@@ -70,6 +72,7 @@
 \titleformat{\subsection}
 {\normalfont\large\bfseries\raggedright\color{alldatum}}
 {\thesubsection}{1em}{}
+
 
 % Sub subsección
 \titleformat{\subsubsection}
@@ -97,10 +100,13 @@
 %\setcounter{page}{1}
 
 %% ############ Recorrido de Perspectiva
-\input{RecorridoPerspectiva/RecorridoPerspectiva.tex}
+%%\input{RecorridoPerspectiva/RecorridoPerspectiva.tex}
 
 %% Nivel PUC
-\input{NivelPUC/NivelPUC.tex}
+%%\input{NivelPUC/NivelPUC.tex}
+
+%% Nivel sociedad
+\input{NivelSociedad/NivelSociedad.tex}
 
 
 %% ### CONTRAPORTADA
