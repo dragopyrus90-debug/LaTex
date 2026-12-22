@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.19)  16 DEC 2026 15:01
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.19)  22 DEC 2026 14:27
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -642,7 +642,7 @@ Package hyperref Info: Link coloring OFF on input line 64.
 \openout4 = `main.out'.
 
  (Portada.tex
-<ImagenesFormato/image1.jpg, id=18, 614.295pt x 794.97pt>
+<ImagenesFormato/image1.jpg, id=26, 614.295pt x 794.97pt>
 File: ImagenesFormato/image1.jpg Graphic file (type jpg)
 <use ImagenesFormato/image1.jpg>
 Package pdftex.def Info: ImagenesFormato/image1.jpg  used on input line 56.
@@ -666,18 +666,18 @@ pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has b
                    \relax 
 l.12 \newpage
              
-<ImagenesFormato/fondo.jpg, id=25, 614.295pt x 794.97pt>
+<ImagenesFormato/fondo.jpg, id=33, 614.295pt x 794.97pt>
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
 Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 12.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
  [1 <./ImagenesFormato/fondo.jpg>]) (CMI_TITULO.tex
-<CMI/CMILogo.png, id=30, 291.33844pt x 97.86563pt>
+<CMI/CMILogo.png, id=38, 291.33844pt x 97.86563pt>
 File: CMI/CMILogo.png Graphic file (type png)
 <use CMI/CMILogo.png>
 Package pdftex.def Info: CMI/CMILogo.png  used on input line 6.
 (pdftex.def)             Requested size: 344.005pt x 115.56703pt.
-<CMI/CMILetras.png, id=31, 486.31688pt x 131.74219pt>
+<CMI/CMILetras.png, id=39, 486.31688pt x 131.74219pt>
 File: CMI/CMILetras.png Graphic file (type png)
 <use CMI/CMILetras.png>
 Package pdftex.def Info: CMI/CMILetras.png  used on input line 11.
@@ -701,297 +701,584 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 \tf@toc=\write5
 \openout5 = `main.toc'.
 
- (NivelSociedad/NivelSociedad.tex (NivelSociedad/Ampliacion/Ampliacion.tex
+ (CargaMasiva/CargaMasiva.tex (CargaMasiva/NivelPuc/preCargaPUC.tex
 LaTeX Font Info:    Font shape `T1/phv/m/n' will be
 (Font)              scaled to size 11.39996pt on input line 1.
 LaTeX Font Info:    Font shape `T1/phv/b/n' will be
 (Font)              scaled to size 11.39996pt on input line 1.
-<NivelSociedad/Ampliacion/ImgAmpliacion/1.png, id=41, 626.84187pt x 289.58188pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/1.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/1.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/1.png  used on input line 9.
-(pdftex.def)             Requested size: 324.0049pt x 149.68645pt.
-<NivelSociedad/Ampliacion/ImgAmpliacion/2.png, id=42, 638.88687pt x 336.25626pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/2.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/2.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/2.png  used on input line 17.
-(pdftex.def)             Requested size: 324.0049pt x 170.52895pt.
-<NivelSociedad/Ampliacion/ImgAmpliacion/3.png, id=43, 615.80063pt x 285.065pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/3.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/3.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/3.png  used on input line 25.
-(pdftex.def)             Requested size: 324.0049pt x 149.99194pt.
+Package microtype Info: Loading generic protrusion settings for font family
+(microtype)             `cmtt' (encoding: T1).
+(microtype)             For optimal results, create family-specific settings.
+(microtype)             See the microtype manual for details.
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/1.png, id=52, 724.7075pt x 312.16624pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/1.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/1.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/1.png  used on input line 11.
+(pdftex.def)             Requested size: 324.0049pt x 139.56372pt.
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/2.png, id=53, 628.3475pt x 350.81062pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/2.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/2.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/2.png  used on input line 20.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 30.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 25.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [3 <./NivelSociedad/Ampliacion/ImgAmpliacion/1.png> <./NivelSociedad/Ampliacion/ImgAmpliacion/2.png>]
-<NivelSociedad/Ampliacion/ImgAmpliacion/4.png, id=52, 637.38126pt x 304.13625pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/4.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/4.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/4.png  used on input line 33.
-(pdftex.def)             Requested size: 324.0049pt x 154.60158pt.
-<NivelSociedad/Ampliacion/ImgAmpliacion/5.png, id=53, 594.72188pt x 283.55937pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/5.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/5.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/5.png  used on input line 41.
-(pdftex.def)             Requested size: 324.0049pt x 154.4827pt.
-<NivelSociedad/Ampliacion/ImgAmpliacion/6.png, id=54, 581.67313pt x 285.065pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/6.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/6.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/6.png  used on input line 53.
-(pdftex.def)             Requested size: 324.0049pt x 158.79146pt.
+ [3 <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/1.png>]
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/3.png, id=61, 632.3625pt x 350.81062pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/3.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/3.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/3.png  used on input line 29.
+(pdftex.def)             Requested size: 324.0049pt x 179.7461pt.
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/4.png, id=62, 627.84563pt x 325.215pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/4.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/4.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/4.png  used on input line 46.
+(pdftex.def)             Requested size: 324.0049pt x 167.82751pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 58.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 51.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [4 <./NivelSociedad/Ampliacion/ImgAmpliacion/3.png> <./NivelSociedad/Ampliacion/ImgAmpliacion/4.png> <./NivelSociedad/Ampliacion/ImgAmpliacion/5.png>]
-<NivelSociedad/Ampliacion/ImgAmpliacion/7.png, id=65, 613.29124pt x 301.62688pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/7.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/7.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/7.png  used on input line 62.
-(pdftex.def)             Requested size: 324.0049pt x 159.3506pt.
-<NivelSociedad/Ampliacion/ImgAmpliacion/8.png, id=66, 611.78563pt x 312.16624pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/8.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/8.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/8.png  used on input line 72.
-(pdftex.def)             Requested size: 324.0049pt x 165.32347pt.
+ [4 <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/2.png> <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/3.png>]
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/5.png, id=71, 620.81938pt x 350.81062pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/5.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/5.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/5.png  used on input line 55.
+(pdftex.def)             Requested size: 324.0049pt x 183.08632pt.
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/6.png, id=72, 629.85312pt x 352.81813pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/6.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/6.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/6.png  used on input line 69.
+(pdftex.def)             Requested size: 324.0049pt x 181.4961pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 77.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 74.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [5 <./NivelSociedad/Ampliacion/ImgAmpliacion/6.png> <./NivelSociedad/Ampliacion/ImgAmpliacion/7.png>]
-<NivelSociedad/Ampliacion/ImgAmpliacion/9.png, id=75, 622.325pt x 271.51437pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/9.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/9.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/9.png  used on input line 81.
-(pdftex.def)             Requested size: 324.0049pt x 141.36227pt.
-<NivelSociedad/Ampliacion/ImgAmpliacion/10.png, id=76, 541.02126pt x 265.49188pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/10.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/10.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/10.png  used on input line 90.
-(pdftex.def)             Requested size: 324.0049pt x 159.00063pt.
-<NivelSociedad/Ampliacion/ImgAmpliacion/11.png, id=77, 409.53pt x 250.43562pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/11.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/11.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/11.png  used on input line 99.
-(pdftex.def)             Requested size: 324.0049pt x 198.14766pt.
+ [5 <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/4.png> <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/5.png>]
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/7.png, id=81, 629.35126pt x 354.32375pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/7.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/7.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/7.png  used on input line 78.
+(pdftex.def)             Requested size: 324.0049pt x 182.41118pt.
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/8.png, id=82, 631.35875pt x 346.79562pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/8.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/8.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/8.png  used on input line 87.
+(pdftex.def)             Requested size: 324.0049pt x 177.97467pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 104.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 92.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [6 <./NivelSociedad/Ampliacion/ImgAmpliacion/8.png> <./NivelSociedad/Ampliacion/ImgAmpliacion/9.png> <./NivelSociedad/Ampliacion/ImgAmpliacion/10.png>]
-<NivelSociedad/Ampliacion/ImgAmpliacion/12.png, id=89, 598.235pt x 268.50313pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/12.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/12.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/12.png  used on input line 108.
-(pdftex.def)             Requested size: 324.0049pt x 145.4238pt.
-<NivelSociedad/Ampliacion/ImgAmpliacion/13.png, id=90, 509.40312pt x 257.46187pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/13.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/13.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/13.png  used on input line 119.
-(pdftex.def)             Requested size: 324.0049pt x 163.76538pt.
+ [6 <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/6.png> <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/7.png>]
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/9.png, id=92, 629.35126pt x 352.81813pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/9.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/9.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/9.png  used on input line 96.
+(pdftex.def)             Requested size: 324.0049pt x 181.63606pt.
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/10.png, id=93, 629.85312pt x 351.3125pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/10.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/10.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/10.png  used on input line 105.
+(pdftex.def)             Requested size: 324.0049pt x 180.72156pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 124.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 110.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [7 <./NivelSociedad/Ampliacion/ImgAmpliacion/11.png> <./NivelSociedad/Ampliacion/ImgAmpliacion/12.png>]
-<NivelSociedad/Ampliacion/ImgAmpliacion/14.png, id=99, 541.02126pt x 295.1025pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/14.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/14.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/14.png  used on input line 128.
-(pdftex.def)             Requested size: 324.0049pt x 176.73415pt.
-<NivelSociedad/Ampliacion/ImgAmpliacion/15.png, id=100, 553.06625pt x 297.11pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/15.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/15.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/15.png  used on input line 137.
-(pdftex.def)             Requested size: 324.0049pt x 174.05573pt.
+ [7 <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/8.png> <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/9.png>]
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/11.png, id=102, 632.86438pt x 352.81813pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/11.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/11.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/11.png  used on input line 114.
+(pdftex.def)             Requested size: 324.0049pt x 180.63472pt.
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/12.png, id=103, 629.85312pt x 354.32375pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/12.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/12.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/12.png  used on input line 123.
+(pdftex.def)             Requested size: 324.0049pt x 182.27061pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 142.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 128.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [8 <./NivelSociedad/Ampliacion/ImgAmpliacion/13.png> <./NivelSociedad/Ampliacion/ImgAmpliacion/14.png>]
-<NivelSociedad/Ampliacion/ImgAmpliacion/16.png, id=109, 647.92062pt x 368.87813pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/16.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/16.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/16.png  used on input line 146.
-(pdftex.def)             Requested size: 324.0049pt x 184.46674pt.
-<NivelSociedad/Ampliacion/ImgAmpliacion/17.png, id=110, 617.80812pt x 330.23375pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/17.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/17.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/17.png  used on input line 155.
-(pdftex.def)             Requested size: 324.0049pt x 173.1939pt.
+ [8 <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/10.png> <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/11.png>]
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/13.png, id=112, 626.34pt x 352.31625pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/13.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/13.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/13.png  used on input line 132.
+(pdftex.def)             Requested size: 324.0049pt x 182.25934pt.
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/14.png, id=113, 629.85312pt x 352.81813pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/14.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/14.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/14.png  used on input line 141.
+(pdftex.def)             Requested size: 324.0049pt x 181.4961pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 160.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 147.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [9 <./NivelSociedad/Ampliacion/ImgAmpliacion/15.png> <./NivelSociedad/Ampliacion/ImgAmpliacion/16.png>]
-<NivelSociedad/Ampliacion/ImgAmpliacion/18.png, id=119, 569.62813pt x 340.77313pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/18.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/18.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/18.png  used on input line 164.
-(pdftex.def)             Requested size: 324.0049pt x 193.83191pt.
-<NivelSociedad/Ampliacion/ImgAmpliacion/19.png, id=120, 579.66562pt x 335.75438pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/19.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/19.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/19.png  used on input line 173.
-(pdftex.def)             Requested size: 324.0049pt x 187.67279pt.
+ [9 <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/12.png> <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/13.png>]
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/15.png, id=122, 629.35126pt x 347.79938pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/15.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/15.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/15.png  used on input line 151.
+(pdftex.def)             Requested size: 324.0049pt x 179.05234pt.
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/16.png, id=123, 634.37pt x 309.155pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/16.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/16.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/16.png  used on input line 160.
+(pdftex.def)             Requested size: 324.0049pt x 157.90282pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 178.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 165.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [10 <./NivelSociedad/Ampliacion/ImgAmpliacion/17.png> <./NivelSociedad/Ampliacion/ImgAmpliacion/18.png>]
-<NivelSociedad/Ampliacion/ImgAmpliacion/20.png, id=129, 580.1675pt x 292.09125pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/20.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/20.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/20.png  used on input line 182.
-(pdftex.def)             Requested size: 324.0049pt x 163.12427pt.
-<NivelSociedad/Ampliacion/ImgAmpliacion/21.png, id=130, 507.8975pt x 298.61563pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/21.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/21.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/21.png  used on input line 191.
-(pdftex.def)             Requested size: 324.0049pt x 190.50278pt.
+ [10 <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/14.png> <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/15.png>]
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/17.png, id=132, 638.88687pt x 313.67188pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/17.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/17.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/17.png  used on input line 174.
+(pdftex.def)             Requested size: 324.0049pt x 159.0755pt.
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/18.png, id=133, 630.85687pt x 354.32375pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/18.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/18.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/18.png  used on input line 183.
+(pdftex.def)             Requested size: 324.0049pt x 181.97865pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 196.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 188.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [11 <./NivelSociedad/Ampliacion/ImgAmpliacion/19.png> <./NivelSociedad/Ampliacion/ImgAmpliacion/20.png>]
-<NivelSociedad/Ampliacion/ImgAmpliacion/22.png, id=139, 562.1pt x 321.2pt>
-File: NivelSociedad/Ampliacion/ImgAmpliacion/22.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgAmpliacion/22.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgAmpliacion/22.png  used on input line 200.
-(pdftex.def)             Requested size: 324.0049pt x 185.14436pt.
-) (NivelSociedad/Ampliacion/ValidacionAmpliacion.tex
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/1.png, id=140, 575.65062pt x 291.0875pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/1.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/1.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/1.png  used on input line 9.
-(pdftex.def)             Requested size: 324.0049pt x 163.84291pt.
+ [11 <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/16.png> <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/17.png>]
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/19.png, id=142, 599.23875pt x 351.3125pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/19.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/19.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/19.png  used on input line 192.
+(pdftex.def)             Requested size: 324.0049pt x 189.95786pt.
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/20.png, id=143, 629.85312pt x 352.31625pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/20.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/20.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/20.png  used on input line 201.
+(pdftex.def)             Requested size: 324.0049pt x 181.23792pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 14.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 206.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [12 <./NivelSociedad/Ampliacion/ImgAmpliacion/21.png> <./NivelSociedad/Ampliacion/ImgAmpliacion/22.png>]
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/2.png, id=150, 531.48563pt x 260.975pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/2.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/2.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/2.png  used on input line 17.
-(pdftex.def)             Requested size: 324.0049pt x 159.09894pt.
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/3.png, id=151, 638.88687pt x 362.85562pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/3.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/3.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/3.png  used on input line 25.
-(pdftex.def)             Requested size: 324.0049pt x 184.01855pt.
+ [12 <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/18.png> <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/19.png>]
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/21.png, id=153, 626.84187pt x 351.3125pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/21.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/21.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/21.png  used on input line 210.
+(pdftex.def)             Requested size: 324.0049pt x 181.59534pt.
+<CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/22.png, id=154, 626.84187pt x 354.32375pt>
+File: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/22.png Graphic file (type png)
+<use CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/22.png>
+Package pdftex.def Info: CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/22.png  used on input line 219.
+(pdftex.def)             Requested size: 324.0049pt x 183.15187pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 30.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 224.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [13 <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/1.png> <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/2.png>]
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/4.png, id=160, 605.76312pt x 299.61937pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/4.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/4.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/4.png  used on input line 33.
-(pdftex.def)             Requested size: 324.0049pt x 160.26048pt.
+ [13 <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/20.png> <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/21.png>]) (CargaMasiva/NivelSociedad/preCargaSociedad.tex
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/1.png, id=163, 626.84187pt x 351.3125pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/1.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/1.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/1.png  used on input line 11.
+(pdftex.def)             Requested size: 324.0049pt x 181.59534pt.
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/2.png, id=164, 631.35875pt x 355.3275pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/2.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/2.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/2.png  used on input line 21.
+(pdftex.def)             Requested size: 324.0049pt x 182.35321pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 26.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [14 <./CargaMasiva/NivelPuc/ImgPrecargaMasivaNivelPUC/22.png> <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/1.png>]
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/3.png, id=173, 629.85312pt x 354.32375pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/3.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/3.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/3.png  used on input line 31.
+(pdftex.def)             Requested size: 324.0049pt x 182.27061pt.
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/4.png, id=174, 628.3475pt x 351.3125pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/4.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/4.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/4.png  used on input line 41.
+(pdftex.def)             Requested size: 324.0049pt x 181.1504pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 46.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [15 <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/2.png> <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/3.png>]
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/5.png, id=183, 629.85312pt x 351.3125pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/5.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/5.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/5.png  used on input line 50.
+(pdftex.def)             Requested size: 324.0049pt x 180.72156pt.
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/6.png, id=184, 629.35126pt x 353.82187pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/6.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/6.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/6.png  used on input line 59.
+(pdftex.def)             Requested size: 324.0049pt x 182.1528pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 64.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [16 <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/4.png> <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/5.png>]
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/7.png, id=193, 629.85312pt x 355.3275pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/7.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/7.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/7.png  used on input line 68.
+(pdftex.def)             Requested size: 324.0049pt x 182.78696pt.
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/8.png, id=194, 614.79688pt x 315.1775pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/8.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/8.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/8.png  used on input line 82.
+(pdftex.def)             Requested size: 324.0049pt x 166.10547pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 87.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [17 <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/6.png> <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/7.png>]
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/9.png, id=203, 628.3475pt x 347.79938pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/9.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/9.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/9.png  used on input line 91.
+(pdftex.def)             Requested size: 324.0049pt x 179.33891pt.
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/10.png, id=204, 627.84563pt x 349.80687pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/10.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/10.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/10.png  used on input line 104.
+(pdftex.def)             Requested size: 324.0049pt x 180.51817pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 109.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [18 <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/8.png> <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/9.png>]
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/11.png, id=214, 626.84187pt x 352.81813pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/11.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/11.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/11.png  used on input line 113.
+(pdftex.def)             Requested size: 324.0049pt x 182.37361pt.
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/12.png, id=215, 629.35126pt x 348.30125pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/12.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/12.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/12.png  used on input line 124.
+(pdftex.def)             Requested size: 324.0049pt x 179.31071pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 129.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [19 <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/10.png> <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/11.png>]
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/13.png, id=224, 628.3475pt x 350.81062pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/13.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/13.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/13.png  used on input line 133.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/14.png, id=225, 626.84187pt x 350.81062pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/14.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/14.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/14.png  used on input line 142.
+(pdftex.def)             Requested size: 324.0049pt x 181.33592pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 147.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [20 <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/12.png> <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/13.png>]
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/15.png, id=234, 630.85687pt x 352.81813pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/15.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/15.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/15.png  used on input line 151.
+(pdftex.def)             Requested size: 324.0049pt x 181.20538pt.
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/16.png, id=235, 626.84187pt x 349.80687pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/16.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/16.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/16.png  used on input line 161.
+(pdftex.def)             Requested size: 324.0049pt x 180.81708pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 166.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [21 <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/14.png> <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/15.png>]
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/17.png, id=244, 630.85687pt x 351.3125pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/17.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/17.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/17.png  used on input line 170.
+(pdftex.def)             Requested size: 324.0049pt x 180.4321pt.
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/18.png, id=245, 619.31375pt x 345.29pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/18.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/18.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/18.png  used on input line 179.
+(pdftex.def)             Requested size: 324.0049pt x 180.65297pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 184.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [22 <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/16.png> <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/17.png>]
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/19.png, id=254, 627.84563pt x 348.30125pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/19.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/19.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/19.png  used on input line 188.
+(pdftex.def)             Requested size: 324.0049pt x 179.7412pt.
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/20.png, id=255, 629.35126pt x 351.3125pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/20.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/20.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/20.png  used on input line 203.
+(pdftex.def)             Requested size: 324.0049pt x 180.86095pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 208.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [23 <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/18.png> <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/19.png>]
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/21.png, id=264, 626.34pt x 348.30125pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/21.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/21.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/21.png  used on input line 212.
+(pdftex.def)             Requested size: 324.0049pt x 180.18231pt.
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/22.png, id=265, 629.85312pt x 345.29pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/22.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/22.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/22.png  used on input line 221.
+(pdftex.def)             Requested size: 324.0049pt x 177.62347pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 226.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [24 <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/20.png> <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/21.png>]
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/23.png, id=275, 626.34pt x 351.3125pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/23.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/23.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/23.png  used on input line 230.
+(pdftex.def)             Requested size: 324.0049pt x 181.74008pt.
+<CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/24.png, id=276, 626.34pt x 343.78438pt>
+File: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/24.png Graphic file (type png)
+<use CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/24.png>
+Package pdftex.def Info: CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/24.png  used on input line 239.
+(pdftex.def)             Requested size: 324.0049pt x 177.84564pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 243.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [25 <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/22.png> <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/23.png>]) (CargaMasiva/Validaciones/ValidacionPreCarga.tex
+<CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png, id=285, 628.3475pt x 350.81062pt>
+File: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png  used on input line 11.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
+File: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png  used on input line 21.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 27.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [26 <./CargaMasiva/NivelSociedad/ImgPrecargaMasivaNivelSociedad/24.png> <./CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png>]
+File: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png  used on input line 33.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
+File: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png  used on input line 44.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 49.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [27]
+File: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png  used on input line 53.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
+File: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png  used on input line 62.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 67.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [28]
+File: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png  used on input line 71.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
+File: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png  used on input line 81.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 87.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [29]
+File: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png  used on input line 91.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
+File: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png  used on input line 101.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 106.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [30]
+File: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png  used on input line 110.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
+File: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgValidacionPreCarga/1.png  used on input line 119.
+(pdftex.def)             Requested size: 324.0049pt x 180.89162pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 153.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [31]) (CargaMasiva/Validaciones/AprobacionesMasivas.tex
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/1.png, id=325, 619.31375pt x 271.0125pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/1.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/1.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/1.png  used on input line 10.
+(pdftex.def)             Requested size: 324.0049pt x 141.79158pt.
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/2.png, id=326, 623.32875pt x 324.21124pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/2.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/2.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/2.png  used on input line 24.
+(pdftex.def)             Requested size: 324.0049pt x 168.5265pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 29.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [32 <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/1.png>]
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/3.png, id=334, 628.3475pt x 354.32375pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/3.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/3.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/3.png  used on input line 33.
+(pdftex.def)             Requested size: 324.0049pt x 182.70313pt.
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/4.png, id=335, 629.85312pt x 352.31625pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/4.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/4.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/4.png  used on input line 42.
+(pdftex.def)             Requested size: 324.0049pt x 181.23792pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 47.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [33 <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/2.png> <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/3.png>]
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/5.png, id=344, 628.3475pt x 352.81813pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/5.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/5.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/5.png  used on input line 51.
+(pdftex.def)             Requested size: 324.0049pt x 181.92677pt.
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/6.png, id=345, 628.3475pt x 352.81813pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/6.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/6.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/6.png  used on input line 60.
+(pdftex.def)             Requested size: 324.0049pt x 181.92677pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 65.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [34 <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/4.png> <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/5.png>]
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/7.png, id=354, 626.84187pt x 351.3125pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/7.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/7.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/7.png  used on input line 69.
+(pdftex.def)             Requested size: 324.0049pt x 181.59534pt.
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/8.png, id=355, 625.33624pt x 353.82187pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/8.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/8.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/8.png  used on input line 78.
+(pdftex.def)             Requested size: 324.0049pt x 183.32976pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 83.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [35 <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/6.png> <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/7.png>]
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/9.png, id=364, 628.3475pt x 349.305pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/9.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/9.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/9.png  used on input line 87.
+(pdftex.def)             Requested size: 324.0049pt x 180.11526pt.
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/10.png, id=365, 625.33624pt x 349.80687pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/10.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/10.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/10.png  used on input line 96.
+(pdftex.def)             Requested size: 324.0049pt x 181.24942pt.
+File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
+<use ImagenesFormato/fondo.jpg>
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 101.
+(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
+ [36 <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/8.png> <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/9.png>]
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/11.png, id=375, 577.15625pt x 328.72812pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/11.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/11.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/11.png  used on input line 105.
+(pdftex.def)             Requested size: 324.0049pt x 184.54796pt.
 LaTeX Font Info:    Font shape `T1/phv/m/it' in size <10> not available
-(Font)              Font shape `T1/phv/m/sl' tried instead on input line 39.
+(Font)              Font shape `T1/phv/m/sl' tried instead on input line 113.
 LaTeX Font Info:    Font shape `T1/phv/m/sl' will be
-(Font)              scaled to size 9.49997pt on input line 39.
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/5.png, id=161, 601.24625pt x 293.59688pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/5.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/5.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/5.png  used on input line 41.
-(pdftex.def)             Requested size: 324.0049pt x 158.22186pt.
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/6.png, id=162, 611.28375pt x 259.46938pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/6.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/6.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/6.png  used on input line 49.
-(pdftex.def)             Requested size: 324.0049pt x 137.52602pt.
+(Font)              scaled to size 9.49997pt on input line 113.
+LaTeX Font Info:    Font shape `T1/phv/b/it' in size <10> not available
+(Font)              Font shape `T1/phv/b/sl' tried instead on input line 113.
+LaTeX Font Info:    Font shape `T1/phv/b/sl' will be
+(Font)              scaled to size 9.49997pt on input line 113.
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/12.png, id=376, 548.54938pt x 315.1775pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/12.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/12.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/12.png  used on input line 116.
+(pdftex.def)             Requested size: 324.0049pt x 186.16472pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 54.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 122.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [14 <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/3.png> <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/4.png> <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/5.png>]
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/7.png, id=174, 629.35126pt x 322.70563pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/7.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/7.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/7.png  used on input line 58.
-(pdftex.def)             Requested size: 324.0049pt x 166.1337pt.
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/8.png, id=175, 560.59438pt x 288.07625pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/8.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/8.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/8.png  used on input line 67.
-(pdftex.def)             Requested size: 324.0049pt x 166.5041pt.
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/9.png, id=176, 604.2575pt x 289.58188pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/9.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/9.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/9.png  used on input line 76.
-(pdftex.def)             Requested size: 324.0049pt x 155.27605pt.
+ [37 <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/10.png> <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/11.png>]
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/13.png, id=385, 629.85312pt x 352.81813pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/13.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/13.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/13.png  used on input line 126.
+(pdftex.def)             Requested size: 324.0049pt x 181.4961pt.
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/14.png, id=386, 628.3475pt x 352.81813pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/14.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/14.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/14.png  used on input line 136.
+(pdftex.def)             Requested size: 324.0049pt x 181.92677pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 81.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 141.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [15 <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/6.png> <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/7.png> <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/8.png>]
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/10.png, id=187, 617.80812pt x 264.99pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/10.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/10.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/10.png  used on input line 85.
-(pdftex.def)             Requested size: 324.0049pt x 138.97626pt.
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/11.png, id=188, 608.2725pt x 274.02374pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/11.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/11.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/11.png  used on input line 94.
-(pdftex.def)             Requested size: 324.0049pt x 145.96361pt.
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/12.png, id=189, 594.72188pt x 295.60437pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/12.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/12.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/12.png  used on input line 103.
-(pdftex.def)             Requested size: 324.0049pt x 161.0448pt.
+ [38 <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/12.png> <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/13.png>]
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/15.png, id=397, 629.85312pt x 353.82187pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/15.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/15.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/15.png  used on input line 145.
+(pdftex.def)             Requested size: 324.0049pt x 182.01244pt.
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/16.png, id=398, 626.34pt x 352.81813pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/16.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/16.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/16.png  used on input line 154.
+(pdftex.def)             Requested size: 324.0049pt x 182.51897pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 108.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 159.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [16 <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/9.png> <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/10.png> <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/11.png>]
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/13.png, id=200, 590.70688pt x 295.60437pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/13.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/13.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/13.png  used on input line 112.
-(pdftex.def)             Requested size: 324.0049pt x 162.14085pt.
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/14.png, id=201, 513.41812pt x 324.21124pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/14.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/14.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/14.png  used on input line 121.
-(pdftex.def)             Requested size: 324.0049pt x 204.6054pt.
-File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
-<use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 126.
-(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [17 <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/12.png> <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/13.png>]
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/15.png, id=210, 606.76688pt x 319.69438pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/15.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/15.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/15.png  used on input line 130.
-(pdftex.def)             Requested size: 324.0049pt x 170.71527pt.
-<NivelSociedad/Ampliacion/ImgValidacionAmpliacion/16.png, id=211, 668.99937pt x 328.22626pt>
-File: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/16.png Graphic file (type png)
-<use NivelSociedad/Ampliacion/ImgValidacionAmpliacion/16.png>
-Package pdftex.def Info: NivelSociedad/Ampliacion/ImgValidacionAmpliacion/16.png  used on input line 139.
-(pdftex.def)             Requested size: 324.0049pt x 158.96916pt.
-File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
-<use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 144.
-(pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [18 <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/14.png> <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/15.png>])) (Contraportada.tex
+ [39 <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/14.png> <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/15.png>]
+<CargaMasiva/Validaciones/ImgAprobacionesMasivas/17.png, id=407, 629.35126pt x 350.81062pt>
+File: CargaMasiva/Validaciones/ImgAprobacionesMasivas/17.png Graphic file (type png)
+<use CargaMasiva/Validaciones/ImgAprobacionesMasivas/17.png>
+Package pdftex.def Info: CargaMasiva/Validaciones/ImgAprobacionesMasivas/17.png  used on input line 163.
+(pdftex.def)             Requested size: 324.0049pt x 180.60257pt.
+)) (Contraportada.tex
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
 Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 9.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [19 <./NivelSociedad/Ampliacion/ImgValidacionAmpliacion/16.png>]
-<ImagenesFormato/image3.jpg, id=227, 614.295pt x 794.97pt>
+ [40 <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/16.png> <./CargaMasiva/Validaciones/ImgAprobacionesMasivas/17.png>]
+<ImagenesFormato/image3.jpg, id=416, 614.295pt x 794.97pt>
 File: ImagenesFormato/image3.jpg Graphic file (type jpg)
 <use ImagenesFormato/image3.jpg>
 Package pdftex.def Info: ImagenesFormato/image3.jpg  used on input line 18.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
-) [20 <./ImagenesFormato/image3.jpg>] (main.aux
+) [41 <./ImagenesFormato/image3.jpg>] (main.aux
 LaTeX Info: Redefining \. on input line 11.
 LaTeX Info: Redefining \% on input line 11.
 )
@@ -1000,20 +1287,20 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: C251C7061CC4F5E01E864BFCE30AC907;524.
+(rerunfilecheck)             Checksum: 299234E9D0F13945AABDD642CDF8A415;1028.
  ) 
 Here is how much of TeX's memory you used:
- 24909 strings out of 467871
- 467515 string characters out of 5428442
- 893104 words of memory out of 5000000
- 53320 multiletter control sequences out of 15000+600000
- 650518 words of font info for 56 fonts, out of 8000000 for 9000
+ 25232 strings out of 467871
+ 483697 string characters out of 5428442
+ 895091 words of memory out of 5000000
+ 53570 multiletter control sequences out of 15000+600000
+ 653687 words of font info for 59 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  84i,12n,94p,1072b,860s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Program Files/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on main.pdf (21 pages, 11470260 bytes).
+ <C:\Users\allda\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1000.pk><C:/Program Files/MiKTeX/fonts/type1/urw/helvetic/uhvb8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/helvetic/uhvbo8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Program Files/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
+Output written on main.pdf (42 pages, 26603686 bytes).
 PDF statistics:
- 263 PDF objects out of 1000 (max. 8388607)
- 62 named destinations out of 1000 (max. 500000)
- 6396 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 498 PDF objects out of 1000 (max. 8388607)
+ 122 named destinations out of 1000 (max. 500000)
+ 7566 words of extra memory for PDF output out of 10000 (max. 10000000)
 
