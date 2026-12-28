@@ -1,0 +1,118 @@
+\subsubsection{[CuCo V2.1] Modificación Multimandante}
+
+Flujo de trabajo encargado de realizar el proceso de modificación de una cuenta contable haciendo uso de todos los mandantes LATAM del dominio. Dentro del proceso se hace uso de diversos roles para la modificación y revisión de la modificación. Incluye el envío de dicha cuenta a SAP para la actualización de su lado.
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/1.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multimandante - Inicio}
+\end{figure}
+
+\begin{itemize}
+    \item Captura de datos: Actualiza variables de contexto.
+\end{itemize}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/2.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multimandante (Parte 2)}
+\end{figure}
+
+\begin{itemize}
+    \item Captura de datos: Actualiza variables de contexto.
+    \item Crea registro en tabla Auxiliar: Se crea registro padre en tabla auxiliar para su modificación.
+    \item Crea registros hijos de auxiliar: Se crean registros auxiliares de los mandantes habilitados a nivel PUC.
+    \item Modifica Descripción: Se carga en registro auxiliar las descripciones de la cuenta habilitadas en catálogo de Nivel 6.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/3.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multimandante (Parte 3)}
+\end{figure}
+
+\begin{itemize}
+    \item Tipo de Formulario: Se actualiza el formulario de acuerdo a la operación realizada.
+    \item Crear Path en corrección: Se actualiza variable de contexto.
+    \item Configurar addtionalDataset: Se actualiza variable de contexto.
+    \item Generar consulta: Se actualiza variable de contexto.
+    \item Modificar Usuario 01: Se inserta usuario de creación de proceso y fecha actual en el registro.
+    \item (TipoOperacion) de Cuenta: Tarea de usuario para realizar la modificación requerida.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/4.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multimandante (Parte 4)}
+\end{figure}
+
+\begin{itemize}
+    \item Tipo de Formulario: Se actualiza el formulario de acuerdo a la operación realizada.
+    \item Crear Path en corrección: Se actualiza variable de contexto.
+    \item Configurar addtionalDataset: Se actualiza variable de contexto.
+    \item Generar consulta: Se actualiza variable de contexto.
+    \item Modificar Usuario 01: Se inserta usuario de creación de proceso y fecha actual en el registro.
+    \item (TipoOperacion) de Cuenta: Tarea de usuario para realizar la modificación requerida.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/5.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multimandante (Parte 5)}
+\end{figure}
+
+\begin{itemize}
+    \item Continuar: Validación si tarea de usuario se acepto.
+    \item Modificar Usuario 02: Se inserta usuario de creación de proceso y fecha actual en el registro.
+    \item inserta usuario a histórico: Validación verificando que se creo el registro en la tabla historica.
+    \item Visualizar mandantes asociados: Tarea de usuario donde se muestran los mandantes que se veran afectados en el proceso.
+    \item Modifica Estado: Se actualiza el tipo de formulario a utilizar por el siguiente usuario.
+    \item Asigna Path: Se actualiza variable de contexto.
+    \item Modifica status histórico - CANCELLED: Se actualiza el registro de histórico a CANCELADO.
+    \item Validación de reglas: Se valida si el registro presenta algun error en campos. 
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/6.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multimandante (Parte 6)}
+\end{figure}
+
+\begin{itemize}
+    \item es modificación?: Validación de tipo de operación realizada.
+    \item Modificar Usuario 02: Se inserta usuario de creación de proceso y fecha actual en el registro.
+    \item Formulario de Modificación Validación, Formulario de Bloqueo Validación: Se define el tipo de formulario que se mostrara a los validadores.
+    \item Notificaciones: Se notifica al usuario creador el estado de las validaciones del proceso.
+    \item Validación NEFI, Validación Datos Maestros: Tarea de usuario para realizar las validaciones pertinentes.
+    \item Modifica status histórico - APPROVED: Modificación al estado de proceso sobre el registro de histórico.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/7.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multimandante (Parte 7)}
+\end{figure}
+
+\begin{itemize}
+    \item Notificaciones: Se notifica al usuario creador el estado de las validaciones del proceso.
+    \item Modificar Estado Final: Actualiza el estado del proceso.
+    \item Actualizar SKA1: Actualización de la tabla principal con los cambios realizados.
+    \item Actualizar SKAT: Actualización de la tabla principal con los cambios realizados.
+    \item Obten TXT50, TXT20: Se obtiene el valor del registro.
+    \item Define TXT50, TXT20: Se actualiza el valor obtenido en el registro sobre el catálogo de nivel 6.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/8.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multimandante (Parte 8)}
+\end{figure}
+
+\begin{itemize}
+    \item Genera Token Auth 2.0: Se genera token utilizando las credenciales.
+    \item Actualiza Token: Se actualiza campo de autorización de la Configuración de solicitud.
+    \item remplaza placeholder, namepublication: Se actualiza variable de contexto.
+    \item envio a sap: Se genera solicitudes de los mandantes afectados.
+\end{itemize}

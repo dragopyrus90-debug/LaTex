@@ -1,6 +1,6 @@
 \subsection{Workflows}
 
-[CuCo] Corre Configuración de Limpieza de Datos
+\subsubsection{[CuCo] Corre Configuración de Limpieza de Datos}
 
 Workflow para llenar los parámetros necesarios para el dashboard y trabajo óptimo en los procesos de CMI, 
 se ejecuta la limpieza respecto a las llaves definidas.
@@ -11,7 +11,7 @@ se ejecuta la limpieza respecto a las llaves definidas.
     \caption{Workflow: Corre Configuración de Limpieza.}
 \end{figure}
 
-[CuCo] Importación Genérica de Tabla 
+\subsubsection{[CuCo] Importación Genérica de Tabla}
 
 Este modelo hace uso de scripts (procesos técnicos dentro de la herramienta EBX) para ejecutar tareas, las cuales ayudan a reducir una intervención manual en el proceso. Éstas son descritas a continuación:
 
@@ -27,7 +27,7 @@ Este modelo hace uso de scripts (procesos técnicos dentro de la herramienta EBX
     \caption{Workflow: Importación Genérica de Tabla.}
 \end{figure}
 
-[CuCo] Catálogos - Importación de Data Lake – Maestro V2
+\subsubsection{[CuCo] Catálogos - Importación de Data Lake – Maestro V2}
 
 Workflow que utiliza el flujo de trabajo de importación genérico comentado anteriormente. Este proceso se encarga de obtener la información relevante para la creación de una cuenta contable.
 
@@ -54,17 +54,17 @@ Workflow que utiliza el flujo de trabajo de importación genérico comentado ant
     \end{tabular}
 \end{table}
 
-[CuCO] Catálogos - Importación Data Lake Tablas Master V2
+\subsubsection{[CuCo V2.1] Importacion Tablas principales}
 
 Workflow que utiliza el flujo de trabajo de importación genérico comentado anteriormente. Este proceso se encarga de obtener la información relevante de todas las cuentas contables creadas con anterioridad dentro del Data Lake.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF04.png}
-    \caption{Workflow: Catálogos - Importación Data Lake Tablas Master}
+    \caption{Workflow: [CuCo V2.1] Importacion Tablas principales}
 \end{figure}
 
-\begin{table}[h]
+\begin{table}[H]
     \centering
     \begin{tabular}{|l|l|}
         \hline
@@ -72,7 +72,7 @@ Workflow que utiliza el flujo de trabajo de importación genérico comentado ant
         \hline
         Importación SKB1 Principal & Importación de datos para la tabla de Cuenta maestra (sociedad). \\   
         \hline
-        Importación SKA1 Principal & Importación de datos para la tabla de Cuenta maestra (Mandante). \\  
+        Importación SKA1 Principal & Ejecuta flujo: [CuCo V2.1] Importacion SKA1 V2. \\  
         \hline
         Importación SKAT & Importación de datos para la tabla SKAT del espacio de datos de calidad. \\  
         \hline
@@ -81,15 +81,39 @@ Workflow que utiliza el flujo de trabajo de importación genérico comentado ant
     \end{tabular}
 \end{table}
 
-[CuCo] Creación (Nivel PUC) V2
+\subsubsection{[CuCo V2.1] Importacion SKA1 V2}
 
-Flujo de trabajo encargado de realizar un proceso de creación de una cuenta contable haciendo uso de catálogos externos para facilitar su creación. Dentro del proceso se hace uso de diversos roles para la creación y revisión del mismo. Además, incluye el envío de dicha cuenta a SAP para la creación de su lado
+
+Workflow encargado de importar los datos de SKA1 de los diferentes mandantes colocandolos en un espacio de aterrizaje de datos.  
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF05.png}
-    \caption{Workflow: Creación V2}
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF16.png}
+    \caption{Workflow: [CuCo V2.1] Importacion SKA1 V2}
 \end{figure}
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{|l|l|}
+        \hline
+        Nodo de Workflow & Tabla Destino \\
+        \hline
+        Importación SKA1 Principal & Importación de datos en el espacio de aterrizaje de datos de  Cuenta maestra (Mandante). \\   
+        \hline
+        Update en tabla principal & Actualiza la informacion de la data existente con la data que se acaba de obtener. \\  
+        \hline
+        Insert en tabla principal & Inserta las cuentas que se crearon en el data lake y no se cuentan con ellas en EBX. \\  
+        \hline
+    \end{tabular}
+\end{table}
+
+
+%% ############### Inicia declaracion de flujos cucos
+
+%% ########## Nivel PUC
+
+
+% \input{WorkflowsDashboard/FlujosCuCo/Creacion/WFCreacion.tex}
 
 [CuCo] Expansión de Cuenta V2
 
@@ -101,19 +125,15 @@ Flujo de trabajo a cargo de realizar una ampliación a una cuenta contable. Dent
     \caption{Workflow: Ampliación V2}
 \end{figure}
 
-[CuCo] Modificación/Bloqueo (nivel PUC) V2
+%\input{WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacion.tex}
 
-Flujo de trabajo encargado de realizar el proceso de Modificación/Bloqueo de una cuenta contable. El proceso cuenta con las validaciones necesarias por cada rol utilizado, además incluye la petición de modificación a SAP dentro el proceso.
+%\input{WorkflowsDashboard/FlujosCuCo/Creacion/WFCreacionMultiMandante.tex}
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF07.png}
-    \caption{Workflow: Modificación/Bloqueo (nivel PUC) V2}
-\end{figure}
+\input{WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacionMultiMandante.tex}
 
 [CuCo] Modificación/Bloqueo Expansión de Cuenta V2
 
-Flujo de trabajo encargado de realizar el proceso de Modificación/Bloqueo de una cuenta contable ampliada. El proceso cuenta con las validaciones necesarias por cada rol utilizado, además incluye la petición de modificación a SAP dentro el proceso.
+
 
 \begin{figure}[H]
     \centering
@@ -121,15 +141,7 @@ Flujo de trabajo encargado de realizar el proceso de Modificación/Bloqueo de un
     \caption{Workflow: Modificación/Bloqueo Expansión de Cuenta V2}
 \end{figure}
 
-[CuCo] Creación Multimandante V2
 
-Flujo de trabajo encargado de realizar el proceso de creación de una cuenta contable haciendo uso de todos los mandantes del dominio, además de catálogos externos para facilitar su creación. Dentro del proceso se hace uso de diversos roles para la creación y revisión de la creación. Además, incluye el envío de dicha cuenta a SAP para la creación de su lado.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF09.png}
-    \caption{Workflow: Creación Multimandante V2}
-\end{figure}
 
 [CuCo] Modificación Multimandante (Nivel PUC) V2
 

@@ -1,0 +1,105 @@
+\subsubsection{[CuCo V2.1] Creación}
+
+Flujo de trabajo encargado de realizar el proceso de creación de una cuenta contable haciendo uso de todos los mandantes LATAM del dominio, además de catálogos externos para facilitar su creación. Dentro del proceso se hace uso de diversos roles para la creación y revisión de la creación. Además, incluye el envío de dicha cuenta a SAP para la creación de su lado.
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/CreacionMultimandante/1.png}
+    \caption{Workflow: [CuCo V2.1] Creación Multimandante}
+\end{figure}
+
+\begin{itemize}
+    \item Creación de cuenta: Asigna los niveles requeridos para la creación de una cuenta.
+    \item Captura de datos: Recopila la información necesaria para gestionar la creación de una cuenta.
+    \item Creación de cuenta: Asigna los niveles requeridos para la creación de una cuenta.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/CreacionMultimandante/2.png}
+    \caption{Workflow: [CuCo V2.1] Creación Multimandante (Parte 2)}
+\end{figure}
+
+\begin{itemize}
+    \item check insert histórico: Validación de creación del registro en el histórico.
+    \item LOG is created: Se actualiza bandera de proceso interno.
+    \item Obtiene Número de cuenta: Se obtiene el valor del registro.
+    \item Insertar Mandantes Faltantes: Proceso para ingresar los mandantes latam que no estan creados con la cuenta contable a procesar.
+    \item Modifica status histórico - PENDING APPROVAL: Se actualiza query de proceso para el histórico.
+    \item Mandantes a Procesar - Ticket: Tarea de usuario para verficar si los mandantes a procesar los correctos o se necesita filtrar algunos.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/CreacionMultimandante/3.png}
+    \caption{Workflow: [CuCo V2.1] Creación Multimandante (Parte 3)}
+\end{figure}
+
+\begin{itemize}
+    \item Validaciones: Se presentan validaciones de reglas y de completitud de campos.
+    \item Modifica Estado: Se modifica el formulario para visualización del validador.
+    \item Inserta Fecha Creación: Se insertar la fecha actual en el proceso.
+    \item Modifica Integracion - En creacion: Se actualiza el estado del proceso.
+    \item Modifica status histórico - CANCELLED: En caso de cancelar el proceso, se modifica el histórico a CANCELADO.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/CreacionMultimandante/4.png}
+    \caption{Workflow: [CuCo V2.1] Creación Multimandante (Parte 4)}
+\end{figure}
+
+\begin{itemize}
+    \item Notificación inicio validaciones: Se notifica al usuario de creación el inicio de validaciones.
+    \item Validación NEFI: Tarea de Usuario para validadores.
+    \item Notificaciones: Envio de notificaciones hacia el usuario creador.
+    \item Modifica status histórico - APPROVED: Se actualiza query de proceso enfocado en el histórico.
+    \item Validación Datos Maestros: Tarea de Usuario para validadores.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/CreacionMultimandante/5.png}
+    \caption{Workflow: [CuCo V2.1] Creación Multimandante (Parte 5)}
+\end{figure}
+
+\begin{itemize}
+    \item Notificación inicio validaciones: Se notifica al usuario de creación el inicio de validaciones.
+    \item Validación NEFI: Tarea de Usuario para validadores.
+    \item Notificaciones: Envio de notificaciones hacia el usuario creador.
+    \item Modifica status histórico - APPROVED: Se actualiza query de proceso enfocado en el histórico.
+    \item Validación Datos Maestros: Tarea de Usuario para validadores.
+    \item 
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/CreacionMultimandante/6.png}
+    \caption{Workflow: [CuCo V2.1] Creación Multimandante (Parte 6)}
+\end{figure}
+
+\begin{itemize}
+    \item Notificación aprobación validaciones: Se notifica al usuario el final de las validaciones.
+    \item Modificar Estado Final, Modifica Integracion : Se actualiza el estado de integracion de proceso.
+    \item Ingresar Cuenta maestra (Mandante): Se ingresa en tabla principal las cuentas contables para cada mandante procesado.
+    \item Ingresar Cuenta maestra (Descripción): Se ingresa en tabla principal las cuentas contables para cada mandante procesado.
+    \item Obten Token: Se genera token utilizando las credenciales.
+    \item Update Auth: Se actualiza encabezado de autorización para generar la solicitud.
+    \item remplaza placeholder: Se actualiza query usando variables de contexto.
+    \item Envio a sap: Se generan solicitudes para los mandantes procesados.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/CreacionMultimandante/C.png}
+    \caption{Workflow: [CuCo V2.1] Creación Multimandante (Correción)}
+\end{figure}
+
+\begin{itemize}
+    \item Modifica Estado: Se habilita la edición del formulario para el usuario.
+    \item Modifica status histórico - REJECTED: Se actualiza query de proceso enfocado en el histórico.
+    \item Correcion de CuCo: tarea de usuario para realizar corecciones a los datos colocados o si se nego la creación.
+\end{itemize}
+
+

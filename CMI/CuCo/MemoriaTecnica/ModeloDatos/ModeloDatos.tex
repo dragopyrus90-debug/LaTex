@@ -45,6 +45,14 @@ Modelo que contiene la información de las cuentas contables creadas. Dentro del
     \item \textbf{[Masiva] Sociedad}
 
     Tabla auxiliar donde se pre cargan las cuentas y sociedades a procesar en una carga masiva a nivel Sociedad.
+
+    \item \textbf{[EBX] Carga Masiva – CUSA}
+
+    Tabla auxiliar para crear solicitudes de carga masiva a nivel cusa.
+
+    \item \textbf{[Masiva] CUSA}
+
+    Tabla auxiliar donde se pre cargan las cuentas y sociedades a procesar en una carga masiva a nivel cusa.
 \end{enumerate}
 
 \begin{figure}[H]
@@ -80,7 +88,7 @@ Modelo diseñado para contener la información a la cual se le aplicarán las di
 Espacio de aterrizaje de los datos pertenecientes a SAP.
 
 \begin{enumerate}
-         \item SKA1:
+        \item SKA1:
         Tabla auxiliar que contiene las cuentas contables pertenecientes a SAP.
         \item SKAT:
         Tabla auxiliar que contiene las descripciones cuentas contables pertenecientes a SAP.
@@ -201,6 +209,8 @@ Modelo diseñado para llevar un historial de los datos y de su proceso de vida
         \item Cuentas contables Sociedad – Masivo: Tabla que contiene las cuentas que fueron procesadas a nivel PUC en un proceso masivo.
         
         \item Cuentas contables (PUC) – Masivo: Tabla que contiene las cuentas que fueron procesadas a nivel sociedad en un proceso masivo.
+        
+        \item Cuentas contables CUSA – Masivo: Tabla que contiene las cuentas que fueron procesadas a nivel cusa en un proceso masivo.
     \end{enumerate}
 
 \end{itemize}

@@ -1,0 +1,295 @@
+\subsubsection{[CuCo V2.1] Modificación}
+
+Flujo de trabajo encargado de realizar el proceso de Modificación/Bloqueo de una cuenta contable a nivel PUC en mandantes LATAM y a nivel sociedad en mandante CUSA. El proceso cuenta con las validaciones necesarias por cada rol utilizado, además incluye la petición de modificación a SAP dentro el proceso.
+
+Como añadido se cuenta con una desviacion en el mandante 420 para agregar la funcionalidad de modificación de sociedades esto para contar con ambos procesos dentro un solo flujo.
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/1.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación - Inicio} 
+\end{figure}
+
+\begin{itemize}
+    \item Captura de valores: Captura los campos del registro para actualizar las variables auxiliares.
+    \item Define MappingCreacionAuxiliar: Define una variable de contexto con los campos que se deben mapear.
+    \item Crea registro en tabla Auxiliar: Crea un registro en la tabla auxiliar para su manejo durante el proceso.
+    \item Modifica valores anteriores de bloqueo: Define en los campos anteriores los valores actuales de bloqueo.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/2.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (Parte 2)} 
+\end{figure}
+
+\begin{itemize}
+    \item ¿Es CUSA?: Valida si el proceso corresponde al mandante 420.
+    \item Modifica Descripción - LATAM: Utiliza las descripciones en español definidas en el catálogo de nivel 6.
+    \item Modifica Descripción - CUSA: Utiliza las descripciones en inglés definidas en el catálogo de nivel 6.
+    \item Tipo de Formulario: Define el tipo de formulario que se utilizará (Modificación o Bloqueo).
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/3.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (Parte 3)} 
+\end{figure}
+
+\begin{itemize}
+    \item Crear Path en corrección: Actualiza una variable de contexto.
+    \item Modifica Idioma: Actualiza el idioma en el registro.
+    \item Generar consulta: Actualiza la variable de contexto que se utilizará en el servicio de creación de histórico.
+    \item Modifica estado de integración: Modifica el estado de integración del registro utilizado.
+    \item Modificar Usuario 01: Actualiza el usuario del registro utilizado y establece la fecha actual.
+    \item Ingresa Niveles: Se insertan los niveles de la cuenta contable.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/4.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (Parte 4)} 
+\end{figure}
+
+\begin{itemize}
+    \item (TipoOperacion) de Cuenta: Tarea de usuario para modificar la cuenta contable a nivel PUC.
+    \item Modificar Usuario 02: Actualiza el usuario del registro utilizado.
+    \item Check Insert histórico: Verifica que el registro se haya creado en el histórico a nivel PUC.
+    \item Inserta Usuario en histórico: Actualiza el histórico ingresando el usuario responsable del proceso.
+    \item LOG is created: Actualiza una bandera interna.
+    \item ¿Continuar?: Valida si se aceptó la última tarea.
+    \item Modifica Estado: Actualiza el formulario del registro que se utilizará.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/5.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (Parte 5)} 
+\end{figure}
+
+\begin{itemize}
+    \item Define CodigoUN: Se obtiene el valor de la unidad seleccionada.
+    \item Modifica Estado Integracion - En Modificacion: Actualiza el estado del registro principal.
+    \item Asigna Path: Se actualiza variable de contexto.
+    \item Validaciones de proceso: Se realizan validaciones el proceso o registro que cumplan con lo establecido.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/6.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (Parte 6)} 
+\end{figure}
+
+\begin{itemize}
+    \item es modificación?: Validacion si el proceso actual es una modificación.
+    \item Formulario de Modificación Validación y Bloqueo Validación: Actualiza el formualrio de acuerdo al proceso en ejecución.
+    \item Notificación inicio validaciones: Notifica al usuario el inicio de las validaciones por usuarios.
+    \item Modifica status histórico - PENDING APPROVAL: Actualiza query de servicio para la modificación del histórico para validadores.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/7.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (Parte 7)} 
+\end{figure}
+
+\begin{itemize}
+    \item Validación NEFI: tarea de usuario para validadores del mandante en cuestión.
+    \item Notificación aprobación usuario creación: Notificación al usuario creador informando la primer aprobación.
+    \item Validación Datos maestros: tarea de usuario para validadores del mandante en cuestión.
+    \item Modifica status histórico - APPROVED: Actualiza query de servicio para la modificación del histórico para validadores.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/8.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (Parte 8)} 
+\end{figure}
+
+\begin{itemize}
+    \item Notificación aprobación usuario creación: Notificación al usuario creador informando la final de aprobaciónes.
+    \item Modificar Estado Final: Modificación del registro utilizado.
+    \item Obten TXT50 y TXT20: Actualiza variable de contexto con la información de los campos en la modificación actual.
+    \item Modifica  TXT50 y TXT20: Actualiza los datos del nivel 6 de la cuenta contable usando variable de contexto.
+    \item Modifica Estado Integracion - Modificado en EBX: Actualización al estado de integracion del registro.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/9.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (Parte 9)} 
+\end{figure}
+
+\begin{itemize}
+    \item Asigna EBX Ticket: Actualiza variable de contexto.
+    \item Genera Token Auth 2.0: Generacion de token para solicitud.
+    \item Actualiza Token: Actualiza el campo de autorización de la solicitud a generar.
+    \item Define ticket correo: Actualiza variable de contexto.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/10.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (Parte 10)} 
+\end{figure}
+
+\begin{itemize}
+    \item reemplaza dataspaceConsulta, reemplaza placeHolders : Actualiza variable de contexto.
+    \item Envio SAP: Generación de solicitud de modificación.
+    \item Actualizar SKA1: Actualiza datos en tabla principal con los campos utilizados.
+    \item Actualizar SKAT: Actualiza datos en tabla principal con los campos utilizados.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/C.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (Cancelación)} 
+\end{figure}
+
+\begin{itemize}
+    \item Modifica status histórico - CANCELLED: Actualiza el registro del histórico a CANCELADO.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/CO.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (Corrección)} 
+\end{figure}
+
+\begin{itemize}
+    \item Corrección CuCo: Tarea de usuario para realizar correciones en caso de datos invalidos o tener negados los campos actuales.
+\end{itemize}
+
+
+\textit{Proceso Cusa}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/MC01.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (CUSA - Parte 1)} 
+\end{figure}
+
+\begin{itemize}
+    \item Cambia LOG created: Actualizar bandera de creación del servicio interno.
+    \item Cambio Consulta Base: Actualizar variable de contexto con la query a usar en cusa.
+    \item cambia tabla histórico: Actualizar tabla a apuntar histórico a nivel cusa.
+    \item cambia historicalQuery: Actualizar variable de contexto.
+    \item Define ticket creacion: Actualizar variable de contexto.
+    \item Inserta en Ampliación de Cuenta: Creación de registro en tabla auxiliar.
+    \item Notificación inicio validaciones CUSA: Inicio de notificaciones a nivel cusa.
+    \item path de modificación: Actualizar variable de contexto.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/MC02.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (CUSA - Parte 2)} 
+\end{figure}
+
+\begin{itemize}
+    \item Tipo de Formulario: Se define el tipo de formulario a mostrar en la modificación a nivel sociedad.
+    \item Modifica datos en tabla auxiliar: Se obtienen los datos des histórico de nivel sociedad.
+    \item Bandera cuenta tipo banco: Se calcula bandera verificando si es viable a una modificacion de los campos establecidos.
+    \item Modifica Usuario 01: Se inserta usuario en el registro de operación.
+    \item Actualiza campos - Control de cambios: Se inserta valores actuales en campos auxiliares de control de cambios.
+    \item Define campos de Nivel 6: Se canrgan campos de nivel 6 en el registro a modificar.
+    \item Actualiza checks bloqueo: Se actualizan los campos de bloqueo y control de cambios en el registro de proceso.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/MC03.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (CUSA - Parte 3)} 
+\end{figure}
+
+\begin{itemize}
+    \item es modificación?: Validación de tipo de proceso.
+    \item (TipoOperacion) de Ampliación Cuenta - Ticket: Tarea de usuario para modificar los campos a nivel sociedad.
+    \item Asignación de cuenta alternativa: De acuerdo a la bandera de modificación en el formulario se asigna el campo de \textbf{Cuenta alternativa}.
+    \item Validaciones de reglas: Se valida la correcta asignación de reglas.
+    \item Modifica por query Banco propio, ID cuenta y moneda cuenta Hijos: Se inserta individualmente los valores del histórico a las sociedades asignadas.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/MC04.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (CUSA - Parte 4)} 
+\end{figure}
+
+\begin{itemize}
+    \item Check Insert Histórico: Valida la creación del registro en el histórico.
+    \item Log is created ampliación: Actualiza la bandera de creación en el histórico.
+    \item Modificación - Moneda por Sociedad: Tarea de usuario para modificar la moneda por sociedad.
+    \item Modificación Banco - ID Cuenta: Tarea de usuario para modificar los campos requeridos.
+    \item Validación de reglas: Verifica la correcta asignación de valores durante el proceso y determina si la tarea es aceptada.
+    \item Modifica Usuario 02: Se valida el usuario de creación y fecha de creación de la solicitud.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/MC05.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (CUSA - Parte 5)} 
+\end{figure}
+
+\begin{itemize}
+    \item Bandera Cuenta Colombia: Se valida si alguna sociedad pertenece a Colombia.
+    \item Formulario de Modificacion Validacion: Se actualiza formulario de proceso para el validador.
+    \item Modifica estado de Integración SKB1 - Modificado EBX: Se modifica el estado de integración para las sociedades.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/MC06.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (CUSA - Parte 6)} 
+\end{figure}
+
+\begin{itemize}
+    \item Obten TXT50 y TXT20: Se actualiza variables de contexto con la data especificada.
+    \item Modifica TXT50 y TXT20: Se actualiza la data de descripciones en el catálogo de nivel 6.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/MC07.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (CUSA - Parte 7)} 
+\end{figure}
+
+\begin{itemize}
+    \item define consultaLaunchWorkflow, dataspaceConsulta, cuenta colombia: Actualiza variables de contesto.
+    \item reemplaza placeHolders - cusa: Se actualiza query de consulta con variables de contexto del proceso.
+    \item Actualizar Tabla SKB1: Se actualizan las sociedades afectadas en el proceso de modificación.
+    \item Actualir SKA1: Se actualiza cuenta a nivel PUC si esta sufrio alguna modificación.
+    \item Actualizar SKAT CUSA: Se actualiza cuenta a nivel PUC si esta sufrio alguna modificación.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacion/MC08.png} 
+    \caption{Workflow: [CuCo V2.1] Modificación (CUSA - Parte 8)} 
+\end{figure}
+
+\begin{itemize}
+    \item Modifica Cuenta colombia: Actualiza campo en catálogo de nivel 6.
+    \item Actualiza Token CUSA: Se actualiza el campo de autorización de la solicitud de modificación.
+    \item Envio SAP - cusa: Se genera solicitud de modificación CUSA.
+\end{itemize}

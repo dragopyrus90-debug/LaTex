@@ -1,0 +1,269 @@
+\subsubsection{[CuCo V2.1] Creación}
+
+Flujo de trabajo encargado de realizar un proceso de creación de una cuenta contable haciendo uso de catálogos externos para facilitar su creación. Dentro del proceso se hace uso de diversos roles para la creación y revisión del mismo. Además, incluye el envío de dicha cuenta a SAP para la creación de su lado. 
+
+Como añadido se cuenta con una desviacion en el mandante 420 para agregar la funcionalidad de ampliación para contar con ambos procesos dentro un solo flujo.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/1.png}
+    \caption{Workflow: [CuCo V2.1] Creación Inicio}
+\end{figure}
+
+\begin{itemize}
+    \item Creación de cuenta: Asigna los niveles requeridos para la creación de una cuenta.
+    \item Captura de datos: Recopila la información necesaria para gestionar la creación de una cuenta.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/2.png}
+    \caption{Workflow: [CuCo V2.1] Creación (Parte 2)}
+\end{figure}
+
+\begin{itemize}
+    \item Modifica Estado: Actualiza el formulario para el siguiente paso del proceso.
+    \item Captura de datos: Recopila la información necesaria para gestionar correctamente el flujo del proceso.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/3.png}
+    \caption{Workflow: [CuCo V2.1] Creación (Parte 3)}
+\end{figure}
+
+\begin{itemize}
+    \item Obten Codigo UN: Paso para obtener la variable del catalogo de unidad e integrar en la solicitud final.
+    \item Ingresa Fecha de creación: Se define dentro el registro la fecha en la que se ejecuto el paso.
+    \item Modificación de estados: Se modifica el estado del registro en su respectiva tabla.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/4.png}
+    \caption{Workflow: [CuCo V2.1] Creación (Parte 4)}
+\end{figure}
+
+\begin{itemize}
+    \item validación de reglas: Se valida si dentro el registro existen valores erroneos.
+    \item validación CUSA: Si el mandante es 420 se redirique al proceso de CUSA.
+    \item Notificación de inicio de validaciones: Para LATAM se envia correo de inicio de validaciones.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/5.png}
+    \caption{Workflow: [CuCo V2.1] Creación (Parte 5)}
+\end{figure}
+
+\begin{itemize}
+    \item Perfil por mandante: Asignación del mismo proceso dependiendo del mandante del validador.
+    \item Validación NEFI: El validador del mandante verifica la asignacion de la creación, aprueba si todo esta en orden; niega si se necesitan correciones.
+    \item Validación Datos Maestros: El validador del mandante verifica la asignacion de la creación, aprueba si todo esta en orden; niega si se necesitan correciones.
+    \item Notificación aprobación usuario: Notifica al usuario que creo la solicitud el fin de las validaciones.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/6.png}
+    \caption{Workflow: [CuCo V2.1] Creación (Parte 6)}
+\end{figure}
+
+\begin{itemize}
+    \item Validación Cusa: Condición para validar si ejecutar proceso de Latam o de Cusa.
+    \item Modificacion de estado: Proceso para modificar el estado final del registro.
+    \item Ingresar Cuenta maestra (Mandante): Proceso de insert a la tabla SKA1 dentro de EBX.
+    \item Ingresar Cuenta maestra (Descripción): Proceso de insert a la tabla SKAT dentro de EBX.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/7.png}
+    \caption{Workflow: [CuCo V2.1] Creación (Parte 7)}
+\end{figure}
+
+\begin{itemize}
+    \item Obten Token: Se calcula token de autorización para enviar la solicitud.
+    \item Definicion de variables: Se definen variables a utilizar en el envio de solicitudes.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/8.png}
+    \caption{Workflow: [CuCo V2.1] Creación (Parte 8)}
+\end{figure}
+
+\begin{itemize}
+    \item Update Token: Se actualiza el token en las variables de cabecera de la solicitud de creacion LATAM.
+    \item Reemplazo de variables: Se reemplaza las variables en la query de ejecución de solicitud.
+    \item Envio SAP: Se genera solitud con la query configurada enviando los campos relevantes para su creación.
+\end{itemize}
+
+\textit{Flujo - Cancelación}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/0.png}
+    \caption{Workflow: [CuCo V2.1] Creación (Cancelación)}
+\end{figure}
+
+\begin{itemize}
+    \item Modificar status histórico: Si el solicitante decide cancelar el flujo, se modifica el histórico de ser necesario a CANCELADO y se cierra el espacio de trabajo de este flujo.
+\end{itemize}
+
+\textit{Flujo - Corrección}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/C.png}
+    \caption{Workflow: [CuCo V2.1] Creación (Corrección)}
+\end{figure}
+
+\begin{itemize}
+    \item Corrección de CuCo: Si el flujo en alguna validación o algun validador rechazo la creación el flujo redirige a este paso, el usuario creador puede modificar la creación para reenviar de nuevo a validación.
+\end{itemize}
+
+\textit{Flujo CUSA}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/C01.png} 
+    \caption{Workflow: [CuCo V2.1] Creación - CUSA (Parte 1)} 
+\end{figure}
+
+
+\begin{itemize} 
+    \item Update Token: Se actualiza el token en las variables de cabecera de la solicitud de creación LATAM. 
+    \item Reemplazo de variables: Se reemplazan las variables en la query de ejecución de la solicitud. 
+    \item Envío SAP: Se genera la solicitud con la query configurada, enviando los campos relevantes para su creación. 
+\end{itemize}
+
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/C01.png} 
+    \caption{Workflow: [CuCo V2.1] Creación - CUSA (Parte 1)} 
+\end{figure}
+
+
+\begin{itemize} 
+    \item Cambio de consulta base: Se actualiza la consulta para ingresar los datos requeridos en la tabla del histórico. 
+    \item Cambia tabla histórico: Se actualiza la tabla de destino para ingresar los datos del histórico. 
+    \item Guarda Ticket: Se guarda el ticket a nivel PUC en una variable de contexto. 
+    \item Inserta en Ampliación cuenta: Se envía la información de nivel PUC a una tabla auxiliar de nivel sociedad. 
+    \item Notificación inicio Validaciones CUSA: Se actualiza el correo para las notificaciones de CUSA. 
+\end{itemize}
+
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/C02.png} 
+    \caption{Workflow: [CuCo V2.1] Creación - CUSA (Parte 2)} 
+\end{figure}
+
+
+\begin{itemize} 
+    \item Crea path de ampliación: Se actualiza la variable de contexto con el ticket actual. 
+    \item Reglas de calidad: Funcionamiento individual de las reglas de calidad automáticas especificadas en el RFC de CUCOs. 
+\end{itemize}
+
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/C03.png} 
+    \caption{Workflow: [CuCo V2.1] Creación - CUSA (Parte 3)} 
+\end{figure}
+
+
+\begin{itemize} 
+    \item Grupo de cuentas: Se obtiene el grupo de cuentas de la cuenta contable. 
+    \item Bandera Banco propio - ID Cuenta: Cálculo de la bandera de funcionalidad. Esta bandera es un auxiliar que ayuda a validar si es obligatorio especificar los campos Banco propio e ID Cuenta. 
+    \item Define consulta ampliación: Se actualiza la variable de contexto ligada a la creación del histórico. 
+    \item Creación Ampliación cuenta: Tarea de usuario para definir las sociedades y los campos a nivel sociedad que definirán la ampliación. 
+    \item Inserta Moneda ampliación en catálogo: Asignación automática de moneda dependiendo de la sociedad que se va a ampliar. 
+\end{itemize}
+
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/C04.png} 
+    \caption{Workflow: [CuCo V2.1] Creación - CUSA (Parte 4)} 
+\end{figure}
+
+
+\begin{itemize} 
+    \item check insert histórico 420: Validación de la inserción del registro en el histórico. 
+    \item Log is created ampliación: Actualización de la bandera del servicio de actualización del histórico. 
+    \item Banderas Reglas de calidad: Validación de que los campos de ampliación cumplan con las reglas de calidad establecidas. 
+    \item Modificar Usuario: Paso auxiliar para insertar el usuario en el histórico. 
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/C05.png} 
+    \caption{Workflow: [CuCo V2.1] Creación - CUSA (Parte 5)} 
+\end{figure}
+
+
+\begin{itemize}
+    \item Banco Propio - ID Usuario: Tarea de usuario para la asignación de los campos especificados.
+    \item Cambiar parámetro: Actualización de una variable de contexto.
+    \item Bandera Cuenta Colombia: Cálculo de una bandera para identificar si una sociedad pertenece a Colombia.
+    \item Cambio de estado: Se actualiza la presentación del formulario para el siguiente usuario.
+    \item Modifica status histórico - PENDING APPROVAL: Se modifica la variable de contexto utilizada para actualizar el histórico.
+
+\end{itemize}
+
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/CF01.png} 
+    \caption{Workflow: [CuCo V2.1] Creación - CUSA (Parte 6)} 
+\end{figure}
+
+
+\begin{itemize} 
+    \item Ingresar cuenta maestra (Mandante) CUSA: Se inserta la cuenta a nivel PUC en la tabla SKA1. 
+    \item Ingresar cuenta maestra (Descripciones) CUSA: Se inserta la cuenta a nivel PUC en la tabla SKAT. 
+    \item Modifica estado final CUSA: Se modifica el estado del registro para finalizar el proceso. 
+    \item Ingresar cuenta maestra (Sociedad) CUSA: Se inserta la cuenta a nivel sociedad en la tabla SKB1.
+\end{itemize}
+
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/CF02.png} 
+    \caption{Workflow: [CuCo V2.1] Creación - CUSA (Parte 7)} 
+\end{figure}
+
+
+\begin{itemize}  
+    \item ¿Es CUSA?: Validación para determinar si el proceso corresponde al mandante 420. 
+    \item Define consultaLaunchWorkflow: Se actualiza la query de ejecución para generar una solicitud con los datos de CUSA. 
+     \item Reemplaza dataspaceConsulta - CUSA: Se actualizan los valores de la query definida mediante algunas variables de contexto. 
+     \item Update Auth CUSA: Se actualiza el encabezado de la configuración de la solicitud establecida. 
+     \item Envío SAP - CUSA: Se genera y envía una solicitud a SAP para la creación de la cuenta contable.
+\end{itemize}
+
+\begin{figure}[H] 
+    \centering 
+    \includegraphics[width=0.8
+    \textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/CC.png} 
+    \caption{Workflow: [CuCo V2.1] Creación - CUSA (Correción CUSA)} 
+\end{figure}
+
+
+\begin{itemize} 
+    \item Correción cuenta contable: Tarea de usuario para corregir alguna mala asignación o se presenten errores en el registro. 
+    \item Modifica status histórico - REJECTED: Se modifica la variable de contexto utilizada para actualizar el histórico. 
+\end{itemize}
+
+
