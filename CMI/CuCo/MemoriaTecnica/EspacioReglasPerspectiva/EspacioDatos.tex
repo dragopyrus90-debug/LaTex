@@ -1,52 +1,57 @@
 \section{Espacio de datos}
 
-Los espacios de datos son contenedores que aíslan las diferentes versiones de la información de los conjuntos de datos. Para el caso del área de finanzas se han construido los siguientes espacios de datos “dataspaces”:
+Los espacios de datos son contenedores que aíslan las diferentes versiones de la información de los conjuntos de datos. Para el área de Finanzas se han construido los siguientes espacios de datos (``dataspaces''):
 
 \begin{enumerate}
-    \item [CA] Catálogos Maestros. Espacio que aloja los catálogos maestros dentro de CMI. 
-    \item 
-    \item [CuCo] Cuentas Contables – Landing V2.  Espacio de aterrizaje de los datos. 
-    
-    \item [CuCo] Cuentas Contables V2. Espacio que contiene los datos relevantes en las Cuentas Contables.
-    
-    \item [CuCo] Cuentas Contables – Calidad V2.  Espacio para aplicar las reglas de calidad. 
-    
-    \item [CA] Customized Administration. Espacio donde se configuran las solicitudes para proceso de integración.
-    
-    \item Historico. Espacio donde se aloja el historial de los datos, además de contener el proceso de aprobación masiva dado el caso. 
+    \item [CA] Catálogos Maestros. Espacio que aloja los catálogos maestros dentro de CMI.
 
+    \item [CuCo] Cuentas Contables – Landing V2. Espacio de aterrizaje de los datos.
+    
+    \item [CuCo] Cuentas Contables V2. Espacio que contiene los datos relevantes de las Cuentas Contables.
+    
+    \item [CuCo] Cuentas Contables – Calidad V2. Espacio destinado a la aplicación de las reglas de calidad.
+    
+    \item [CA] Customized Administration. Espacio donde se configuran las solicitudes para el proceso de integración.
+    
+    \item Histórico. Espacio donde se aloja el historial de los datos, además de contener el proceso de aprobación masiva, según corresponda.
 \end{enumerate}
 
 
 \section{Reglas de Calidad}
 
-En este apartado, se describen de manera funcional las reglas de calidad para el proceso de Cuentas Contables, las cuales se trabajaron con el equipo funcional de CMI. Éstas son:
+En este apartado se describen, de manera funcional, las reglas de calidad para el proceso de Cuentas Contables, las cuales se trabajaron con el equipo funcional de CMI. Estas son:
 
 \begin{itemize}
     \item \textbf{Correcta longitud y formato de una cuenta contable}
     
-    Una cuenta contable debe tener una cierta longitud y cierto formato para considerarse como una, por lo que se valida estos casos.
-    \item \textbf{Descripciones de cunetas contables validas}
+    Una cuenta contable debe tener una longitud y un formato determinados para considerarse válida, por lo que se realizan las validaciones correspondientes.
+
+    \item \textbf{Descripciones de cuentas contables válidas}
     
-    Se verifica que dentro el campo solo se encuentren cadenas de texto.
-    \item \textbf{Existencia de cuentas 49}
+    Se verifica que dentro del campo únicamente se encuentren cadenas de texto.
+
+    \item \textbf{Existencia de cuentas 4-9}
     
-    Se verifica si una cuenta contable inicia con los valores de 4 a 9.
+    Se verifica si una cuenta contable inicia con alguno de los valores comprendidos entre 4 y 9.
+
     \item \textbf{Existencia de cuentas 1-3}
 
-    Se verifica si una cuenta contable inicia con los valores de 1 a 3.
+    Se verifica si una cuenta contable inicia con alguno de los valores comprendidos entre 1 y 3.
+
     \item \textbf{Completitud en campos}
     
-    Se verifica que los campos especificados no sean vacíos.
-    \item \textbf{Cuentas Activas}
+    Se verifica que los campos especificados no se encuentren vacíos.
+
+    \item \textbf{Cuentas activas}
     
-    Se verifica las banderas respectivas se encuentren desactivadas para considerar una cuenta activa.
+    Se verifica que las banderas correspondientes se encuentren desactivadas para considerar una cuenta como activa.
 
 \end{itemize}
 
+
 \section{Perspectivas de datos}
 
-La perspectiva está asignada por roles o usuarios y solo estos pueden tener acceso y visibilidad de ella.
+La perspectiva está asignada por roles o usuarios, y únicamente estos pueden tener acceso y visibilidad sobre ella.
 
 \begin{figure}[H]
     \centering
@@ -54,41 +59,57 @@ La perspectiva está asignada por roles o usuarios y solo estos pueden tener acc
     \caption{Ejemplo de perspectiva de CuCo}
 \end{figure}
 
-Para cambiar de perspectiva, es necesario seleccionar el acceso a perspectivas activas, que despliega una lista de las disponibles para el usuario. Al hacer clic en una de ellas, se redirige automáticamente a la perspectiva elegida.
+Para cambiar de perspectiva, es necesario seleccionar el acceso a perspectivas activas, el cual despliega una lista de las perspectivas disponibles para el usuario. Al hacer clic en una de ellas, se redirige automáticamente a la perspectiva elegida.
 
 \begin{enumerate}
-    \item Perspectiva de CuCo V2 ([FIN] Cuentas Contables V2) 
+    \item Perspectiva de CuCo V2 ([FIN] Cuentas Contables V2)
     
     Esta perspectiva consta de los siguientes elementos:
 
     \begin{enumerate}
-        \item Bandeja de entrada: Tareas de usuario activas que requiere la participación de éste o uno del mismo rol.
+        \item Bandeja de entrada: Tareas de usuario activas que requieren la participación de este o de otro usuario perteneciente al mismo rol.
+
         \item Cuenta Maestra: Tabla con información referente a las cuentas contables.
+
         \item Ampliación de Cuenta Maestra: Tabla con información referente a las cuentas contables que fueron ampliadas.
+
         \item Flujos de Trabajo
         \begin{itemize}
-            \item Flujos de Trabajo: Vista de flujos de trabajo pertenecientes al proceso.
-            \item Flujos de Trabajo Activos: Flujos de trabajo que se encuentran ejecutándose.
-            \item lujos de Trabajo Completos: Flujos de trabajo que completaron su proceso. 
+            \item Flujos de Trabajo: Vista de los flujos de trabajo pertenecientes al proceso.
+            \item Flujos de Trabajo Activos: Flujos de trabajo que se encuentran en ejecución.
+            \item Flujos de Trabajo Completos: Flujos de trabajo que han completado su proceso.
         \end{itemize}
+
         \item Catálogos Maestros
         \begin{itemize}
-            \item Mandante: Tabla de información perteneciente a Catálogos Maestros referente a la información del mandante.
-            \item Nivel 1: Catalogo funcional que contiene la información del primer nivel de una cuenta contable, este catálogo depende del tipo de Banco.
-            \item Nivel 2: Catalogo funcional que contiene la información del segundo nivel de una cuenta contable, este espacio depende del primer nivel. 
-            \item Nivel 3: Catalogo funcional que contiene la información del tercer nivel de una cuenta contable, este espacio depende del segundo nivel.
-            \item Nivel 4: Catalogo funcional que contiene la información del cuarto nivel de una cuenta contable, este espacio depende del tercer nivel.
-            \item Nivel 5: Catalogo funcional que contiene la información del quinto nivel de una cuenta contable, este espacio depende del cuarto nivel.
-            \item Nivel 6: Catalogo funcional que contiene la información del sexto nivel de una cuenta contable, este espacio depende del quinto nivel además de contener la descripción de la cuenta y cuenta alternativa.
+            \item Mandante: Tabla de información perteneciente a Catálogos Maestros, referente a los datos del mandante.
+
+            \item Nivel 1: Catálogo funcional que contiene la información del primer nivel de una cuenta contable. Este catálogo depende del tipo de banco.
+
+            \item Nivel 2: Catálogo funcional que contiene la información del segundo nivel de una cuenta contable. Este nivel depende del primero.
+
+            \item Nivel 3: Catálogo funcional que contiene la información del tercer nivel de una cuenta contable. Este nivel depende del segundo.
+
+            \item Nivel 4: Catálogo funcional que contiene la información del cuarto nivel de una cuenta contable. Este nivel depende del tercero.
+
+            \item Nivel 5: Catálogo funcional que contiene la información del quinto nivel de una cuenta contable. Este nivel depende del cuarto.
+
+            \item Nivel 6: Catálogo funcional que contiene la información del sexto nivel de una cuenta contable. Este nivel depende del quinto. Además, contiene la descripción de la cuenta y la cuenta alternativa.
         \end{itemize}
-        \item Historico
+
+        \item Histórico
         \begin{itemize}
-            \item Cuenta Contable Ampliación/Multi sociedad: Contiene el historico de operaciones donde se usan varias sociedades.
-            \item Cuenta Contable PUC: Contiene el historico de operaciones a nivel PUC creación/ modificación/ bloqueo/ desbloqueo.
-            \item Cuenta Contable Multimandante: Contiene el historico de operaciones a nivel PUC creación/ modificación/ bloqueo/ desbloqueo a varios mandantes a la vez.
-            \item Cuenta Contable Modificación/ bloqueo/ desbloqueo: Contiene el historico de operaciones a nivel sociedad enfocado en una sola sociedad a la vez.
-            \item Cuenta Contable CUSA: Contiene el historico de operaciones relacionados al mandante CUSA.
+            \item Cuenta Contable Ampliación/Multisociedad: Contiene el histórico de las operaciones en las que se utilizan varias sociedades.
+
+            \item Cuenta Contable PUC: Contiene el histórico de las operaciones a nivel PUC: creación, modificación, bloqueo y desbloqueo.
+
+            \item Cuenta Contable Multimandante: Contiene el histórico de las operaciones a nivel PUC: creación, modificación, bloqueo y desbloqueo, realizadas en varios mandantes simultáneamente.
+
+            \item Cuenta Contable Modificación/Bloqueo/Desbloqueo: Contiene el histórico de las operaciones a nivel Sociedad, enfocadas en una sola sociedad a la vez.
+
+            \item Cuenta Contable CUSA: Contiene el histórico de las operaciones relacionadas con el mandante CUSA.
         \end{itemize}
+
         \item Aprobaciones masivas
         \begin{itemize}
             \item Nivel PUC
@@ -96,6 +117,7 @@ Para cambiar de perspectiva, es necesario seleccionar el acceso a perspectivas a
                 \item NEFI Aprobación Masiva: Vista para el proceso masivo enfocado en el validador NEFI.
                 \item Datos Maestros Aprobación Masiva: Vista para el proceso masivo enfocado en el validador de Datos Maestros.
             \end{itemize}
+
             \item Nivel Sociedad
             \begin{itemize}
                 \item NEFI Aprobación Masiva: Vista para el proceso masivo enfocado en el validador NEFI.
@@ -103,26 +125,27 @@ Para cambiar de perspectiva, es necesario seleccionar el acceso a perspectivas a
             \end{itemize}
         \end{itemize}
         
-        \item Parámetro y Valor Tabla de información perteneciente a Customized Administration
+        \item Parámetro y Valor: Tabla de información perteneciente a Customized Administration.
     \end{enumerate}
 
     \item Perspectiva Avanzada
 
-    Al estar dentro de la herramienta se tiene una vista inicial donde se encuentran los apartados más relevantes del proceso de Cuentas Contables.
+    Al ingresar a la herramienta, se muestra una vista inicial en la que se encuentran los apartados más relevantes del proceso de Cuentas Contables.
 \end{enumerate}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{EspacioReglasPerspectiva/ImgPerspectiva/PD02.png}
-    \caption{Vista Inicial al acceder a TIBCO EBX}
+    \caption{Vista inicial al acceder a TIBCO EBX}
 \end{figure}
 
-Si el usuario al cuenta con los permisos necesarios, al dar clic sobre el apartado de perspectivas, le permitirá ver el acceso a otras perspectivas. 
-En este caso se hace referencia a la perspectiva avanzada, 
-la cual tiene el nombre \textbf{“Advanced Perspective”} si se encuentra la herramienta en inglés; si se encuentra en español será “Perspectiva Avanzada”.
+Si el usuario cuenta con los permisos necesarios, al hacer clic sobre el apartado de perspectivas, podrá visualizar el acceso a otras perspectivas.
 
-Al dar clic sobre este acceso se redirecciona a la vista de administrador. Se puede confirmar el acceso a este apartado al ver los íconos señalados en la siguiente imagen. 
-Esta vista está disponible para los usuarios con permisos de administrador. 
+En este caso, se hace referencia a la perspectiva avanzada, la cual tiene el nombre \textbf{``Advanced Perspective''} si la herramienta se encuentra en inglés; si se encuentra en español, se denomina \textbf{``Perspectiva Avanzada''}.
+
+Al hacer clic sobre este acceso, se redirecciona al usuario a la vista de administrador. Se puede confirmar el acceso a este apartado al visualizar los íconos señalados en la siguiente imagen.
+
+Esta vista está disponible para los usuarios que cuentan con permisos de administrador.
 
 \begin{figure}[H]
     \centering

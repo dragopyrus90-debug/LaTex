@@ -1,35 +1,35 @@
 \babel@toc {spanish}{}\relax 
 \contentsline {section}{\numberline {1}Recorrido por Perspectiva de Cuentas Contables}{5}{section.1}%
-\contentsline {section}{\numberline {2}Cuentas Contables - Nivel PUC}{19}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Creación de Cuenta Contable}{19}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Proceso de Validación - Creación PUC}{30}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Modificación Nivel PUC}{38}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}Bloqueo - Nivel PUC}{41}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}Validación de Modificación/Bloqueo - Nivel PUC}{46}{subsection.2.5}%
-\contentsline {section}{\numberline {3}Cuentas Contables Multi Mandante - Nivel PUC}{51}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Creación Multi Mandante}{51}{subsection.3.1}%
-\contentsline {subsection}{\numberline {3.2}Validación - Creación Multi Mandante}{60}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}Modificación Multi Mandante}{65}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}Bloqueo Multi Mandante}{69}{subsection.3.4}%
-\contentsline {subsection}{\numberline {3.5}Validación - Modificación/Bloqueo Multi Mandante}{73}{subsection.3.5}%
-\contentsline {section}{\numberline {4}Cuentas Contables - Nivel Sociedad}{78}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Ampliación}{79}{subsection.4.1}%
-\contentsline {subsection}{\numberline {4.2}Validación de Ampliación}{90}{subsection.4.2}%
-\contentsline {subsection}{\numberline {4.3}Modificación simple - Nivel Sociedad}{96}{subsection.4.3}%
-\contentsline {subsection}{\numberline {4.4}Bloqueo/Desbloqueo simple - Nivel Sociedad}{100}{subsection.4.4}%
-\contentsline {subsection}{\numberline {4.5}Validación Nivel Sociedad - Modificación/Bloqueo/Desbloqueo simple}{106}{subsection.4.5}%
-\contentsline {subsection}{\numberline {4.6}Modificación Multi Sociedad}{110}{subsection.4.6}%
-\contentsline {subsection}{\numberline {4.7}Bloqueo Multi Sociedad}{121}{subsection.4.7}%
-\contentsline {subsection}{\numberline {4.8}Validación Multi Sociedad - Modificación / Bloqueo}{128}{subsection.4.8}%
-\contentsline {section}{\numberline {5}Cuentas Contables - Cusa}{134}{section.5}%
-\contentsline {subsection}{\numberline {5.1}Creación de Cuenta Contable - CUSA}{134}{subsection.5.1}%
-\contentsline {subsection}{\numberline {5.2}Validación de Creación CUSA}{152}{subsection.5.2}%
-\contentsline {subsection}{\numberline {5.3}Modificación CUSA}{160}{subsection.5.3}%
-\contentsline {subsection}{\numberline {5.4}Bloqueo CUSA}{171}{subsection.5.4}%
-\contentsline {subsection}{\numberline {5.5}Validación CUSA - Modificación / Bloqueo}{181}{subsection.5.5}%
-\contentsline {section}{\numberline {6}Cuentas Contables - Carga Masiva}{188}{section.6}%
-\contentsline {subsection}{\numberline {6.1}Precarga Masiva Nivel PUC}{188}{subsection.6.1}%
+\contentsline {section}{\numberline {2}Cuentas Contables - Nivel PUC}{18}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Creación de Cuenta Contable}{18}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Proceso de Validación - Creación PUC}{29}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Modificación Nivel PUC}{37}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Bloqueo - Nivel PUC}{40}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Validación de Modificación/Bloqueo - Nivel PUC}{45}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Cuentas Contables Multi Mandante - Nivel PUC}{50}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Creación Multi Mandante}{50}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Validación - Creación Multi Mandante}{59}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Modificación Multi Mandante}{64}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Bloqueo Multi Mandante}{68}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Validación - Modificación/Bloqueo Multi Mandante}{72}{subsection.3.5}%
+\contentsline {section}{\numberline {4}Cuentas Contables - Nivel Sociedad}{77}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Ampliación}{78}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Validación de Ampliación}{89}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Modificación simple - Nivel Sociedad}{95}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Bloqueo/Desbloqueo simple - Nivel Sociedad}{99}{subsection.4.4}%
+\contentsline {subsection}{\numberline {4.5}Validación Nivel Sociedad - Modificación/Bloqueo/Desbloqueo simple}{105}{subsection.4.5}%
+\contentsline {subsection}{\numberline {4.6}Modificación Multi Sociedad}{109}{subsection.4.6}%
+\contentsline {subsection}{\numberline {4.7}Bloqueo Multi Sociedad}{120}{subsection.4.7}%
+\contentsline {subsection}{\numberline {4.8}Validación Multi Sociedad - Modificación / Bloqueo}{127}{subsection.4.8}%
+\contentsline {section}{\numberline {5}Cuentas Contables - CUSA}{133}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Creación de Cuenta Contable - CUSA}{133}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Validación de Creación CUSA}{151}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Modificación CUSA}{159}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Bloqueo CUSA}{170}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}Validación CUSA - Modificación / Bloqueo}{180}{subsection.5.5}%
+\contentsline {section}{\numberline {6}Cuentas Contables - Carga Masiva}{187}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Precarga Masiva Nivel PUC}{187}{subsection.6.1}%
 \contentsline {subsection}{\numberline {6.2}Pre Carga Masiva Nivel Sociedad}{199}{subsection.6.2}%
 \contentsline {subsection}{\numberline {6.3}Pre Carga Masiva - CUSA}{211}{subsection.6.3}%
 \contentsline {subsection}{\numberline {6.4}Validación de datos - Precarga}{222}{subsection.6.4}%
-\contentsline {subsection}{\numberline {6.5}Aprobaciones Masivas}{228}{subsection.6.5}%
+\contentsline {subsection}{\numberline {6.5}Aprobaciones Masivas}{230}{subsection.6.5}%

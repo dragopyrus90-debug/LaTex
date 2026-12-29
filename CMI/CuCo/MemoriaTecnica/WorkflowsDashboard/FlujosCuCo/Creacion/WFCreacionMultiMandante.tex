@@ -1,7 +1,6 @@
 \subsubsection{[CuCo V2.1] Creación}
 
-Flujo de trabajo encargado de realizar el proceso de creación de una cuenta contable haciendo uso de todos los mandantes LATAM del dominio, además de catálogos externos para facilitar su creación. Dentro del proceso se hace uso de diversos roles para la creación y revisión de la creación. Además, incluye el envío de dicha cuenta a SAP para la creación de su lado.
-
+Flujo de trabajo encargado de realizar el proceso de creación de una cuenta contable utilizando todos los mandantes LATAM del dominio, además de catálogos externos para facilitar su creación. Dentro del proceso se hace uso de diversos roles para llevar a cabo la creación y revisión de la cuenta. Además, incluye el envío de dicha cuenta a SAP para su creación en dicho sistema.
 
 \begin{figure}[H]
     \centering
@@ -22,12 +21,12 @@ Flujo de trabajo encargado de realizar el proceso de creación de una cuenta con
 \end{figure}
 
 \begin{itemize}
-    \item check insert histórico: Validación de creación del registro en el histórico.
-    \item LOG is created: Se actualiza bandera de proceso interno.
+    \item check insert histórico: Validación de la creación del registro en el histórico.
+    \item LOG is created: Se actualiza la bandera del proceso interno.
     \item Obtiene Número de cuenta: Se obtiene el valor del registro.
-    \item Insertar Mandantes Faltantes: Proceso para ingresar los mandantes latam que no estan creados con la cuenta contable a procesar.
-    \item Modifica status histórico - PENDING APPROVAL: Se actualiza query de proceso para el histórico.
-    \item Mandantes a Procesar - Ticket: Tarea de usuario para verficar si los mandantes a procesar los correctos o se necesita filtrar algunos.
+    \item Insertar Mandantes Faltantes: Proceso para ingresar los mandantes LATAM en los que aún no se encuentra creada la cuenta contable que se va a procesar.
+    \item Modifica status histórico - PENDING APPROVAL: Se actualiza la query del proceso para el histórico.
+    \item Mandantes a Procesar - Ticket: Tarea de usuario para verificar si los mandantes que se van a procesar son los correctos o si es necesario filtrar algunos.
 \end{itemize}
 
 \begin{figure}[H]
@@ -37,11 +36,11 @@ Flujo de trabajo encargado de realizar el proceso de creación de una cuenta con
 \end{figure}
 
 \begin{itemize}
-    \item Validaciones: Se presentan validaciones de reglas y de completitud de campos.
-    \item Modifica Estado: Se modifica el formulario para visualización del validador.
-    \item Inserta Fecha Creación: Se insertar la fecha actual en el proceso.
-    \item Modifica Integracion - En creacion: Se actualiza el estado del proceso.
-    \item Modifica status histórico - CANCELLED: En caso de cancelar el proceso, se modifica el histórico a CANCELADO.
+    \item Validaciones: Se ejecutan las validaciones de reglas y de completitud de campos.
+    \item Modifica Estado: Se modifica el formulario para su visualización por parte del validador.
+    \item Inserta Fecha Creación: Se inserta la fecha actual en el proceso.
+    \item Modifica Integración - En creación: Se actualiza el estado del proceso.
+    \item Modifica status histórico - CANCELLED: En caso de cancelar el proceso, se modifica el estado del histórico a CANCELADO.
 \end{itemize}
 
 \begin{figure}[H]
@@ -51,11 +50,11 @@ Flujo de trabajo encargado de realizar el proceso de creación de una cuenta con
 \end{figure}
 
 \begin{itemize}
-    \item Notificación inicio validaciones: Se notifica al usuario de creación el inicio de validaciones.
-    \item Validación NEFI: Tarea de Usuario para validadores.
-    \item Notificaciones: Envio de notificaciones hacia el usuario creador.
-    \item Modifica status histórico - APPROVED: Se actualiza query de proceso enfocado en el histórico.
-    \item Validación Datos Maestros: Tarea de Usuario para validadores.
+    \item Notificación inicio validaciones: Se notifica al usuario creador el inicio de las validaciones.
+    \item Validación NEFI: Tarea de usuario para los validadores.
+    \item Notificaciones: Envío de notificaciones al usuario creador.
+    \item Modifica status histórico - APPROVED: Se actualiza la query del proceso enfocada en el histórico.
+    \item Validación Datos Maestros: Tarea de usuario para los validadores.
 \end{itemize}
 
 \begin{figure}[H]
@@ -65,11 +64,11 @@ Flujo de trabajo encargado de realizar el proceso de creación de una cuenta con
 \end{figure}
 
 \begin{itemize}
-    \item Notificación inicio validaciones: Se notifica al usuario de creación el inicio de validaciones.
-    \item Validación NEFI: Tarea de Usuario para validadores.
-    \item Notificaciones: Envio de notificaciones hacia el usuario creador.
-    \item Modifica status histórico - APPROVED: Se actualiza query de proceso enfocado en el histórico.
-    \item Validación Datos Maestros: Tarea de Usuario para validadores.
+    \item Notificación inicio validaciones: Se notifica al usuario creador el inicio de las validaciones.
+    \item Validación NEFI: Tarea de usuario para los validadores.
+    \item Notificaciones: Envío de notificaciones al usuario creador.
+    \item Modifica status histórico - APPROVED: Se actualiza la query del proceso enfocada en el histórico.
+    \item Validación Datos Maestros: Tarea de usuario para los validadores.
     \item 
 \end{itemize}
 
@@ -80,26 +79,24 @@ Flujo de trabajo encargado de realizar el proceso de creación de una cuenta con
 \end{figure}
 
 \begin{itemize}
-    \item Notificación aprobación validaciones: Se notifica al usuario el final de las validaciones.
-    \item Modificar Estado Final, Modifica Integracion : Se actualiza el estado de integracion de proceso.
-    \item Ingresar Cuenta maestra (Mandante): Se ingresa en tabla principal las cuentas contables para cada mandante procesado.
-    \item Ingresar Cuenta maestra (Descripción): Se ingresa en tabla principal las cuentas contables para cada mandante procesado.
-    \item Obten Token: Se genera token utilizando las credenciales.
-    \item Update Auth: Se actualiza encabezado de autorización para generar la solicitud.
-    \item remplaza placeholder: Se actualiza query usando variables de contexto.
-    \item Envio a sap: Se generan solicitudes para los mandantes procesados.
+    \item Notificación aprobación validaciones: Se notifica al usuario el término de las validaciones.
+    \item Modificar Estado Final, Modifica Integración: Se actualiza el estado de integración del proceso.
+    \item Ingresar Cuenta maestra (Mandante): Se insertan en la tabla principal las cuentas contables correspondientes a cada mandante procesado.
+    \item Ingresar Cuenta maestra (Descripción): Se insertan en la tabla principal las descripciones de las cuentas contables correspondientes a cada mandante procesado.
+    \item Obten Token: Se genera un token utilizando las credenciales.
+    \item Update Auth: Se actualiza el encabezado de autorización para generar la solicitud.
+    \item Reemplaza placeholder: Se actualiza la query utilizando variables de contexto.
+    \item Envío a SAP: Se generan las solicitudes correspondientes a los mandantes procesados.
 \end{itemize}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/CreacionMultimandante/C.png}
-    \caption{Workflow: [CuCo V2.1] Creación Multimandante (Correción)}
+    \caption{Workflow: [CuCo V2.1] Creación Multimandante (Corrección)}
 \end{figure}
 
 \begin{itemize}
     \item Modifica Estado: Se habilita la edición del formulario para el usuario.
-    \item Modifica status histórico - REJECTED: Se actualiza query de proceso enfocado en el histórico.
-    \item Correcion de CuCo: tarea de usuario para realizar corecciones a los datos colocados o si se nego la creación.
+    \item Modifica status histórico - REJECTED: Se actualiza la query del proceso enfocada en el histórico.
+    \item Corrección de CuCo: Tarea de usuario para realizar correcciones en los datos ingresados o en caso de que se haya rechazado la creación.
 \end{itemize}
-
-

@@ -1,7 +1,6 @@
 \subsubsection{[CuCo V2.1] Modificación Multimandante}
 
-Flujo de trabajo encargado de realizar el proceso de modificación de una cuenta contable haciendo uso de todos los mandantes LATAM del dominio. Dentro del proceso se hace uso de diversos roles para la modificación y revisión de la modificación. Incluye el envío de dicha cuenta a SAP para la actualización de su lado.
-
+Flujo de trabajo encargado de realizar el proceso de modificación de una cuenta contable utilizando todos los mandantes LATAM del dominio. Dentro del proceso se hace uso de diversos roles para llevar a cabo la modificación y revisión de la cuenta. Además, incluye el envío de dicha cuenta a SAP para actualizar la información en dicho sistema.
 
 \begin{figure}[H]
     \centering
@@ -10,9 +9,8 @@ Flujo de trabajo encargado de realizar el proceso de modificación de una cuenta
 \end{figure}
 
 \begin{itemize}
-    \item Captura de datos: Actualiza variables de contexto.
+    \item Captura de datos: Actualiza las variables de contexto.
 \end{itemize}
-
 
 \begin{figure}[H]
     \centering
@@ -21,10 +19,10 @@ Flujo de trabajo encargado de realizar el proceso de modificación de una cuenta
 \end{figure}
 
 \begin{itemize}
-    \item Captura de datos: Actualiza variables de contexto.
-    \item Crea registro en tabla Auxiliar: Se crea registro padre en tabla auxiliar para su modificación.
-    \item Crea registros hijos de auxiliar: Se crean registros auxiliares de los mandantes habilitados a nivel PUC.
-    \item Modifica Descripción: Se carga en registro auxiliar las descripciones de la cuenta habilitadas en catálogo de Nivel 6.
+    \item Captura de datos: Actualiza las variables de contexto.
+    \item Crea registro en tabla Auxiliar: Se crea un registro padre en la tabla auxiliar para gestionar la modificación.
+    \item Crea registros hijos de auxiliar: Se crean registros auxiliares correspondientes a los mandantes habilitados a nivel PUC.
+    \item Modifica Descripción: Se cargan en el registro auxiliar las descripciones de la cuenta habilitadas en el catálogo de Nivel 6.
 \end{itemize}
 
 \begin{figure}[H]
@@ -34,11 +32,11 @@ Flujo de trabajo encargado de realizar el proceso de modificación de una cuenta
 \end{figure}
 
 \begin{itemize}
-    \item Tipo de Formulario: Se actualiza el formulario de acuerdo a la operación realizada.
-    \item Crear Path en corrección: Se actualiza variable de contexto.
-    \item Configurar addtionalDataset: Se actualiza variable de contexto.
-    \item Generar consulta: Se actualiza variable de contexto.
-    \item Modificar Usuario 01: Se inserta usuario de creación de proceso y fecha actual en el registro.
+    \item Tipo de Formulario: Se actualiza el formulario de acuerdo con la operación realizada.
+    \item Crear Path en corrección: Se actualiza una variable de contexto.
+    \item Configurar addtionalDataset: Se actualiza una variable de contexto.
+    \item Generar consulta: Se actualiza una variable de contexto.
+    \item Modificar Usuario 01: Se inserta el usuario que creó el proceso y la fecha actual en el registro.
     \item (TipoOperacion) de Cuenta: Tarea de usuario para realizar la modificación requerida.
 \end{itemize}
 
@@ -49,11 +47,11 @@ Flujo de trabajo encargado de realizar el proceso de modificación de una cuenta
 \end{figure}
 
 \begin{itemize}
-    \item Tipo de Formulario: Se actualiza el formulario de acuerdo a la operación realizada.
-    \item Crear Path en corrección: Se actualiza variable de contexto.
-    \item Configurar addtionalDataset: Se actualiza variable de contexto.
-    \item Generar consulta: Se actualiza variable de contexto.
-    \item Modificar Usuario 01: Se inserta usuario de creación de proceso y fecha actual en el registro.
+    \item Tipo de Formulario: Se actualiza el formulario de acuerdo con la operación realizada.
+    \item Crear Path en corrección: Se actualiza una variable de contexto.
+    \item Configurar addtionalDataset: Se actualiza una variable de contexto.
+    \item Generar consulta: Se actualiza una variable de contexto.
+    \item Modificar Usuario 01: Se inserta el usuario que creó el proceso y la fecha actual en el registro.
     \item (TipoOperacion) de Cuenta: Tarea de usuario para realizar la modificación requerida.
 \end{itemize}
 
@@ -64,14 +62,14 @@ Flujo de trabajo encargado de realizar el proceso de modificación de una cuenta
 \end{figure}
 
 \begin{itemize}
-    \item Continuar: Validación si tarea de usuario se acepto.
-    \item Modificar Usuario 02: Se inserta usuario de creación de proceso y fecha actual en el registro.
-    \item inserta usuario a histórico: Validación verificando que se creo el registro en la tabla historica.
-    \item Visualizar mandantes asociados: Tarea de usuario donde se muestran los mandantes que se veran afectados en el proceso.
-    \item Modifica Estado: Se actualiza el tipo de formulario a utilizar por el siguiente usuario.
-    \item Asigna Path: Se actualiza variable de contexto.
-    \item Modifica status histórico - CANCELLED: Se actualiza el registro de histórico a CANCELADO.
-    \item Validación de reglas: Se valida si el registro presenta algun error en campos. 
+    \item Continuar: Validación para determinar si la tarea de usuario fue aceptada.
+    \item Modificar Usuario 02: Se inserta el usuario que creó el proceso y la fecha actual en el registro.
+    \item Inserta usuario a histórico: Se verifica que el registro se haya creado en la tabla histórica y se inserta el usuario correspondiente.
+    \item Visualizar mandantes asociados: Tarea de usuario en la que se muestran los mandantes que se verán afectados durante el proceso.
+    \item Modifica Estado: Se actualiza el tipo de formulario que utilizará el siguiente usuario.
+    \item Asigna Path: Se actualiza una variable de contexto.
+    \item Modifica status histórico - CANCELLED: Se actualiza el estado del registro histórico a CANCELADO.
+    \item Validación de reglas: Se verifica si el registro presenta algún error en sus campos.
 \end{itemize}
 
 \begin{figure}[H]
@@ -81,12 +79,12 @@ Flujo de trabajo encargado de realizar el proceso de modificación de una cuenta
 \end{figure}
 
 \begin{itemize}
-    \item es modificación?: Validación de tipo de operación realizada.
-    \item Modificar Usuario 02: Se inserta usuario de creación de proceso y fecha actual en el registro.
-    \item Formulario de Modificación Validación, Formulario de Bloqueo Validación: Se define el tipo de formulario que se mostrara a los validadores.
-    \item Notificaciones: Se notifica al usuario creador el estado de las validaciones del proceso.
-    \item Validación NEFI, Validación Datos Maestros: Tarea de usuario para realizar las validaciones pertinentes.
-    \item Modifica status histórico - APPROVED: Modificación al estado de proceso sobre el registro de histórico.
+    \item es modificación?: Validación para determinar el tipo de operación realizada.
+    \item Modificar Usuario 02: Se inserta el usuario que creó el proceso y la fecha actual en el registro.
+    \item Formulario de Modificación Validación, Formulario de Bloqueo Validación: Se define el tipo de formulario que se mostrará a los validadores.
+    \item Notificaciones: Se notifica al usuario creador sobre el estado de las validaciones del proceso.
+    \item Validación NEFI, Validación Datos Maestros: Tareas de usuario para realizar las validaciones pertinentes.
+    \item Modifica status histórico - APPROVED: Se actualiza el estado del proceso en el registro histórico.
 \end{itemize}
 
 \begin{figure}[H]
@@ -96,12 +94,12 @@ Flujo de trabajo encargado de realizar el proceso de modificación de una cuenta
 \end{figure}
 
 \begin{itemize}
-    \item Notificaciones: Se notifica al usuario creador el estado de las validaciones del proceso.
-    \item Modificar Estado Final: Actualiza el estado del proceso.
-    \item Actualizar SKA1: Actualización de la tabla principal con los cambios realizados.
-    \item Actualizar SKAT: Actualización de la tabla principal con los cambios realizados.
-    \item Obten TXT50, TXT20: Se obtiene el valor del registro.
-    \item Define TXT50, TXT20: Se actualiza el valor obtenido en el registro sobre el catálogo de nivel 6.
+    \item Notificaciones: Se notifica al usuario creador sobre el estado de las validaciones del proceso.
+    \item Modificar Estado Final: Se actualiza el estado final del proceso.
+    \item Actualizar SKA1: Se actualiza la tabla principal con los cambios realizados.
+    \item Actualizar SKAT: Se actualiza la tabla principal con los cambios realizados.
+    \item Obten TXT50, TXT20: Se obtienen los valores del registro.
+    \item Define TXT50, TXT20: Se actualizan los valores obtenidos en el catálogo de Nivel 6.
 \end{itemize}
 
 \begin{figure}[H]
@@ -111,8 +109,8 @@ Flujo de trabajo encargado de realizar el proceso de modificación de una cuenta
 \end{figure}
 
 \begin{itemize}
-    \item Genera Token Auth 2.0: Se genera token utilizando las credenciales.
-    \item Actualiza Token: Se actualiza campo de autorización de la Configuración de solicitud.
-    \item remplaza placeholder, namepublication: Se actualiza variable de contexto.
-    \item envio a sap: Se genera solicitudes de los mandantes afectados.
+    \item Genera Token Auth 2.0: Se genera un token utilizando las credenciales.
+    \item Actualiza Token: Se actualiza el campo de autorización de la configuración de la solicitud.
+    \item Reemplaza placeholder, namepublication: Se actualizan las variables de contexto.
+    \item Envío a SAP: Se generan las solicitudes correspondientes a los mandantes afectados.
 \end{itemize}

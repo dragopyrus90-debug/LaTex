@@ -1,0 +1,173 @@
+\subsection{[CuCo V2.1] Ampliación de Cuenta}
+
+Flujo de trabajo encargado de realizar la ampliación de una cuenta contable. Dentro del proceso se incluyen las validaciones correspondientes a cada rol involucrado, así como el envío de información a SAP.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/ImgAmpliacion/1.png}
+    \caption{Workflow: [CuCo V2.1] Ampliación - Inicio}
+\end{figure}
+
+\begin{itemize}
+    \item Captura de datos: Actualiza las variables de contexto con los datos del registro.
+    \item Genera Consulta: Actualiza la variable de contexto con la consulta que se utilizará.
+    \item Número de cuenta: Obtiene el número de cuenta que se va a ampliar.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/ImgAmpliacion/2.png}
+    \caption{Workflow: [CuCo V2.1] Ampliación (Parte 2)}
+\end{figure}
+
+\begin{itemize}
+    \item Crea registro en tabla Auxiliar Base Cuenta Maestra: Crea un registro en la tabla auxiliar de nivel PUC que se utilizará durante el proceso para obtener algunos datos.
+    \item Mandante Auxiliar: Actualiza la variable de contexto.
+    \item Obtiene Descripción: Obtiene los campos de la tabla SKAT.
+    \item Captura Ticket: Actualiza la variable de contexto.
+    \item Inserta en Ampliación de Cuenta: Crea un registro en la tabla auxiliar de nivel sociedad que se utilizará durante el proceso.
+    \item Crea Path de creación: Actualiza la variable de contexto.
+    \item Regla de calidad: Asignación automática de las reglas de calidad definidas en el RFC de Cuentas Contables.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/ImgAmpliacion/3.png}
+    \caption{Workflow: [CuCo V2.1] Ampliación (Parte 3)}
+\end{figure}
+
+\begin{itemize}
+    \item Regla de calidad: Asignación automática de las reglas de calidad definidas en el RFC de Cuentas Contables.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/ImgAmpliacion/4.png}
+    \caption{Workflow: [CuCo V2.1] Ampliación (Parte 4)}
+\end{figure}
+
+\begin{itemize}
+    \item Grupo de cuentas: Actualiza la variable de contexto obteniendo el campo correspondiente del registro.
+    \item Bandera Banco propio - ID Cuenta: Calcula si la cuenta cumple las condiciones para realizar una asignación manual de estos campos.
+    \item Define campos de Nivel 6: Obtiene los campos del catálogo de nivel 6 y actualiza los valores necesarios.
+    \item Creación Ampliación Cuenta: Tarea de usuario para asignar los campos necesarios para la ampliación.
+    \item Verifica relaciones entre CuCo y sociedad: Valida que las sociedades agregadas no se encuentren previamente ampliadas en los datos de EBX.
+    \item Inserta Moneda ampliación en catálogo: Asigna automáticamente la moneda de acuerdo con la moneda correspondiente a la sociedad.
+    \item Check Insert Histórico: Valida si se insertó el registro en la tabla del histórico.
+    \item LOG is created: Actualiza una bandera del servicio interno.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/ImgAmpliacion/5.png}
+    \caption{Workflow: [CuCo V2.1] Ampliación (Parte 5)}
+\end{figure}
+
+\begin{itemize}
+    \item Modifica status histórico - PENDING APPROVAL: Actualiza la consulta para modificar el estado del histórico.
+    \item Validación - Relación entre cuentas y sociedades: Valida la regla de no duplicidad en las sociedades agregadas.
+    \item Existe Relación entre CuCo y Sociedad: Tarea de usuario que se despliega si alguna de las sociedades agregadas en la ampliación ya existe en los datos de EBX.
+    \item Modificar Usuario: Inserta el usuario creador en el registro de ampliación.
+    \item Inserta Usuario en Histórico: Inserta el usuario en el registro creado en la tabla del histórico.
+    \item Validación de campos: Valida que el registro no contenga errores.
+    \item Banderas Reglas Calidad: Valida que las reglas de calidad cumplan con las asignaciones establecidas.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/ImgAmpliacion/6.png}
+    \caption{Workflow: [CuCo V2.1] Ampliación (Parte 6)}
+\end{figure}
+
+\begin{itemize}
+    \item Validación de reglas: Valida las banderas correspondientes a las reglas de calidad.
+    \item Grupo Cuenta aplica a banco propio?: Valida si aplica la bandera de la regla correspondiente a Banco propio.
+    \item Banco Propio - ID Cuenta: Tarea de usuario para asignar los campos de \textbf{Banco propio} e \textbf{ID Cuenta}.
+    \item Cambiar parámetro: Actualiza la variable de contexto.
+    \item Mandante: Actualiza la variable de contexto correspondiente al mandante.
+    \item Modifica status histórico - CANCELLED: Si se cancela el proceso de ampliación, actualiza el registro del histórico a CANCELADO.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/ImgAmpliacion/7.png}
+    \caption{Workflow: [CuCo V2.1] Ampliación (Parte 7)}
+\end{figure}
+
+\begin{itemize}
+    \item Bandera Cuenta Colombia: Actualiza la bandera si alguna de las sociedades pertenece a Colombia.
+    \item Define CodigoUN: Actualiza la variable de contexto de acuerdo con la unidad seleccionada.
+    \item Notificación inicio de validaciones: Notifica al usuario creador el inicio de las validaciones.
+    \item Cambio de Estado: Actualiza el formulario que utilizarán los siguientes usuarios validadores.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/ImgAmpliacion/8.png}
+    \caption{Workflow: [CuCo V2.1] Ampliación (Parte 8)}
+\end{figure}
+
+\begin{itemize}
+    \item Validación NEFI: Tarea de usuario para el validador del mandante en cuestión.
+    \item Notificación aprobación usuario creación: Notifica al usuario creador que el proceso ha superado la primera etapa de aprobaciones.
+    \item Modifica status histórico - APPROVED: Actualiza la consulta que afecta al histórico para cambiar el estado del proceso.
+    \item Validación Datos Maestros: Tarea de usuario para el validador del mandante en cuestión.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/ImgAmpliacion/9.png}
+    \caption{Workflow: [CuCo V2.1] Ampliación (Parte 9)}
+\end{figure}
+
+\begin{itemize}
+    \item Notificación aprobación usuario creación: Notifica al usuario creador la finalización de las validaciones y la aprobación de su registro.
+    \item Actualización Tabla Auxiliar: Actualiza la tabla auxiliar.
+    \item Actualizar Consulta No Cuenta, Mandante: Actualiza la variable de contexto.
+    \item Insertar Cuenta Maestra (Sociedad): Inserta las sociedades agregadas en la tabla principal de sociedades de EBX.
+    \item Modifica estado de Integración SKB1 - Creado en EBX: Actualiza el estado de integración.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/ImgAmpliacion/10.png}
+    \caption{Workflow: [CuCo V2.1] Ampliación (Parte 10)}
+\end{figure}
+
+\begin{itemize}
+    \item Genera Token Auth 2.0: Genera un token utilizando las credenciales obtenidas.
+    \item Modifica Token: Actualiza el campo de autorización con el token obtenido en la configuración de la solicitud LATAM.
+    \item Asigna EBX Ticket: Actualiza la variable de contexto.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/ImgAmpliacion/11.png}
+    \caption{Workflow: [CuCo V2.1] Ampliación (Parte 11)}
+\end{figure}
+
+\begin{itemize}
+    \item es CUSA?: Valida si el registro procesado pertenece al mandante 420.
+    \item Define Idioma en hijos: Valida que los registros auxiliares tengan un idioma configurado.
+    \item Define descripción y texto breve: Valida que los registros auxiliares tengan una descripción configurada.
+    \item Modifica Token CUSA: Actualiza el campo de autorización con el token obtenido en la configuración de la solicitud CUSA.
+    \item Define consultaLaunchWorkflow, reemplaza placeholders - CUSA: Actualiza las variables de contexto.
+    \item Envío a SAP, Envío a SAP - CUSA: Genera y envía la solicitud de ampliación.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/ImgAmpliacion/C.png}
+    \caption{Workflow: [CuCo V2.1] Ampliación (Corrección)}
+\end{figure}
+
+\begin{itemize}
+    \item Cambio de Estado: Se modifica el formulario para que el usuario pueda realizar los cambios pertinentes.
+    \item Modifica status histórico - REJECTED: Se actualiza la consulta del histórico para establecer el estado del registro como RECHAZADO.
+    \item Corrección de CuCo - Ticket: Tarea de usuario para realizar las correcciones o modificaciones necesarias en el registro.
+    \item Verifica relaciones entre CuCo y sociedad - Corrección: En caso de agregar nuevas sociedades, se verifica que cumplan con las condiciones de no duplicidad.
+    \item Validación - Relación entre cuentas y sociedades: Se verifican los registros auxiliares para identificar si alguna de las sociedades ya se encuentra ampliada.
+    \item Existe Relación entre CuCo y Sociedad: Tarea de usuario que se despliega si al menos una de las sociedades agregadas ya existe.
+    \item Banderas Reglas Calidad - Corrección: Se verifica que los campos se encuentren correctamente asignados de acuerdo con las reglas de calidad.
+    \item Inserta Moneda ampliación en catálogo: En caso de agregar nuevas sociedades, se asigna automáticamente la moneda correspondiente a cada sociedad.
+\end{itemize}

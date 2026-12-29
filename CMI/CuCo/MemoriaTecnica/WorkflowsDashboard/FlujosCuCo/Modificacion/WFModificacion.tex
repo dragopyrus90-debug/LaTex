@@ -1,8 +1,8 @@
 \subsubsection{[CuCo V2.1] Modificación}
 
-Flujo de trabajo encargado de realizar el proceso de Modificación/Bloqueo de una cuenta contable a nivel PUC en mandantes LATAM y a nivel sociedad en mandante CUSA. El proceso cuenta con las validaciones necesarias por cada rol utilizado, además incluye la petición de modificación a SAP dentro el proceso.
+Flujo de trabajo encargado de realizar el proceso de modificación o bloqueo de una cuenta contable a nivel PUC en mandantes LATAM y a nivel sociedad en el mandante CUSA. El proceso cuenta con las validaciones necesarias para cada rol involucrado. Además, incluye la solicitud de modificación a SAP dentro del mismo proceso.
 
-Como añadido se cuenta con una desviacion en el mandante 420 para agregar la funcionalidad de modificación de sociedades esto para contar con ambos procesos dentro un solo flujo.
+Adicionalmente, se cuenta con una desviación para el mandante 420, con el objetivo de incorporar la funcionalidad de modificación de sociedades y permitir que ambos procesos se ejecuten dentro de un mismo flujo.
 
 \begin{figure}[H] 
     \centering 
@@ -14,8 +14,8 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \begin{itemize}
     \item Captura de valores: Captura los campos del registro para actualizar las variables auxiliares.
     \item Define MappingCreacionAuxiliar: Define una variable de contexto con los campos que se deben mapear.
-    \item Crea registro en tabla Auxiliar: Crea un registro en la tabla auxiliar para su manejo durante el proceso.
-    \item Modifica valores anteriores de bloqueo: Define en los campos anteriores los valores actuales de bloqueo.
+    \item Crea registro en tabla Auxiliar: Crea un registro en la tabla auxiliar para su gestión durante el proceso.
+    \item Modifica valores anteriores de bloqueo: Establece los valores actuales de bloqueo en los campos correspondientes a los valores anteriores.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -42,10 +42,10 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \begin{itemize}
     \item Crear Path en corrección: Actualiza una variable de contexto.
     \item Modifica Idioma: Actualiza el idioma en el registro.
-    \item Generar consulta: Actualiza la variable de contexto que se utilizará en el servicio de creación de histórico.
+    \item Generar consulta: Actualiza la variable de contexto que se utilizará en el servicio de creación del histórico.
     \item Modifica estado de integración: Modifica el estado de integración del registro utilizado.
-    \item Modificar Usuario 01: Actualiza el usuario del registro utilizado y establece la fecha actual.
-    \item Ingresa Niveles: Se insertan los niveles de la cuenta contable.
+    \item Modificar Usuario 01: Actualiza el usuario asociado al registro y establece la fecha actual.
+    \item Ingresa Niveles: Inserta los niveles correspondientes a la cuenta contable.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -57,12 +57,12 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 
 \begin{itemize}
     \item (TipoOperacion) de Cuenta: Tarea de usuario para modificar la cuenta contable a nivel PUC.
-    \item Modificar Usuario 02: Actualiza el usuario del registro utilizado.
+    \item Modificar Usuario 02: Actualiza el usuario asociado al registro.
     \item Check Insert histórico: Verifica que el registro se haya creado en el histórico a nivel PUC.
     \item Inserta Usuario en histórico: Actualiza el histórico ingresando el usuario responsable del proceso.
     \item LOG is created: Actualiza una bandera interna.
     \item ¿Continuar?: Valida si se aceptó la última tarea.
-    \item Modifica Estado: Actualiza el formulario del registro que se utilizará.
+    \item Modifica Estado: Actualiza el formulario del registro que se utilizará en el siguiente paso.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -73,10 +73,10 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item Define CodigoUN: Se obtiene el valor de la unidad seleccionada.
+    \item Define CodigoUN: Obtiene el valor de la unidad seleccionada.
     \item Modifica Estado Integracion - En Modificacion: Actualiza el estado del registro principal.
-    \item Asigna Path: Se actualiza variable de contexto.
-    \item Validaciones de proceso: Se realizan validaciones el proceso o registro que cumplan con lo establecido.
+    \item Asigna Path: Actualiza una variable de contexto.
+    \item Validaciones de proceso: Realiza las validaciones necesarias para verificar que el proceso y el registro cumplan con las condiciones establecidas.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -87,10 +87,10 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item es modificación?: Validacion si el proceso actual es una modificación.
-    \item Formulario de Modificación Validación y Bloqueo Validación: Actualiza el formualrio de acuerdo al proceso en ejecución.
-    \item Notificación inicio validaciones: Notifica al usuario el inicio de las validaciones por usuarios.
-    \item Modifica status histórico - PENDING APPROVAL: Actualiza query de servicio para la modificación del histórico para validadores.
+    \item es modificación?: Valida si el proceso actual corresponde a una modificación.
+    \item Formulario de Modificación Validación y Bloqueo Validación: Actualiza el formulario de acuerdo con el proceso en ejecución.
+    \item Notificación inicio validaciones: Notifica al usuario el inicio de las validaciones por parte de los usuarios responsables.
+    \item Modifica status histórico - PENDING APPROVAL: Actualiza la consulta del servicio para modificar el estado del histórico e indicar que se encuentra pendiente de aprobación por parte de los validadores.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -101,10 +101,10 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item Validación NEFI: tarea de usuario para validadores del mandante en cuestión.
-    \item Notificación aprobación usuario creación: Notificación al usuario creador informando la primer aprobación.
-    \item Validación Datos maestros: tarea de usuario para validadores del mandante en cuestión.
-    \item Modifica status histórico - APPROVED: Actualiza query de servicio para la modificación del histórico para validadores.
+    \item Validación NEFI: Tarea de usuario destinada a los validadores del mandante correspondiente.
+    \item Notificación aprobación usuario creación: Notifica al usuario creador que se ha completado la primera aprobación.
+    \item Validación Datos maestros: Tarea de usuario destinada a los validadores de Datos Maestros del mandante correspondiente.
+    \item Modifica status histórico - APPROVED: Actualiza la consulta del servicio para modificar el estado del histórico e indicar que el proceso ha sido aprobado.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -115,11 +115,11 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item Notificación aprobación usuario creación: Notificación al usuario creador informando la final de aprobaciónes.
-    \item Modificar Estado Final: Modificación del registro utilizado.
-    \item Obten TXT50 y TXT20: Actualiza variable de contexto con la información de los campos en la modificación actual.
-    \item Modifica  TXT50 y TXT20: Actualiza los datos del nivel 6 de la cuenta contable usando variable de contexto.
-    \item Modifica Estado Integracion - Modificado en EBX: Actualización al estado de integracion del registro.
+    \item Notificación aprobación usuario creación: Notifica al usuario creador que se ha completado el proceso de aprobación.
+    \item Modificar Estado Final: Modifica el estado final del registro utilizado.
+    \item Obten TXT50 y TXT20: Actualiza una variable de contexto con la información de los campos correspondientes a la modificación actual.
+    \item Modifica TXT50 y TXT20: Actualiza los datos del nivel 6 de la cuenta contable utilizando las variables de contexto.
+    \item Modifica Estado Integracion - Modificado en EBX: Actualiza el estado de integración del registro.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -130,10 +130,10 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item Asigna EBX Ticket: Actualiza variable de contexto.
-    \item Genera Token Auth 2.0: Generacion de token para solicitud.
-    \item Actualiza Token: Actualiza el campo de autorización de la solicitud a generar.
-    \item Define ticket correo: Actualiza variable de contexto.
+    \item Asigna EBX Ticket: Actualiza una variable de contexto.
+    \item Genera Token Auth 2.0: Genera el token de autorización para la solicitud.
+    \item Actualiza Token: Actualiza el campo de autorización de la solicitud que se generará.
+    \item Define ticket correo: Actualiza una variable de contexto.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -144,10 +144,10 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item reemplaza dataspaceConsulta, reemplaza placeHolders : Actualiza variable de contexto.
-    \item Envio SAP: Generación de solicitud de modificación.
-    \item Actualizar SKA1: Actualiza datos en tabla principal con los campos utilizados.
-    \item Actualizar SKAT: Actualiza datos en tabla principal con los campos utilizados.
+    \item Reemplaza dataspaceConsulta, reemplaza placeHolders: Actualiza una variable de contexto.
+    \item Envio SAP: Genera la solicitud de modificación.
+    \item Actualizar SKA1: Actualiza los datos de la tabla principal con los campos utilizados en el proceso.
+    \item Actualizar SKAT: Actualiza los datos de la tabla principal con los campos utilizados en el proceso.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -158,7 +158,7 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item Modifica status histórico - CANCELLED: Actualiza el registro del histórico a CANCELADO.
+    \item Modifica status histórico - CANCELLED: Actualiza el registro del histórico al estado CANCELADO.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -169,11 +169,11 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item Corrección CuCo: Tarea de usuario para realizar correciones en caso de datos invalidos o tener negados los campos actuales.
+    \item Corrección CuCo: Tarea de usuario para realizar las correcciones necesarias en caso de que existan datos inválidos o se hayan rechazado los campos actuales.
 \end{itemize}
 
 
-\textit{Proceso Cusa}
+\textit{Proceso CUSA}
 
 \begin{figure}[H] 
     \centering 
@@ -183,14 +183,14 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item Cambia LOG created: Actualizar bandera de creación del servicio interno.
-    \item Cambio Consulta Base: Actualizar variable de contexto con la query a usar en cusa.
-    \item cambia tabla histórico: Actualizar tabla a apuntar histórico a nivel cusa.
-    \item cambia historicalQuery: Actualizar variable de contexto.
-    \item Define ticket creacion: Actualizar variable de contexto.
-    \item Inserta en Ampliación de Cuenta: Creación de registro en tabla auxiliar.
-    \item Notificación inicio validaciones CUSA: Inicio de notificaciones a nivel cusa.
-    \item path de modificación: Actualizar variable de contexto.
+    \item Cambia LOG created: Actualiza la bandera de creación del servicio interno.
+    \item Cambio Consulta Base: Actualiza la variable de contexto con la consulta que se utilizará en CUSA.
+    \item Cambia tabla histórico: Actualiza la tabla de destino para que el histórico apunte al nivel CUSA.
+    \item Cambia historicalQuery: Actualiza una variable de contexto.
+    \item Define ticket creacion: Actualiza una variable de contexto.
+    \item Inserta en Ampliación de Cuenta: Crea un registro en la tabla auxiliar.
+    \item Notificación inicio validaciones CUSA: Inicia las notificaciones correspondientes al proceso CUSA.
+    \item Path de modificación: Actualiza una variable de contexto.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -201,13 +201,13 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item Tipo de Formulario: Se define el tipo de formulario a mostrar en la modificación a nivel sociedad.
-    \item Modifica datos en tabla auxiliar: Se obtienen los datos des histórico de nivel sociedad.
-    \item Bandera cuenta tipo banco: Se calcula bandera verificando si es viable a una modificacion de los campos establecidos.
-    \item Modifica Usuario 01: Se inserta usuario en el registro de operación.
-    \item Actualiza campos - Control de cambios: Se inserta valores actuales en campos auxiliares de control de cambios.
-    \item Define campos de Nivel 6: Se canrgan campos de nivel 6 en el registro a modificar.
-    \item Actualiza checks bloqueo: Se actualizan los campos de bloqueo y control de cambios en el registro de proceso.
+    \item Tipo de Formulario: Define el tipo de formulario que se mostrará durante la modificación a nivel sociedad.
+    \item Modifica datos en tabla auxiliar: Obtiene los datos del histórico a nivel sociedad.
+    \item Bandera cuenta tipo banco: Calcula una bandera para verificar si es viable modificar los campos establecidos.
+    \item Modifica Usuario 01: Inserta el usuario en el registro de la operación.
+    \item Actualiza campos - Control de cambios: Inserta los valores actuales en los campos auxiliares de control de cambios.
+    \item Define campos de Nivel 6: Carga los campos de nivel 6 en el registro que se va a modificar.
+    \item Actualiza checks bloqueo: Actualiza los campos de bloqueo y control de cambios en el registro del proceso.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -218,11 +218,11 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item es modificación?: Validación de tipo de proceso.
-    \item (TipoOperacion) de Ampliación Cuenta - Ticket: Tarea de usuario para modificar los campos a nivel sociedad.
-    \item Asignación de cuenta alternativa: De acuerdo a la bandera de modificación en el formulario se asigna el campo de \textbf{Cuenta alternativa}.
-    \item Validaciones de reglas: Se valida la correcta asignación de reglas.
-    \item Modifica por query Banco propio, ID cuenta y moneda cuenta Hijos: Se inserta individualmente los valores del histórico a las sociedades asignadas.
+    \item es modificación?: Valida el tipo de proceso.
+    \item (TipoOperacion) de Ampliación Cuenta - Ticket: Tarea de usuario para modificar los campos correspondientes al nivel sociedad.
+    \item Asignación de cuenta alternativa: De acuerdo con la bandera de modificación del formulario, se asigna el campo de \textbf{Cuenta alternativa}.
+    \item Validaciones de reglas: Valida que las reglas establecidas se cumplan correctamente.
+    \item Modifica por query Banco propio, ID cuenta y moneda cuenta Hijos: Inserta individualmente los valores del histórico en las sociedades asignadas.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -234,11 +234,11 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 
 \begin{itemize}
     \item Check Insert Histórico: Valida la creación del registro en el histórico.
-    \item Log is created ampliación: Actualiza la bandera de creación en el histórico.
-    \item Modificación - Moneda por Sociedad: Tarea de usuario para modificar la moneda por sociedad.
+    \item Log is created ampliación: Actualiza la bandera de creación del registro en el histórico.
+    \item Modificación - Moneda por Sociedad: Tarea de usuario para modificar la moneda correspondiente a cada sociedad.
     \item Modificación Banco - ID Cuenta: Tarea de usuario para modificar los campos requeridos.
-    \item Validación de reglas: Verifica la correcta asignación de valores durante el proceso y determina si la tarea es aceptada.
-    \item Modifica Usuario 02: Se valida el usuario de creación y fecha de creación de la solicitud.
+    \item Validación de reglas: Verifica la correcta asignación de valores durante el proceso y determina si la tarea puede ser aceptada.
+    \item Modifica Usuario 02: Valida el usuario de creación y la fecha de creación de la solicitud.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -249,9 +249,9 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item Bandera Cuenta Colombia: Se valida si alguna sociedad pertenece a Colombia.
-    \item Formulario de Modificacion Validacion: Se actualiza formulario de proceso para el validador.
-    \item Modifica estado de Integración SKB1 - Modificado EBX: Se modifica el estado de integración para las sociedades.
+    \item Bandera Cuenta Colombia: Valida si alguna de las sociedades pertenece a Colombia.
+    \item Formulario de Modificacion Validacion: Actualiza el formulario del proceso para el validador.
+    \item Modifica estado de Integración SKB1 - Modificado EBX: Modifica el estado de integración correspondiente a las sociedades.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -262,8 +262,8 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item Obten TXT50 y TXT20: Se actualiza variables de contexto con la data especificada.
-    \item Modifica TXT50 y TXT20: Se actualiza la data de descripciones en el catálogo de nivel 6.
+    \item Obten TXT50 y TXT20: Actualiza las variables de contexto con los datos especificados.
+    \item Modifica TXT50 y TXT20: Actualiza los datos de las descripciones en el catálogo de nivel 6.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -274,11 +274,11 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item define consultaLaunchWorkflow, dataspaceConsulta, cuenta colombia: Actualiza variables de contesto.
-    \item reemplaza placeHolders - cusa: Se actualiza query de consulta con variables de contexto del proceso.
-    \item Actualizar Tabla SKB1: Se actualizan las sociedades afectadas en el proceso de modificación.
-    \item Actualir SKA1: Se actualiza cuenta a nivel PUC si esta sufrio alguna modificación.
-    \item Actualizar SKAT CUSA: Se actualiza cuenta a nivel PUC si esta sufrio alguna modificación.
+    \item Define consultaLaunchWorkflow, dataspaceConsulta, cuenta colombia: Actualiza las variables de contexto.
+    \item Reemplaza placeHolders - cusa: Actualiza la consulta con las variables de contexto del proceso.
+    \item Actualizar Tabla SKB1: Actualiza las sociedades afectadas durante el proceso de modificación.
+    \item Actualizar SKA1: Actualiza la cuenta a nivel PUC si sufrió alguna modificación.
+    \item Actualizar SKAT CUSA: Actualiza la cuenta a nivel PUC si sufrió alguna modificación.
 \end{itemize}
 
 \begin{figure}[H] 
@@ -289,7 +289,7 @@ Como añadido se cuenta con una desviacion en el mandante 420 para agregar la fu
 \end{figure}
 
 \begin{itemize}
-    \item Modifica Cuenta colombia: Actualiza campo en catálogo de nivel 6.
-    \item Actualiza Token CUSA: Se actualiza el campo de autorización de la solicitud de modificación.
-    \item Envio SAP - cusa: Se genera solicitud de modificación CUSA.
+    \item Modifica Cuenta colombia: Actualiza el campo correspondiente en el catálogo de nivel 6.
+    \item Actualiza Token CUSA: Actualiza el campo de autorización de la solicitud de modificación.
+    \item Envio SAP - cusa: Genera la solicitud de modificación correspondiente a CUSA.
 \end{itemize}

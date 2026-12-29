@@ -4,7 +4,7 @@
 \contentsline {subsubsection}{\numberline {1.1.1}[CuCo] Corre Configuración de Limpieza de Datos}{5}{subsubsection.1.1.1}%
 \contentsline {subsubsection}{\numberline {1.1.2}[CuCo] Importación Genérica de Tabla}{5}{subsubsection.1.1.2}%
 \contentsline {subsubsection}{\numberline {1.1.3}[CuCo] Catálogos - Importación de Data Lake – Maestro V2}{6}{subsubsection.1.1.3}%
-\contentsline {subsubsection}{\numberline {1.1.4}[CuCo V2.1] Importacion Tablas principales}{6}{subsubsection.1.1.4}%
-\contentsline {subsubsection}{\numberline {1.1.5}[CuCo V2.1] Importacion SKA1 V2}{7}{subsubsection.1.1.5}%
-\contentsline {subsubsection}{\numberline {1.1.6}[CuCo V2.1] Modificación Multimandante}{7}{subsubsection.1.1.6}%
-\contentsline {subsection}{\numberline {1.2}Dashboard}{16}{subsection.1.2}%
+\contentsline {subsubsection}{\numberline {1.1.4}[CuCo V2.1] Importación de Tablas Principales}{6}{subsubsection.1.1.4}%
+\contentsline {subsubsection}{\numberline {1.1.5}[CuCo V2.1] Importación SKA1 V2}{7}{subsubsection.1.1.5}%
+\contentsline {subsection}{\numberline {1.2}[CuCo V2.1] Modificación Sociedad Simple}{7}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Dashboard}{16}{subsection.1.3}%

@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.19)  28 DEC 2026 09:04
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.19)  28 DEC 2026 17:00
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -689,247 +689,248 @@ Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 86.
 <WorkflowsDashboard/ImgWF/WF01.png, id=78, 378.41376pt x 92.345pt>
 File: WorkflowsDashboard/ImgWF/WF01.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWF/WF01.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF01.png  used on input line 10.
+Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF01.png  used on input line 9.
 (pdftex.def)             Requested size: 344.005pt x 83.94951pt.
 <WorkflowsDashboard/ImgWF/WF02.png, id=79, 497.4585pt x 123.46124pt>
 File: WorkflowsDashboard/ImgWF/WF02.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWF/WF02.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF02.png  used on input line 26.
+Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF02.png  used on input line 25.
 (pdftex.def)             Requested size: 344.005pt x 85.3786pt.
 <WorkflowsDashboard/ImgWF/WF03.png, id=80, 690.78075pt x 115.632pt>
 File: WorkflowsDashboard/ImgWF/WF03.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWF/WF03.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF03.png  used on input line 36.
+Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF03.png  used on input line 35.
 (pdftex.def)             Requested size: 344.005pt x 57.58647pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 38.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 37.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
  [5 <./WorkflowsDashboard/ImgWF/WF01.png> <./WorkflowsDashboard/ImgWF/WF02.png>]
-Overfull \hbox (83.57613pt too wide) in paragraph at lines 42--55
+Overfull \hbox (96.12862pt too wide) in paragraph at lines 41--54
  [][] 
  []
 
 <WorkflowsDashboard/ImgWF/WF04.png, id=90, 478.78876pt x 96.96225pt>
 File: WorkflowsDashboard/ImgWF/WF04.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWF/WF04.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF04.png  used on input line 63.
+Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF04.png  used on input line 62.
 (pdftex.def)             Requested size: 344.005pt x 69.66628pt.
 
-Overfull \hbox (47.72377pt too wide) in paragraph at lines 69--82
+Overfull \hbox (45.22438pt too wide) in paragraph at lines 68--81
  [][] 
  []
 
 <WorkflowsDashboard/ImgWF/WF16.png, id=91, 339.06676pt x 78.89474pt>
 File: WorkflowsDashboard/ImgWF/WF16.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWF/WF16.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF16.png  used on input line 91.
+Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF16.png  used on input line 89.
 (pdftex.def)             Requested size: 344.005pt x 80.04419pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 93.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 91.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
 [6 <./WorkflowsDashboard/ImgWF/WF03.png> <./WorkflowsDashboard/ImgWF/WF04.png>]
-Overfull \hbox (114.20753pt too wide) in paragraph at lines 97--108
+Overfull \hbox (123.39973pt too wide) in paragraph at lines 95--106
  [][] 
  []
 
-<WorkflowsDashboard/ImgWF/WF06.png, id=100, 4589.89781pt x 953.06062pt>
-File: WorkflowsDashboard/ImgWF/WF06.png Graphic file (type png)
-<use WorkflowsDashboard/ImgWF/WF06.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF06.png  used on input line 124.
-(pdftex.def)             Requested size: 344.005pt x 71.41829pt.
-(WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacionMultiMandante.tex
-<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/1.png, id=101, 763.05075pt x 77.088pt>
-File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/1.png Graphic file (type png)
-<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/1.png>
-Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/1.png  used on input line 8.
-(pdftex.def)             Requested size: 344.005pt x 34.75397pt.
+(WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacionSociedadSimple.tex
+<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/1.png, id=100, 793.16325pt x 81.906pt>
+File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/1.png Graphic file (type png)
+<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/1.png>
+Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/1.png  used on input line 7.
+(pdftex.def)             Requested size: 344.005pt x 35.52383pt.
+<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/2.png, id=101, 681.747pt x 77.088pt>
+File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/2.png Graphic file (type png)
+<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/2.png>
+Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/2.png  used on input line 21.
+(pdftex.def)             Requested size: 344.005pt x 38.89912pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 11.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 24.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [7 <./WorkflowsDashboard/ImgWF/WF16.png> <./WorkflowsDashboard/ImgWF/WF06.png>]
-<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/2.png, id=111, 620.91975pt x 80.09924pt>
-File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/2.png Graphic file (type png)
-<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/2.png>
-Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/2.png  used on input line 19.
-(pdftex.def)             Requested size: 344.005pt x 44.37737pt.
-<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/3.png, id=112, 781.11826pt x 90.3375pt>
-File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/3.png Graphic file (type png)
-<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/3.png>
-Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/3.png  used on input line 32.
-(pdftex.def)             Requested size: 344.005pt x 39.78583pt.
-<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/4.png, id=113, 304.7385pt x 96.36pt>
-File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/4.png Graphic file (type png)
-<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/4.png>
-Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/4.png  used on input line 47.
-(pdftex.def)             Requested size: 344.005pt x 108.78258pt.
+ [7 <./WorkflowsDashboard/ImgWF/WF16.png> <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/1.png>]
+<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/3.png, id=111, 751.608pt x 148.1535pt>
+File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/3.png Graphic file (type png)
+<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/3.png>
+Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/3.png  used on input line 35.
+(pdftex.def)             Requested size: 344.005pt x 67.80782pt.
+<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/4.png, id=112, 770.88pt x 230.0595pt>
+File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/4.png Graphic file (type png)
+<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/4.png>
+Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/4.png  used on input line 52.
+(pdftex.def)             Requested size: 344.005pt x 102.66225pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 50.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 55.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [8 <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/1.png> <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/2.png> <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/3.png>]
-<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/5.png, id=124, 801.59476pt x 247.52475pt>
-File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/5.png Graphic file (type png)
-<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/5.png>
-Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/5.png  used on input line 62.
-(pdftex.def)             Requested size: 344.005pt x 106.22583pt.
+ [8 <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/2.png> <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/3.png>]
+<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/5.png, id=121, 488.42474pt x 83.1105pt>
+File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/5.png Graphic file (type png)
+<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/5.png>
+Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/5.png  used on input line 69.
+(pdftex.def)             Requested size: 344.005pt x 58.5371pt.
+<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/6.png, id=122, 794.97pt x 193.32225pt>
+File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/6.png Graphic file (type png)
+<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/6.png>
+Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/6.png  used on input line 82.
+(pdftex.def)             Requested size: 344.005pt x 83.65791pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 75.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 85.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [9 <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/4.png> <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/5.png>]
-<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/6.png, id=133, 748.59676pt x 160.80075pt>
-File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/6.png Graphic file (type png)
-<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/6.png>
-Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/6.png  used on input line 79.
-(pdftex.def)             Requested size: 344.005pt x 73.89317pt.
-<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/7.png, id=134, 754.017pt x 169.8345pt>
-File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/7.png Graphic file (type png)
-<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/7.png>
-Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/7.png  used on input line 94.
-(pdftex.def)             Requested size: 344.005pt x 77.48471pt.
-<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/8.png, id=135, 777.50475pt x 124.0635pt>
-File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/8.png Graphic file (type png)
-<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/8.png>
-Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/8.png  used on input line 109.
-(pdftex.def)             Requested size: 344.005pt x 54.89099pt.
+ [9 <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/4.png> <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/5.png>]
+<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/7.png, id=131, 720.291pt x 89.133pt>
+File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/7.png Graphic file (type png)
+<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/7.png>
+Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/7.png  used on input line 95.
+(pdftex.def)             Requested size: 344.005pt x 42.56845pt.
+<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/8.png, id=132, 421.575pt x 84.91725pt>
+File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/8.png Graphic file (type png)
+<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/8.png>
+Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/8.png  used on input line 110.
+(pdftex.def)             Requested size: 344.005pt x 69.2931pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 112.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 116.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [10 <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/6.png> <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/7.png>])
-<WorkflowsDashboard/ImgWF/WF08.png, id=144, 4721.64pt x 960.58875pt>
+ [10 <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/6.png> <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/7.png> <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/8.png>]
+<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/9.png, id=143, 329.43076pt x 94.55325pt>
+File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/9.png Graphic file (type png)
+<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/9.png>
+Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/9.png  used on input line 122.
+(pdftex.def)             Requested size: 344.005pt x 98.74278pt.
+<WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/C.png, id=144, 452.892pt x 76.48575pt>
+File: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/C.png Graphic file (type png)
+<use WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/C.png>
+Package pdftex.def Info: WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/C.png  used on input line 134.
+(pdftex.def)             Requested size: 344.005pt x 58.09824pt.
+)
+<WorkflowsDashboard/ImgWF/WF08.png, id=145, 4721.64pt x 960.58875pt>
 File: WorkflowsDashboard/ImgWF/WF08.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWF/WF08.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF08.png  used on input line 140.
+Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF08.png  used on input line 135.
 (pdftex.def)             Requested size: 344.005pt x 69.97435pt.
-<WorkflowsDashboard/ImgWF/WF10.png, id=145, 5835.8025pt x 1005.00468pt>
-File: WorkflowsDashboard/ImgWF/WF10.png Graphic file (type png)
-<use WorkflowsDashboard/ImgWF/WF10.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF10.png  used on input line 152.
-(pdftex.def)             Requested size: 344.005pt x 59.23955pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 159.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 138.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [11 <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultimandante/8.png> <./WorkflowsDashboard/ImgWF/WF08.png> <./WorkflowsDashboard/ImgWF/WF10.png>]
-<WorkflowsDashboard/ImgWF/WF11.png, id=156, 804.00375pt x 234.8775pt>
+ [11 <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/9.png> <./WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionSociedadSimple/C.png>]
+<WorkflowsDashboard/ImgWF/WF11.png, id=154, 804.00375pt x 234.8775pt>
 File: WorkflowsDashboard/ImgWF/WF11.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWF/WF11.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF11.png  used on input line 162.
+Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF11.png  used on input line 148.
 (pdftex.def)             Requested size: 344.005pt x 100.49359pt.
-<WorkflowsDashboard/ImgWF/WF12.png, id=157, 584.78474pt x 224.63925pt>
+<WorkflowsDashboard/ImgWF/WF12.png, id=155, 584.78474pt x 224.63925pt>
 File: WorkflowsDashboard/ImgWF/WF12.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWF/WF12.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF12.png  used on input line 172.
+Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF12.png  used on input line 158.
 (pdftex.def)             Requested size: 344.005pt x 132.14523pt.
-<WorkflowsDashboard/ImgWF/WF13.png, id=158, 444.132pt x 103.806pt>
-File: WorkflowsDashboard/ImgWF/WF13.png Graphic file (type png)
-<use WorkflowsDashboard/ImgWF/WF13.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF13.png  used on input line 182.
-(pdftex.def)             Requested size: 344.005pt x 80.40445pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 185.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 164.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
- [12 <./WorkflowsDashboard/ImgWF/WF11.png> <./WorkflowsDashboard/ImgWF/WF12.png>]
+ [12 <./WorkflowsDashboard/ImgWF/WF08.png> <./WorkflowsDashboard/ImgWF/WF11.png> <./WorkflowsDashboard/ImgWF/WF12.png>]
+<WorkflowsDashboard/ImgWF/WF13.png, id=166, 444.132pt x 103.806pt>
+File: WorkflowsDashboard/ImgWF/WF13.png Graphic file (type png)
+<use WorkflowsDashboard/ImgWF/WF13.png>
+Package pdftex.def Info: WorkflowsDashboard/ImgWF/WF13.png  used on input line 168.
+(pdftex.def)             Requested size: 344.005pt x 80.40445pt.
 <WorkflowsDashboard/ImgWFMasivo/WFM01.png, id=167, 952.30782pt x 314.67563pt>
 File: WorkflowsDashboard/ImgWFMasivo/WFM01.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWFMasivo/WFM01.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/WFM01.png  used on input line 194.
+Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/WFM01.png  used on input line 180.
 (pdftex.def)             Requested size: 344.005pt x 113.67206pt.
 <WorkflowsDashboard/ImgWFMasivo/WFM02.png, id=168, 5065.92625pt x 787.94376pt>
 File: WorkflowsDashboard/ImgWFMasivo/WFM02.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWFMasivo/WFM02.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/WFM02.png  used on input line 204.
+Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/WFM02.png  used on input line 190.
 (pdftex.def)             Requested size: 344.005pt x 53.50252pt.
-<WorkflowsDashboard/ImgWFMasivo/CreacionMasivaPUC.png, id=169, 4960.5325pt x 1361.085pt>
-File: WorkflowsDashboard/ImgWFMasivo/CreacionMasivaPUC.png Graphic file (type png)
-<use WorkflowsDashboard/ImgWFMasivo/CreacionMasivaPUC.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/CreacionMasivaPUC.png  used on input line 215.
-(pdftex.def)             Requested size: 344.005pt x 94.37187pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 218.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 198.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
  [13 <./WorkflowsDashboard/ImgWF/WF13.png> <./WorkflowsDashboard/ImgWFMasivo/WFM01.png> <./WorkflowsDashboard/ImgWFMasivo/WFM02.png>]
+<WorkflowsDashboard/ImgWFMasivo/CreacionMasivaPUC.png, id=180, 4960.5325pt x 1361.085pt>
+File: WorkflowsDashboard/ImgWFMasivo/CreacionMasivaPUC.png Graphic file (type png)
+<use WorkflowsDashboard/ImgWFMasivo/CreacionMasivaPUC.png>
+Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/CreacionMasivaPUC.png  used on input line 201.
+(pdftex.def)             Requested size: 344.005pt x 94.37187pt.
 <WorkflowsDashboard/ImgWFMasivo/ModificacionMasivaPUC.png, id=181, 11237.985pt x 1340.00626pt>
 File: WorkflowsDashboard/ImgWFMasivo/ModificacionMasivaPUC.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWFMasivo/ModificacionMasivaPUC.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/ModificacionMasivaPUC.png  used on input line 226.
+Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/ModificacionMasivaPUC.png  used on input line 212.
 (pdftex.def)             Requested size: 344.005pt x 41.01631pt.
 <WorkflowsDashboard/ImgWFMasivo/AmpModMasivo.png, id=182, 8819.95125pt x 1279.78125pt>
 File: WorkflowsDashboard/ImgWFMasivo/AmpModMasivo.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWFMasivo/AmpModMasivo.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/AmpModMasivo.png  used on input line 236.
+Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/AmpModMasivo.png  used on input line 222.
 (pdftex.def)             Requested size: 344.005pt x 49.91321pt.
 <WorkflowsDashboard/ImgWFMasivo/CuCoMasivoAsignacionInicial.png, id=183, 1432.35126pt x 647.41875pt>
 File: WorkflowsDashboard/ImgWFMasivo/CuCoMasivoAsignacionInicial.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWFMasivo/CuCoMasivoAsignacionInicial.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/CuCoMasivoAsignacionInicial.png  used on input line 249.
+Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/CuCoMasivoAsignacionInicial.png  used on input line 235.
 (pdftex.def)             Requested size: 344.005pt x 155.48245pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 252.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 238.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
  [14 <./WorkflowsDashboard/ImgWFMasivo/CreacionMasivaPUC.png> <./WorkflowsDashboard/ImgWFMasivo/ModificacionMasivaPUC.png> <./WorkflowsDashboard/ImgWFMasivo/AmpModMasivo.png>]
 <WorkflowsDashboard/ImgWFMasivo/CuCoMasivoMailTable.png, id=194, 2265.46375pt x 353.32pt>
 File: WorkflowsDashboard/ImgWFMasivo/CuCoMasivoMailTable.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWFMasivo/CuCoMasivoMailTable.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/CuCoMasivoMailTable.png  used on input line 260.
+Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/CuCoMasivoMailTable.png  used on input line 246.
 (pdftex.def)             Requested size: 344.005pt x 53.64804pt.
 <WorkflowsDashboard/ImgWFMasivo/CuCoMasivoValidacion.png, id=195, 1131.22626pt x 215.80624pt>
 File: WorkflowsDashboard/ImgWFMasivo/CuCoMasivoValidacion.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWFMasivo/CuCoMasivoValidacion.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/CuCoMasivoValidacion.png  used on input line 270.
+Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/CuCoMasivoValidacion.png  used on input line 256.
 (pdftex.def)             Requested size: 344.005pt x 65.62486pt.
 <WorkflowsDashboard/ImgWFMasivo/CuCoValidacionSolicitante.png, id=196, 3700.82625pt x 888.31876pt>
 File: WorkflowsDashboard/ImgWFMasivo/CuCoValidacionSolicitante.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWFMasivo/CuCoValidacionSolicitante.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/CuCoValidacionSolicitante.png  used on input line 280.
+Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/CuCoValidacionSolicitante.png  used on input line 266.
 (pdftex.def)             Requested size: 344.005pt x 82.56128pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 282.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 268.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
  [15 <./WorkflowsDashboard/ImgWFMasivo/CuCoMasivoAsignacionInicial.png> <./WorkflowsDashboard/ImgWFMasivo/CuCoMasivoMailTable.png> <./WorkflowsDashboard/ImgWFMasivo/CuCoMasivoValidacion.png>]
 <WorkflowsDashboard/ImgWFMasivo/CuCoEnvioSAPUnidades.png, id=207, 4513.86375pt x 587.19376pt>
 File: WorkflowsDashboard/ImgWFMasivo/CuCoEnvioSAPUnidades.png Graphic file (type png)
 <use WorkflowsDashboard/ImgWFMasivo/CuCoEnvioSAPUnidades.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/CuCoEnvioSAPUnidades.png  used on input line 291.
+Package pdftex.def Info: WorkflowsDashboard/ImgWFMasivo/CuCoEnvioSAPUnidades.png  used on input line 277.
 (pdftex.def)             Requested size: 344.005pt x 44.74545pt.
 ) (WorkflowsDashboard/Dashboard.tex
 <WorkflowsDashboard/ImgDashboard/DB01.png, id=208, 1235.36531pt x 507.39563pt>
 File: WorkflowsDashboard/ImgDashboard/DB01.png Graphic file (type png)
 <use WorkflowsDashboard/ImgDashboard/DB01.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgDashboard/DB01.png  used on input line 11.
+Package pdftex.def Info: WorkflowsDashboard/ImgDashboard/DB01.png  used on input line 13.
 (pdftex.def)             Requested size: 344.005pt x 141.28784pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 14.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 16.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
  [16 <./WorkflowsDashboard/ImgWFMasivo/CuCoValidacionSolicitante.png> <./WorkflowsDashboard/ImgWFMasivo/CuCoEnvioSAPUnidades.png>]
 <WorkflowsDashboard/ImgDashboard/DB02.png, id=221, 1239.88219pt x 515.67656pt>
 File: WorkflowsDashboard/ImgDashboard/DB02.png Graphic file (type png)
 <use WorkflowsDashboard/ImgDashboard/DB02.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgDashboard/DB02.png  used on input line 22.
+Package pdftex.def Info: WorkflowsDashboard/ImgDashboard/DB02.png  used on input line 24.
 (pdftex.def)             Requested size: 344.005pt x 143.07439pt.
 <WorkflowsDashboard/ImgDashboard/DB03.png, id=222, 1251.17438pt x 508.14844pt>
 File: WorkflowsDashboard/ImgDashboard/DB03.png Graphic file (type png)
 <use WorkflowsDashboard/ImgDashboard/DB03.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgDashboard/DB03.png  used on input line 33.
+Package pdftex.def Info: WorkflowsDashboard/ImgDashboard/DB03.png  used on input line 35.
 (pdftex.def)             Requested size: 344.005pt x 139.71411pt.
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
 <use ImagenesFormato/fondo.jpg>
-Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 36.
+Package pdftex.def Info: ImagenesFormato/fondo.jpg  used on input line 38.
 (pdftex.def)             Requested size: 614.33098pt x 794.99231pt.
  [17 <./WorkflowsDashboard/ImgDashboard/DB01.png> <./WorkflowsDashboard/ImgDashboard/DB02.png>]
 <WorkflowsDashboard/ImgDashboard/DB04.png, id=239, 1214.28656pt x 656.4525pt>
 File: WorkflowsDashboard/ImgDashboard/DB04.png Graphic file (type png)
 <use WorkflowsDashboard/ImgDashboard/DB04.png>
-Package pdftex.def Info: WorkflowsDashboard/ImgDashboard/DB04.png  used on input line 41.
+Package pdftex.def Info: WorkflowsDashboard/ImgDashboard/DB04.png  used on input line 43.
 (pdftex.def)             Requested size: 344.005pt x 185.96904pt.
 )) (Contraportada.tex
 File: ImagenesFormato/fondo.jpg Graphic file (type jpg)
@@ -956,20 +957,20 @@ LaTeX Font Warning: Size substitutions with differences
 (Font)              up to 0.72pt have occurred.
 
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 373299696146890E0E9856991F7E5744;2121.
+(rerunfilecheck)             Checksum: 6F33930C302D99F8A8A4C38998A6CF9C;2148.
  ) 
 Here is how much of TeX's memory you used:
  24806 strings out of 467871
- 464916 string characters out of 5428442
+ 465598 string characters out of 5428442
  901505 words of memory out of 5000000
  53211 multiletter control sequences out of 15000+600000
  633888 words of font info for 48 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 84i,12n,94p,1070b,884s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 84i,13n,94p,1070b,884s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\allda\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\allda\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1000.pk> <C:\Users\allda\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\allda\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\allda\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk>
-Output written on main.pdf (19 pages, 8654363 bytes).
+Output written on main.pdf (19 pages, 8182517 bytes).
 PDF statistics:
- 483 PDF objects out of 1000 (max. 8388607)
+ 514 PDF objects out of 1000 (max. 8388607)
  75 named destinations out of 1000 (max. 500000)
  5907 words of extra memory for PDF output out of 10000 (max. 10000000)
 

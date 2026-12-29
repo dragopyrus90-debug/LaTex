@@ -2,8 +2,7 @@
 
 \subsubsection{[CuCo] Corre Configuración de Limpieza de Datos}
 
-Workflow para llenar los parámetros necesarios para el dashboard y trabajo óptimo en los procesos de CMI, 
-se ejecuta la limpieza respecto a las llaves definidas.
+Workflow encargado de completar los parámetros necesarios para el dashboard y garantizar el funcionamiento óptimo de los procesos de CMI. En este proceso se ejecuta la limpieza de datos con respecto a las llaves definidas.
 
 \begin{figure}[H]
     \centering
@@ -13,12 +12,12 @@ se ejecuta la limpieza respecto a las llaves definidas.
 
 \subsubsection{[CuCo] Importación Genérica de Tabla}
 
-Este modelo hace uso de scripts (procesos técnicos dentro de la herramienta EBX) para ejecutar tareas, las cuales ayudan a reducir una intervención manual en el proceso. Éstas son descritas a continuación:
+Este modelo hace uso de scripts (procesos técnicos dentro de la herramienta EBX) para ejecutar tareas que ayudan a reducir la intervención manual en el proceso. Estas tareas se describen a continuación:
 
 \begin{itemize}
-    \item Eliminar registros: Tarea encargada de borrar todos los registros de la tabla contenedora en TIBCO EBX donde se alojan los datos actuales.
+    \item Eliminar registros: Tarea encargada de borrar todos los registros de la tabla contenedora en TIBCO EBX, donde se alojan los datos actuales.
 
-    \item Importar registros: Permite introducir información perteneciente de SAP/COUPA a una tabla contenedor de EBX; para su funcionamiento, se tienen que definir a que tabla se quiere mandar los datos y a que espacio de datos está ligado. Estos datos se configuran previo a su ejecución.
+    \item Importar registros: Permite introducir información proveniente de SAP/COUPA en una tabla contenedora de EBX. Para su funcionamiento, se deben definir la tabla de destino y el espacio de datos al que está vinculada. Estos datos se configuran previamente a su ejecución.
 \end{itemize}
 
 \begin{figure}[H]
@@ -29,7 +28,7 @@ Este modelo hace uso de scripts (procesos técnicos dentro de la herramienta EBX
 
 \subsubsection{[CuCo] Catálogos - Importación de Data Lake – Maestro V2}
 
-Workflow que utiliza el flujo de trabajo de importación genérico comentado anteriormente. Este proceso se encarga de obtener la información relevante para la creación de una cuenta contable.
+Workflow que utiliza el flujo de trabajo de importación genérico descrito anteriormente. Este proceso se encarga de obtener la información relevante para la creación de una cuenta contable.
 
 \begin{figure}[H]
     \centering
@@ -43,25 +42,25 @@ Workflow que utiliza el flujo de trabajo de importación genérico comentado ant
         \hline
         Nodo de Workflow & Tabla Destino \\
         \hline
-        Import T012T & Importación de información para catalogo maestro de Nombre de cuentas bancarias internas. \\   
+        Import T012T & Importación de información para el catálogo maestro de nombres de cuentas bancarias internas. \\   
         \hline
-        Import T036T & Importación de información para catalogo maestro de Textos de nivel de planificación. \\  
+        Import T036T & Importación de información para el catálogo maestro de textos de nivel de planificación. \\  
         \hline
-        Import T077S & Importación de información para catalogo maestro de Grupo de cuentas. \\  
+        Import T077S & Importación de información para el catálogo maestro de grupos de cuentas. \\  
         \hline
-        Import T004G & Importación de información para catalogo maestro de Grupo de status de campo. \\
+        Import T004G & Importación de información para el catálogo maestro de grupos de status de campo. \\
         \hline
     \end{tabular}
 \end{table}
 
-\subsubsection{[CuCo V2.1] Importacion Tablas principales}
+\subsubsection{[CuCo V2.1] Importación de Tablas Principales}
 
-Workflow que utiliza el flujo de trabajo de importación genérico comentado anteriormente. Este proceso se encarga de obtener la información relevante de todas las cuentas contables creadas con anterioridad dentro del Data Lake.
+Workflow que utiliza el flujo de trabajo de importación genérico descrito anteriormente. Este proceso se encarga de obtener la información relevante de todas las cuentas contables creadas previamente en el Data Lake.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF04.png}
-    \caption{Workflow: [CuCo V2.1] Importacion Tablas principales}
+    \caption{Workflow: [CuCo V2.1] Importación de Tablas Principales.}
 \end{figure}
 
 \begin{table}[H]
@@ -70,26 +69,25 @@ Workflow que utiliza el flujo de trabajo de importación genérico comentado ant
         \hline
         Nodo de Workflow & Tabla Destino \\
         \hline
-        Importación SKB1 Principal & Importación de datos para la tabla de Cuenta maestra (sociedad). \\   
+        Importación SKB1 Principal & Importación de datos para la tabla de Cuenta Maestra (Sociedad). \\   
         \hline
-        Importación SKA1 Principal & Ejecuta flujo: [CuCo V2.1] Importacion SKA1 V2. \\  
+        Importación SKA1 Principal & Ejecuta el flujo: [CuCo V2.1] Importación SKA1 V2. \\  
         \hline
         Importación SKAT & Importación de datos para la tabla SKAT del espacio de datos de calidad. \\  
         \hline
-        Obtén país de sociedad & Proceso auxiliar para obtener el país que esta relacionado a cada sociedad. \\
+        Obtén país de sociedad & Proceso auxiliar para obtener el país relacionado con cada sociedad. \\
         \hline
     \end{tabular}
 \end{table}
 
-\subsubsection{[CuCo V2.1] Importacion SKA1 V2}
+\subsubsection{[CuCo V2.1] Importación SKA1 V2}
 
-
-Workflow encargado de importar los datos de SKA1 de los diferentes mandantes colocandolos en un espacio de aterrizaje de datos.  
+Workflow encargado de importar los datos de SKA1 de los diferentes mandantes y colocarlos en un espacio de aterrizaje de datos.
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF16.png}
-    \caption{Workflow: [CuCo V2.1] Importacion SKA1 V2}
+    \caption{Workflow: [CuCo V2.1] Importación SKA1 V2.}
 \end{figure}
 
 \begin{table}[H]
@@ -98,11 +96,11 @@ Workflow encargado de importar los datos de SKA1 de los diferentes mandantes col
         \hline
         Nodo de Workflow & Tabla Destino \\
         \hline
-        Importación SKA1 Principal & Importación de datos en el espacio de aterrizaje de datos de  Cuenta maestra (Mandante). \\   
+        Importación SKA1 Principal & Importación de datos en el espacio de aterrizaje de datos de Cuenta Maestra (Mandante). \\   
         \hline
-        Update en tabla principal & Actualiza la informacion de la data existente con la data que se acaba de obtener. \\  
+        Update en tabla principal & Actualiza la información de los datos existentes con la información que se acaba de obtener. \\  
         \hline
-        Insert en tabla principal & Inserta las cuentas que se crearon en el data lake y no se cuentan con ellas en EBX. \\  
+        Insert en tabla principal & Inserta las cuentas que se crearon en el Data Lake y que aún no existen en EBX. \\  
         \hline
     \end{tabular}
 \end{table}
@@ -115,21 +113,18 @@ Workflow encargado de importar los datos de SKA1 de los diferentes mandantes col
 
 % \input{WorkflowsDashboard/FlujosCuCo/Creacion/WFCreacion.tex}
 
-[CuCo] Expansión de Cuenta V2
-
-Flujo de trabajo a cargo de realizar una ampliación a una cuenta contable. Dentro del proceso incluye las validaciones por cada rol dentro el proceso y el envío de información a SAP.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF06.png}
-    \caption{Workflow: Ampliación V2}
-\end{figure}
-
 %\input{WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacion.tex}
 
 %\input{WorkflowsDashboard/FlujosCuCo/Creacion/WFCreacionMultiMandante.tex}
 
-\input{WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacionMultiMandante.tex}
+%\input{WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacionMultiMandante.tex}
+
+
+%% ########## NIVEL SOCIEDAD
+
+%\input{WorkflowsDashboard/FlujosCuCo/Creacion/WFAmpliacion.tex}
+
+\input{WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacionSociedadSimple.tex}
 
 [CuCo] Modificación/Bloqueo Expansión de Cuenta V2
 
@@ -143,15 +138,6 @@ Flujo de trabajo a cargo de realizar una ampliación a una cuenta contable. Dent
 
 
 
-[CuCo] Modificación Multimandante (Nivel PUC) V2
-
-Flujo de trabajo encargado de realizar el proceso de Modificación/Bloqueo de una cuenta contable. El proceso cuenta con las validaciones necesarias por cada rol utilizado; además incluye la petición de modificación a SAP dentro el proceso.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF10.png}
-    \caption{Workflow: Modificación Multimandante (Nivel PUC) V2}
-\end{figure}
 
 [CuCo] Modificación/Bloqueo Multi sociedad V2
 

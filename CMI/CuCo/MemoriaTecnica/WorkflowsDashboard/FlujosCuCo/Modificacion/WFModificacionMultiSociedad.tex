@@ -1,0 +1,19 @@
+\subsection{[CuCo V2.1] Modificación Multisociedad}
+
+Flujo de trabajo encargado de realizar el proceso de modificación o bloqueo de una cuenta contable ampliada. El proceso cuenta con las validaciones necesarias para cada uno de los roles involucrados; además, incluye la solicitud de modificación a SAP.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultiSociedad/1.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multisociedad - Inicio}
+\end{figure}
+
+\begin{itemize}
+    \item Captura de datos: Actualiza las variables de contexto con los datos del registro.
+    \item Crea registro en tabla Auxiliar: Crea un registro en la tabla auxiliar para su procesamiento.
+    \item Validación de campos vacíos: Verifica que, si un campo de SKB1 contiene un valor nulo, este se presente también como nulo en el formulario.
+    \item Modificar Id Cuenta: Actualiza la variable de contexto.
+    \item Obtiene info de cuenta maestra: Integra al registro la información de la cuenta a nivel PUC.
+\end{itemize}
+
+
