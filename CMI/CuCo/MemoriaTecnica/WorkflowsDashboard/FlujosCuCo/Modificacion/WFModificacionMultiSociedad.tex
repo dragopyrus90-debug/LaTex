@@ -1,6 +1,6 @@
-\subsection{[CuCo V2.1] Modificación Multisociedad}
+\subsubsection{[CuCo V2.1] Modificación Multisociedad}
 
-Flujo de trabajo encargado de realizar el proceso de modificación o bloqueo de una cuenta contable ampliada. El proceso cuenta con las validaciones necesarias para cada uno de los roles involucrados; además, incluye la solicitud de modificación a SAP.
+Flujo de trabajo encargado de realizar el proceso de modificación o bloqueo de una cuenta contable ampliada. El proceso cuenta con las validaciones necesarias para cada rol involucrado; además, incluye la solicitud de modificación a SAP como parte del flujo de trabajo.
 
 \begin{figure}[H]
     \centering
@@ -11,9 +11,173 @@ Flujo de trabajo encargado de realizar el proceso de modificación o bloqueo de 
 \begin{itemize}
     \item Captura de datos: Actualiza las variables de contexto con los datos del registro.
     \item Crea registro en tabla Auxiliar: Crea un registro en la tabla auxiliar para su procesamiento.
-    \item Validación de campos vacíos: Verifica que, si un campo de SKB1 contiene un valor nulo, este se presente también como nulo en el formulario.
+    \item Validación de campos vacíos: Verifica que, si un campo de SKB1 contiene un valor nulo, este también se presente como nulo en el formulario.
     \item Modificar Id Cuenta: Actualiza la variable de contexto.
     \item Obtiene info de cuenta maestra: Integra al registro la información de la cuenta a nivel PUC.
 \end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultiSociedad/2.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multisociedad (Parte 2)}
+\end{figure}
+
+\begin{itemize}
+    \item Captura plan de cuentas: Actualiza la variable de contexto.
+    \item Auxiliar en Base Data Maestra: Crea un registro en la tabla auxiliar a nivel PUC para obtener los valores de la cuenta.
+    \item Obtiene Descripción: Actualiza el registro creado en la tabla a nivel PUC.
+    \item Crea Campos en extensión: Crea un registro en la tabla auxiliar a nivel sociedad. Este registro será el utilizado durante el proceso.
+    \item path de modificación: Actualiza la variable de contexto.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultiSociedad/3.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multisociedad (Parte 3)}
+\end{figure}
+
+\begin{itemize}
+    \item Tipo de Formulario: Actualiza el formulario que visualizará el solicitante de acuerdo con la operación realizada.
+    \item Modifica datos en tabla auxiliar: Actualiza el registro creado en la tabla auxiliar con la información histórica de la cuenta.
+    \item Bandera cuenta tipo banco: Actualiza la variable de contexto con el valor del campo bandera dentro del registro.
+    \item Modifica Usuario 01: Inserta en el registro de la tabla auxiliar el usuario que creó el proceso.
+    \item Actualiza campos - Control de cambios: Inserta, en el apartado de control de cambios, los datos actuales de la cuenta histórica.
+    \item Define campos de Nivel 6: Inserta en el registro los campos que dependen del catálogo de Nivel 6.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultiSociedad/4.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multisociedad (Parte 4)}
+\end{figure}
+
+\begin{itemize}
+    \item Es Modificacón?: Validación realizada para identificar el tipo de proceso que se encuentra en ejecución.
+    \item (TipoOperacion) de Ampliación Cuenta - Ticket: Tarea de usuario en la que se realizan las modificaciones pertinentes durante el proceso.
+    \item Asigna cuenta alternativa: Asigna en el campo \textbf{Cuenta Alternativa} el valor definido por el usuario de acuerdo con el formulario.
+    \item Modifica por query Banco propio, ID de cuenta y moneda HIjos: Asigna individualmente a los registros auxiliares los valores actuales de los campos para su procesamiento.
+    \item doble insert historico: Verifica la correcta creación del registro en la tabla histórica.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultiSociedad/5.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multisociedad (Parte 5)}
+\end{figure}
+
+\begin{itemize}
+    \item Modifica Usuario 02: Inserta en el registro de la tabla auxiliar el usuario que creó el proceso.
+    \item Insert Usuario a historico: Inserta en el registro histórico el usuario que creó el proceso.
+    \item LOG is created: Actualiza la bandera del servicio interno.
+    \item Modificación - Moneda por Sociedad: Tarea de usuario en la que se modifica la moneda por sociedad, en caso de ser necesario.
+    \item validación Moneda Obligatoria: Valida que todas las sociedades asociadas tengan una moneda definida.
+    \item es cuenta tipo banco?: Valida si la cuenta contable debe continuar con un proceso de modificación de campos de tipo banco.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultiSociedad/6.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multisociedad (Parte 6)}
+\end{figure}
+
+\begin{itemize}
+    \item Modificacion Banco - ID Cuenta: Tarea de usuario en la que se modifican, por sociedad, los campos Tipo de banco e ID Cuenta.
+    \item Mandante: Actualiza la variable de contexto.
+    \item Bandera Cuenta Colombia: Calcula la bandera para identificar si alguna sociedad pertenece a Colombia.
+    \item Define codifoUN: Actualiza la variable de contexto con la unidad seleccionada durante el proceso.
+    \item Modifica status histórico - PENDING APPROVAL: Actualiza la consulta de control en el proceso histórico.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultiSociedad/7.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multisociedad (Parte 7)}
+\end{figure}
+
+\begin{itemize}
+    \item Validación de reglas: Valida que los campos de \textbf{Mandante} o \textbf{Grupo status campo} no presenten errores en su asignación.
+    \item Formulario de Modificación Validación: Cambia el tipo de formulario para los roles de validación, de acuerdo con el tipo de proceso ejecutado.
+    \item Modifica estado de Integracion SKB1 - Modificado EBX: Modifica el estado de integración en la tabla principal.
+    \item Notificación inicio validaciones: Notifica al usuario creador el inicio de las validaciones.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultiSociedad/8.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multisociedad (Parte 8)}
+\end{figure}
+
+\begin{itemize}
+    \item Validación NEFI: Tarea de usuario en la que, de acuerdo con el mandante procesado, el usuario validador del área realiza una revisión de la asignación de los campos.
+    \item Notificación (aprobación, negación) usuario creación: Notifica al usuario creador el estado de su proceso, de acuerdo con la decisión del primer validador.
+    \item Modifica status histórico - APPROVED: Si el primer validador aprobó la solicitud, se actualiza la consulta de control en el proceso histórico.
+    \item Validación Datos maestros: Tarea de usuario en la que, de acuerdo con el mandante procesado, el usuario validador del área realiza una revisión de la asignación de los campos.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultiSociedad/9.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multisociedad (Parte 9)}
+\end{figure}
+
+\begin{itemize}
+    \item Notificación (aprobación, negación) usuario creación: Notifica al usuario creador el estado de su proceso, de acuerdo con la decisión del último validador.
+    \item Modifica estado de Integracion SKB1 - Raw: Modifica el estado de integración en la tabla principal.
+    \item Actualizar Tabla SKB1: Actualiza las sociedades asociadas al proceso de modificación.
+    \item Actualir SKA1: Actualiza la cuenta en la tabla principal.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultiSociedad/10.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multisociedad (Parte 10)}
+\end{figure}
+
+\begin{itemize}
+    \item Define Cuenta Colombia: Actualiza la variable de contexto con el dato contenido en el registro procesado.
+    \item Modifica Cuenta Colombia: Modifica el catálogo de Nivel 6 con la variable previamente obtenida.
+    \item Genera Token Auth 2.0: Genera el token de autenticación con las credenciales proporcionadas.
+    \item Define Ticket correos: Actualiza la variable de contexto.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultiSociedad/11.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multisociedad (Parte 11)}
+\end{figure}
+
+\begin{itemize}
+    \item Update Auth: Actualiza el campo de encabezado con el token calculado en la configuración de la solicitud.
+    \item remplaza placeholders: Actualiza la variable de contexto.
+    \item Envio a SAP: Genera y envía la solicitud de modificación con las sociedades asignadas.
+
+\end{itemize}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultiSociedad/CA.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multisociedad (Cancelación)}
+\end{figure}
+
+\begin{itemize}
+    \item Modifica status histórico - CANCELLED: En caso de que el usuario creador decida cancelar el proceso, se actualiza el estado del registro en la tabla histórica a CANCELADO y se finaliza el proceso.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Modificacion/ImgModificacionMultiSociedad/CA.png}
+    \caption{Workflow: [CuCo V2.1] Modificación Multisociedad (Corrección)}
+\end{figure}
+
+\begin{itemize}
+    \item Regresa campos Nuevos: Los campos recuperan los valores establecidos en el control de cambios.
+    \item Tipo de Operación - Modificación: Actualiza el tipo de formulario a un estado editable, de acuerdo con el proceso realizado.
+    \item Modifica status histórico - REJECTED: Actualiza la consulta de control en el proceso histórico.
+    \item Corrección de CuCo - Ticket: Tarea de usuario en la que se pueden realizar correcciones en la asignación de campos, en caso de que se presente un error en las reglas de calidad o de que un validador haya rechazado la continuación del proceso con los datos actuales.
+\end{itemize}
+
+
+
 
 

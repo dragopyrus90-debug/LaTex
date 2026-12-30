@@ -1,10 +1,52 @@
 \babel@toc {spanish}{}\relax 
-\contentsline {section}{\numberline {1}Workflows y Dashboard}{5}{section.1}%
-\contentsline {subsection}{\numberline {1.1}Workflows}{5}{subsection.1.1}%
-\contentsline {subsubsection}{\numberline {1.1.1}[CuCo] Corre Configuración de Limpieza de Datos}{5}{subsubsection.1.1.1}%
-\contentsline {subsubsection}{\numberline {1.1.2}[CuCo] Importación Genérica de Tabla}{5}{subsubsection.1.1.2}%
-\contentsline {subsubsection}{\numberline {1.1.3}[CuCo] Catálogos - Importación de Data Lake – Maestro V2}{6}{subsubsection.1.1.3}%
-\contentsline {subsubsection}{\numberline {1.1.4}[CuCo V2.1] Importación de Tablas Principales}{6}{subsubsection.1.1.4}%
-\contentsline {subsubsection}{\numberline {1.1.5}[CuCo V2.1] Importación SKA1 V2}{7}{subsubsection.1.1.5}%
-\contentsline {subsection}{\numberline {1.2}[CuCo V2.1] Modificación Sociedad Simple}{7}{subsection.1.2}%
-\contentsline {subsection}{\numberline {1.3}Dashboard}{16}{subsection.1.3}%
+\contentsline {section}{\numberline {1}Modelo de Datos}{5}{section.1}%
+\contentsline {subsection}{\numberline {1.1}[CuCo] Cuentas Contables}{5}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}[CuCo] Cuentas Contables – Calidad}{6}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}[CuCo] Cuentas Contables Landing}{6}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}[CA] Customized Administration}{7}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}[CA] Catálogos Maestros}{8}{subsection.1.5}%
+\contentsline {subsection}{\numberline {1.6}[CA] Histórico}{10}{subsection.1.6}%
+\contentsline {subsection}{\numberline {1.7}[CA] Admin de Cargas Masivas}{11}{subsection.1.7}%
+\contentsline {subsection}{\numberline {1.8}Diagrama de modelo de datos}{12}{subsection.1.8}%
+\contentsline {section}{\numberline {2}Espacio de datos}{14}{section.2}%
+\contentsline {section}{\numberline {3}Reglas de Calidad}{14}{section.3}%
+\contentsline {section}{\numberline {4}Perspectivas de datos}{15}{section.4}%
+\contentsline {section}{\numberline {5}Workflows y Dashboard}{18}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Workflows}{18}{subsection.5.1}%
+\contentsline {subsubsection}{\numberline {5.1.1}[CuCo] Corre Configuración de Limpieza de Datos}{18}{subsubsection.5.1.1}%
+\contentsline {subsubsection}{\numberline {5.1.2}[CuCo] Importación Genérica de Tabla}{18}{subsubsection.5.1.2}%
+\contentsline {subsubsection}{\numberline {5.1.3}[CuCo] Catálogos - Importación de Data Lake – Maestro V2}{19}{subsubsection.5.1.3}%
+\contentsline {subsubsection}{\numberline {5.1.4}[CuCo V2.1] Importación de Tablas Principales}{19}{subsubsection.5.1.4}%
+\contentsline {subsubsection}{\numberline {5.1.5}[CuCo V2.1] Importación SKA1 V2}{20}{subsubsection.5.1.5}%
+\contentsline {subsubsection}{\numberline {5.1.6}[CuCo V2.1] Importación SKB1 V2}{20}{subsubsection.5.1.6}%
+\contentsline {subsubsection}{\numberline {5.1.7}[CuCo V2.1] Creación}{21}{subsubsection.5.1.7}%
+\contentsline {subsubsection}{\numberline {5.1.8}[CuCo V2.1] Modificación}{28}{subsubsection.5.1.8}%
+\contentsline {subsubsection}{\numberline {5.1.9}[CuCo V2.1] Creación}{36}{subsubsection.5.1.9}%
+\contentsline {subsubsection}{\numberline {5.1.10}[CuCo V2.1] Modificación Multimandante}{39}{subsubsection.5.1.10}%
+\contentsline {subsubsection}{\numberline {5.1.11}[CuCo V2.1] Ampliación de Cuenta}{43}{subsubsection.5.1.11}%
+\contentsline {subsubsection}{\numberline {5.1.12}[CuCo V2.1] Modificación Sociedad Simple}{48}{subsubsection.5.1.12}%
+\contentsline {subsubsection}{\numberline {5.1.13}[CuCo V2.1] Modificación Multisociedad}{53}{subsubsection.5.1.13}%
+\contentsline {subsubsection}{\numberline {5.1.14}[CuCo V2.1] Carga Masiva - Nivel PUC}{58}{subsubsection.5.1.14}%
+\contentsline {paragraph}{[CuCo - Masivo - V2.1] Creación PUC}{61}{paragraph*.1}%
+\contentsline {paragraph}{[CuCo - Masivo - V2.1] Modificación PUC}{62}{paragraph*.2}%
+\contentsline {subsubsection}{\numberline {5.1.15}[CuCo V2.1] Carga Masiva - Nivel Sociedad}{63}{subsubsection.5.1.15}%
+\contentsline {paragraph}{[CuCo - Masivo - V2.1] Ampliacion/Modificacion - Carga Masiva}{65}{paragraph*.3}%
+\contentsline {subsubsection}{\numberline {5.1.16}[CuCo V2.1] Carga Masiva - Nivel CUSA}{65}{subsubsection.5.1.16}%
+\contentsline {paragraph}{[CuCo - Masivo - V2.1] Ampliacion/Modificacion CUSA - Carga Masiva}{68}{paragraph*.4}%
+\contentsline {subsubsection}{\numberline {5.1.17}[CuCo - Masivo - V2.1] Asignacion Inicial}{68}{subsubsection.5.1.17}%
+\contentsline {subsubsection}{\numberline {5.1.18}[CuCo - Masivo - V2.1] Envio de Correo}{69}{subsubsection.5.1.18}%
+\contentsline {subsubsection}{\numberline {5.1.19}[CuCo - Masivo - V2.1] Validación}{71}{subsubsection.5.1.19}%
+\contentsline {subsubsection}{\numberline {5.1.20}[CuCo - Masivo - V2.1] Validación Solicitante}{71}{subsubsection.5.1.20}%
+\contentsline {subsubsection}{\numberline {5.1.21}[CuCo - Masivo - V2.1] Envio SAP Unidades}{73}{subsubsection.5.1.21}%
+\contentsline {subsubsection}{\numberline {5.1.22}[CuCo - Depurado] Notificación Creación Integración SAP - Solace}{75}{subsubsection.5.1.22}%
+\contentsline {subsubsection}{\numberline {5.1.23}[CuCo - Depurado] Notificación Creación CUSA Integración SAP - Solace}{76}{subsubsection.5.1.23}%
+\contentsline {subsubsection}{\numberline {5.1.24}[CuCo - Depurado] Notificación Modificación Integración SAP - Solace}{77}{subsubsection.5.1.24}%
+\contentsline {subsection}{\numberline {5.2}Dashboard}{78}{subsection.5.2}%
+\contentsline {section}{\numberline {6}Roles y Usuarios}{80}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Roles}{80}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Usuarios}{83}{subsection.6.2}%
+\contentsline {section}{\numberline {7}Permisos a roles y/o usuarios}{89}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Modelo de datos}{89}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}Espacio de datos}{90}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Conjunto de datos}{91}{subsection.7.3}%
+\contentsline {section}{\numberline {8}Documentación EBX}{92}{section.8}%

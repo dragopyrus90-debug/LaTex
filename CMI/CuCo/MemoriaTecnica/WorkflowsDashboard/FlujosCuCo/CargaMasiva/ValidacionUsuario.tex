@@ -1,0 +1,52 @@
+\subsubsection{[CuCo - Masivo - V2.1] Validación Solicitante}
+
+Flujo de trabajo que se ejecuta cuando es negado un bloque de registros dentro el proceso, este se le asigna al solicitante para su validación.
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgValidacionUsuario/1.png}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Validación Solicitante - Inicio}
+\end{figure}
+
+\begin{itemize}
+    \item es Nivel (PUC, Sociedad, CUSA)?: Valida el tipo de proceso que se está ejecutando.
+    \item Actualizar Historico: Actualiza el registro histórico y los campos de estado.
+    \item Crear espacio de datos Hijo: Crea un espacio de datos hijo.
+    \item Generar Tabla: Genera una tabla con los datos que cumplen las condiciones establecidas.
+    \item Enviar Correo: Envía un correo electrónico que contiene la tabla previamente calculada.
+    \item Ajustar variable: Actualiza la variable de contexto.
+    \item Obten Variable de proceso: Obtiene una variable de la tabla de datos auxiliar de carga masiva y actualiza la variable de contexto.
+\end{itemize}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgValidacionUsuario/2.png}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Validación Solicitante (Parte 2)}
+\end{figure}
+
+\begin{itemize}
+    \item Obten Variable de TipoProcesoMensaje: Obtiene una variable de la tabla de datos auxiliar de carga masiva y actualiza la variable de contexto.
+    \item Define Link tabla aprobación: Define el enlace hacia la tabla de aprobaciones masivas.
+    \item es (Creación, Modificación, Bloqueo, Ampliación)?: Valida el tipo de operación que se está realizando.
+    \item Correccion (Creación, Modificación, Bloqueo, Ampliación): Tarea de usuario que se asigna al usuario creador y permite la edición de los campos válidos de acuerdo con la operación ejecutada.
+    \item Notificacion: Tarea de usuario que muestra un resumen de los campos que serán procesados.
+    \item Actualizar: Actualiza la tabla de control con los registros que acaban de ser aprobados.
+    \item Elminacion de CUCO: Elimina el registro de la tabla auxiliar.
+    \item Cancelado: Actualiza el estado en la tabla de control de carga masiva.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgValidacionUsuario/3.png}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Validación Solicitante (Parte 3)}
+\end{figure}
+
+\begin{itemize}
+    \item Elminacion de CUCO: Elimina el registro de la tabla auxiliar.
+    \item Cancelado: Actualiza el estado en la tabla de control de carga masiva.
+    \item Actualizar Historico: Actualiza el estado del registro en la tabla histórica.
+    \item Generar tabla: Genera una tabla con los registros aprobados.
+    \item Enviar correo - : Rol Validador: Notifica al validador NEFI mediante una tabla resumen con los registros que tiene pendientes de aprobación.
+\end{itemize}

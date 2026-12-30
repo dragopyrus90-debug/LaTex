@@ -1,0 +1,23 @@
+\subsubsection{[CuCo - Depurado] Notificación Creación Integración SAP - Solace}
+
+Flujo de trabajo encargado de enviar una notificación por correo electrónico al solicitante de la operación. Además, actualiza el estado de los registros en la tabla histórica con base en la respuesta recibida de Solace. En caso de recibir una respuesta de error, se ejecuta un proceso de depuración para eliminar los registros que presentaron errores en la tabla principal.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Notificaciones/ImgNotificaciones/C1.png}
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Notificaciones/ImgNotificaciones/C2.png}
+    \caption{Workflow: [CuCo - Depurado] Notificación Creación Integración SAP - Solace}
+\end{figure}
+
+\begin{itemize}
+    \item Creacion (individual, multimandante, Ampliación, carga masiva - nivel PUC, ampliacion masiva)?: Valida el tipo de proceso ejecutado.
+    \item IDMaster vacio?: Valida si el lote de registros contiene respuestas que fueron completadas durante la integración con SAP.
+    \item Modificar status Histórico a COMPLETED: Actualiza el estado de los registros históricos a COMPLETED (completado).
+    \item IDMastersWithErrors vacio?: Valida si el lote de registros contiene respuestas que presentaron algún error durante la integración con SAP.
+    \item Modificar status Histórico a FAILED: Actualiza el estado de los registros históricos a FAILED (fallido).
+    \item Borra de (SKA1 o SKB1): Mediante un script de eliminación, se eliminan las cuentas a nivel PUC o nivel sociedad que presentaron errores durante la integración con SAP. Esto depende del tipo de proceso ejecutado.
+    \item Correo: Envía un correo electrónico con un resumen del estado de integración, de acuerdo con la solicitud enviada.
+\end{itemize}
+
+
+

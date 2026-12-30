@@ -1,0 +1,120 @@
+\subsubsection{[CuCo V2.1] Carga Masiva - Nivel PUC}
+
+Flujo de trabajo encargado de ejecutar el proceso de carga masiva para la creación, modificación y bloqueo de cuentas contables a nivel PUC.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgNivelPUC/1.png}
+    \caption{Workflow: [CuCo V2.1] Carga Masiva - Nivel PUC - Inicio}
+\end{figure}
+
+\begin{itemize}
+    \item Define dataspace Variable: Define una variable de contexto.
+    \item Crea Solicitud: Tarea de usuario en la que se realiza la precarga de cuentas contables a nivel PUC.
+    \item cerrar data space: Cierra el espacio de trabajo, finalizando el proceso de carga masiva.
+    \item obten ticket padre: Actualiza la variable de contexto.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgNivelPUC/2.png}
+    \caption{Workflow: [CuCo V2.1] Carga Masiva - Nivel PUC (Parte 2)}
+\end{figure}
+
+\begin{itemize}
+    \item Validacion: Existe cuenta a Nivel PUC?: Valida que la cuenta contable que se desea crear no exista en los datos de EBX.
+    \item Llena campos vacíos: Actualiza los registros con la información de las cuentas históricas.
+    \item Obtenen Descripciones: Actualiza los campos de descripción de acuerdo con la información del catálogo de Nivel 6.
+    \item Quita guiones: Elimina los guiones de la carga de Excel y deja los campos correspondientes vacíos.
+    \item Validacion - (Creacion Normal, Modificación, Bloqueo): Tarea de usuario en la que se realiza la validación de los datos precargados.
+    \item datos correctos?: Realiza una validación para verificar que no existan errores en alguno de los registros de los datos precargados.
+    \item Notificación: Notifica al usuario creador sobre las cuentas que se envían a validación y aprobación.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgNivelPUC/2.png}
+    \caption{Workflow: [CuCo V2.1] Carga Masiva - Nivel PUC (Parte 2)}
+\end{figure}
+
+\begin{itemize}
+    \item Validacion: Existe cuenta a Nivel PUC?: Valida que la cuenta contable que se desea crear no exista en los datos de EBX.
+    \item Llena campos vacíos: Actualiza los registros con la información de las cuentas históricas.
+    \item Obtenen Descripciones: Actualiza los campos de descripción de acuerdo con la información del catálogo de Nivel 6.
+    \item Quita guiones: Elimina los guiones de la carga de Excel y deja los campos correspondientes vacíos.
+    \item Validacion - (Creacion Normal, Modificación, Bloqueo): Tarea de usuario en la que se realiza la validación de los datos precargados.
+    \item datos correctos?: Realiza una validación para verificar que no existan errores en alguno de los registros de los datos precargados.
+    \item Notificación: Notifica al usuario creador sobre las cuentas que se envían a validación y aprobación.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgNivelPUC/3.png}
+    \caption{Workflow: [CuCo V2.1] Carga Masiva - Nivel PUC (Parte 3)}
+\end{figure}
+
+\begin{itemize}
+    \item Ingresa a tabla [EBX] Base de cuenta: Inserta en la tabla auxiliar a nivel PUC las cuentas que fueron aceptadas durante la precarga.
+    \item Crear Registro CARGA: Crea un registro de carga en el modelo de cargas masivas.
+    \item Obtener IDCarga: Obtiene el valor que se asignará a la variable de contexto.
+    \item Crea en CONTROL: Crea registros en la tabla de control de cargas masivas.
+    \item Define Consulta registros: Actualiza la variable de contexto.
+    \item Ingresa Variables a tabla auxiliar masivo: Carga las variables de contexto en la tabla auxiliar de carga masiva.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgNivelPUC/4.png}
+    \caption{Workflow: [CuCo V2.1] Carga Masiva - Nivel PUC (Parte 4)}
+\end{figure}
+
+\begin{itemize}
+    \item Flujo Creación?: Validación del tipo de proceso realizado.
+    \item Define NamePublication (Creación, Modificación): Actualiza la variable de contexto.
+    \item Email: Envía un correo electrónico al usuario solicitante.
+    \item Ejecuta (creacion V2, Modificación V2): Ejecuta un subflujo para inicializar algunas variables.
+    En creación se ejecuta \ref{par:CreacionPuc}(\nameref{par:CreacionPuc}).
+    En modificación se ejecuta \ref{par:ModificacionPuc}(\nameref{par:ModificacionPuc}).
+\end{itemize}
+
+\paragraph{[CuCo - Masivo - V2.1] Creación PUC}
+\label{par:CreacionPuc}
+\mbox{}\\
+
+Flujo de trabajo encargado de ejecutar el proceso e inicializar las validaciones de la carga masiva de creación a nivel PUC.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgNivelPUC/CreacionPUC.png}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Creación PUC}
+\end{figure}
+
+\begin{itemize}
+    \item Define Created: Actualiza la variable de contexto.
+    \item Configurar addtionalDataset: Actualiza la variable de contexto.
+    \item LOG is created: Actualiza la variable de contexto.
+    \item Ingresa Fecha creacion: Ingresa la fecha en los registros que se van a procesar.
+    \item Asignacion inicial: Inicia dinámicamente el flujo de Asignación inicial.
+\end{itemize}
+
+\paragraph{[CuCo - Masivo - V2.1] Modificación PUC}
+\label{par:ModificacionPuc}
+\mbox{}\\
+
+Flujo de trabajo encargado de ejecutar el proceso e inicializar las validaciones de la carga masiva de modificación, bloqueo y desbloqueo a nivel PUC.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgNivelPUC/ModificacionPUC.png}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Modificación PUC}
+\end{figure}
+
+\begin{itemize}
+    \item define bandera: Actualiza la variable de contexto.
+    \item Define pathModificacion: Actualiza la variable de contexto.
+    \item Define XPATH - Masivo: Actualiza la variable de contexto.
+    \item Configurar addtionalDataset: Actualiza la variable de contexto.
+    \item Modifica estado integracion - SKA1: Modifica el estado de integración de los registros.
+    \item Modificar Usuario 01 - fecha - estado proceso: Ingresa la fecha y el usuario en los registros que se van a procesar.
+    \item Asignacion inicial: Inicia dinámicamente el flujo de Asignación inicial (\nameref{subsubsec:AsignacionInicial}).
+\end{itemize}

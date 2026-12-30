@@ -1,0 +1,19 @@
+\subsubsection{[CuCo - Depurado] Notificación Modificación Integración SAP - Solace}
+
+Flujo de trabajo encargado de enviar una notificación por correo electrónico al solicitante de la operación. Además, actualiza el estado de los registros en la tabla histórica con base en la respuesta recibida de Solace.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Notificaciones/ImgNotificaciones/M1.png}
+    \includegraphics[width=0.2\textwidth]{WorkflowsDashboard/FlujosCuCo/Notificaciones/ImgNotificaciones/M2.png}
+    \caption{Workflow: [CuCo - Depurado] Notificación Modificación Integración SAP - Solace}
+\end{figure}
+
+\begin{itemize}
+    \item Creacion (individual, multimandante, Ampliación, carga masiva - nivel PUC, ampliacion masiva)?: Valida el tipo de proceso ejecutado.
+    \item IDMaster vacio?: Valida si el lote de registros contiene respuestas que fueron completadas durante la integración con SAP.
+    \item Modificar status Histórico a COMPLETED: Actualiza el estado de los registros históricos a COMPLETED (completado).
+    \item IDMastersWithErrors vacio?: Valida si el lote de registros contiene respuestas que presentaron algún error durante la integración con SAP.
+    \item Modificar status Histórico a FAILED: Actualiza el estado de los registros históricos a FAILED (fallido).
+    \item Correo: Envía un correo electrónico con un resumen del estado de integración, de acuerdo con la solicitud enviada.
+\end{itemize}

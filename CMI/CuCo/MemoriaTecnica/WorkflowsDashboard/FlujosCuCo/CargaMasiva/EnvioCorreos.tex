@@ -1,0 +1,46 @@
+\subsubsection{[CuCo - Masivo - V2.1] Envio de Correo}
+
+Flujo de trabajo que ejecuta el envió de correos por bloques de mandantes a los validadores en cuestión de paso actual
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgEnvioCorreo/1.png}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Envio de Correo - Inicio}
+\end{figure}
+
+\begin{itemize}
+    \item definir Additional Dataset: Se actualiza variable de contexto.
+    \item es Nivel?: Validacion al tipo de proceso ejecutado.
+    \item Sin comentario: Se valida si el usuario creador coloco un comentario.
+    \item Comentario: Se actualiza variable de contexto.
+    \item Remplazo Placeholders: Se actualiza variable de contexto.
+    \item Generar Tabla: Se genera tabla con la información enviada a validar en el proceso.
+    \item Enviar Correo: Se envia correo al usuario sobre la información enviada a validar.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgEnvioCorreo/2.png}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Envio de Correo (Parte 2)}
+\end{figure}
+
+\begin{itemize}
+    \item Actualizar histórico: Se insertan los registros en el historico para iniciar proceso de aprobación.
+    \item Define ConsultaControl: Se actualiza variable de contexto.
+    \item Actualizar - ID: Se actualiza tabla de control con el paso actual. 
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgEnvioCorreo/3.png}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Envio de Correo (Parte 3)}
+\end{figure}
+
+\begin{itemize}
+    \item Obtiene IDCargaControl: Se obtiene el campo especificado de la tabla auxiliar de carga masiva y actualiza variable de contexto.
+    \item Obtiene variable de TipoProcesoMensaje: Se obtiene el campo especificado de la tabla auxiliar de carga masiva y actualiza variable de contexto.
+    \item Define Link tabla aprobación: Se define la tabla de aprobaciones masivas.
+    \item Registros en CONTROL: Se obtiene el campo especificado de la tabla auxiliar de carga masiva y actualiza variable de contexto.
+    \item Generar tabla: Se genera tabla con la información enviada a validar en el proceso.
+    \item Enviar correo - Rol Validador: Se envia correo al usuario validador informando que tiene información a validar.
+\end{itemize}

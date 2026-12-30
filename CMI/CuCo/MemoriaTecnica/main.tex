@@ -18,6 +18,8 @@
 %\usepackage{ragged2e} %justificación
 \usepackage[dvipsnames]{xcolor} %color 
 \usepackage{longtable} %% tablas largas
+\usepackage{tabularx} %% Permite crear tablas que se ajustan automáticamente al ancho que especifiques.
+\usepackage{array} %% Amplía las funcionalidades del entorno tabular y permite personalizar las columnas.
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.8em}
 
@@ -51,7 +53,8 @@
     {\Large\bfseries\color{alldatum} #1}
   \end{center}
 }
-
+%% ------------ tipo de letra
+\renewcommand{\familydefault}{\sfdefault}
 
 \begin{document}
 %% --------- INICIO --- Redefinir color de secciones y niveles----%%
@@ -75,6 +78,9 @@
 
 \input{Portada.tex}
 \newpage
+
+\pagestyle{fancy}
+\setcounter{page}{1}
 %%%----- avisos de confidencialidad -----
 \input{Confidencialidad}
 \input{CMI_TITULO}
@@ -96,12 +102,12 @@
 
 
 %%----modelos
-% \input{ModeloDatos/ModeloDatos}
+\input{ModeloDatos/ModeloDatos}
 
 
-% %% ########## Espacio, Reglas y Perspectivas
+%% ########## Espacio, Reglas y Perspectivas
 
-% \input{EspacioReglasPerspectiva/EspacioDatos.tex}
+\input{EspacioReglasPerspectiva/EspacioDatos.tex}
 
 %% ####### Workflows y Dashboard
 
@@ -110,10 +116,10 @@
 
 %#### ROLES Y USUARIOS
 
-% \input{RolesUsuario/RolesUsuarios.tex}
+\input{RolesUsuario/RolesUsuarios.tex}
 
-% %% DOCUMENTACION
-% \input{DocumentacionEBX/DocumentacionEBX.tex}
+%% DOCUMENTACION
+\input{DocumentacionEBX/DocumentacionEBX.tex}
 
 %% ### CONTRAPORTADA
 

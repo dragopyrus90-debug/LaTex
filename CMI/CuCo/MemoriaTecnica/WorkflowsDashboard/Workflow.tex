@@ -87,79 +87,141 @@ Workflow encargado de importar los datos de SKA1 de los diferentes mandantes y c
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF16.png}
-    \caption{Workflow: [CuCo V2.1] Importación SKA1 V2.}
+    \caption{Workflow: [CuCo V2.1] Importación SKA1 V2}
 \end{figure}
 
 \begin{table}[H]
     \centering
-    \begin{tabular}{|l|l|}
+    \begin{tabularx}{\textwidth}{|l|X|}
         \hline
-        Nodo de Workflow & Tabla Destino \\
+        \textbf{Nodo de Workflow} & \textbf{Tabla Destino} \\
         \hline
-        Importación SKA1 Principal & Importación de datos en el espacio de aterrizaje de datos de Cuenta Maestra (Mandante). \\   
+        Importación SKA1 Principal &
+        Importación de datos en el espacio de aterrizaje de datos de Cuenta Maestra (Mandante). \\
         \hline
-        Update en tabla principal & Actualiza la información de los datos existentes con la información que se acaba de obtener. \\  
+        Update en tabla principal &
+        Actualiza la información de los datos existentes con la información que se acaba de obtener. \\
         \hline
-        Insert en tabla principal & Inserta las cuentas que se crearon en el Data Lake y que aún no existen en EBX. \\  
+        Insert en tabla principal &
+        Inserta las cuentas que se crearon en el Data Lake y que aún no existen en EBX. \\
         \hline
-    \end{tabular}
+    \end{tabularx}
+    \caption{Descripción de los nodos del workflow}
+    \label{tab:nodosWorkflow}
 \end{table}
 
+
+\subsubsection{[CuCo V2.1] Importación SKB1 V2}
+
+Workflow encargado de importar los datos de SKB1 de los diferentes mandantes y colocarlos en un espacio de aterrizaje de datos.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/SKB1.png}
+    \caption{Workflow: [CuCo V2.1] Importación SKB1 V2}
+\end{figure}
+
+\begin{table}[H]
+    \centering
+    \begin{tabularx}{\textwidth}{|l|X|}
+        \hline
+        \textbf{Nodo de Workflow} & \textbf{Tabla Destino} \\
+        \hline
+        Importación SKB1 Principal &
+        Importación de datos en el espacio de aterrizaje de datos de Cuenta Maestra (Mandante). \\
+        \hline
+        Update en tabla principal &
+        Actualiza la información de los datos existentes con la información que se acaba de obtener. \\
+        \hline
+        Insert en tabla principal &
+        Inserta las cuentas que se crearon en el Data Lake y que aún no existen en EBX. \\
+        \hline
+    \end{tabularx}
+    \caption{Descripción de los nodos del workflow SKB1}
+    \label{tab:nodosWorkflowSKB1}
+\end{table}
 
 %% ############### Inicia declaracion de flujos cucos
 
 %% ########## Nivel PUC
 
 
-% \input{WorkflowsDashboard/FlujosCuCo/Creacion/WFCreacion.tex}
+\input{WorkflowsDashboard/FlujosCuCo/Creacion/WFCreacion.tex}
 
-%\input{WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacion.tex}
+\input{WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacion.tex}
 
-%\input{WorkflowsDashboard/FlujosCuCo/Creacion/WFCreacionMultiMandante.tex}
+\input{WorkflowsDashboard/FlujosCuCo/Creacion/WFCreacionMultiMandante.tex}
 
-%\input{WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacionMultiMandante.tex}
+\input{WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacionMultiMandante.tex}
 
 
-%% ########## NIVEL SOCIEDAD
+% ########## NIVEL SOCIEDAD
 
-%\input{WorkflowsDashboard/FlujosCuCo/Creacion/WFAmpliacion.tex}
+\input{WorkflowsDashboard/FlujosCuCo/Creacion/WFAmpliacion.tex}
 
 \input{WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacionSociedadSimple.tex}
 
-[CuCo] Modificación/Bloqueo Expansión de Cuenta V2
+\input{WorkflowsDashboard/FlujosCuCo/Modificacion/WFModificacionMultiSociedad.tex}
 
-
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF08.png}
-    \caption{Workflow: Modificación/Bloqueo Expansión de Cuenta V2}
-\end{figure}
+% ###### CARGA MASIVA
 
 
 
 
-[CuCo] Modificación/Bloqueo Multi sociedad V2
+% ############### CARGA MASIVA ###########
 
-Flujo de trabajo encargado de realizar el proceso de Modificación/Bloqueo de una cuenta contable ampliada. El proceso cuenta con las validaciones necesarias por cada rol utilizado; además incluye la petición de modificación a SAP dentro el proceso.
+%%%##### Carga masiva PUC
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF11.png}
-    \caption{Workflow: Modificación/Bloqueo Multi sociedad V2}
-\end{figure}
+\input{WorkflowsDashboard/FlujosCuCo/CargaMasiva/NivelPUC.tex}
 
-[CuCo] Notificación Integración SAP - Solace
+%%%%##### Carga masiva sociedad
 
-Flujo de trabajo encargado de mandar una notificación por correo electrónico, al solicitante de la operación, el resultado final de la misma de acuerdo a su impacto en SAP; siempre y cuando haya sido una operación exitosa. 
+\input{WorkflowsDashboard/FlujosCuCo/CargaMasiva/NivelSociedad.tex}
 
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF12.png}
-    \caption{Workflow: Notificación Integración SAP - Solace}
-\end{figure}
+%%%%##### Carga masiva cusa
 
-[CuCo] Reglas de BackEnd V2
+\input{WorkflowsDashboard/FlujosCuCo/CargaMasiva/CargaCusa.tex}
+
+
+% ####### inicializadores generales
+
+% ####### Asignaciones iniciales
+
+\input{WorkflowsDashboard/FlujosCuCo/CargaMasiva/AsignacionesIniciales.tex}
+
+% ####### Envio de correo
+
+\input{WorkflowsDashboard/FlujosCuCo/CargaMasiva/EnvioCorreos.tex}
+
+%% ####### Validaciones
+
+\input{WorkflowsDashboard/FlujosCuCo/CargaMasiva/Validacion.tex}
+
+%% ####### Validacion de usuario
+
+\input{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ValidacionUsuario.tex}
+
+% ####### Envio a sap por unidades
+
+\input{WorkflowsDashboard/FlujosCuCo/CargaMasiva/EnvioSapUnidades.tex}
+
+% ########### ENVIO DE NOTIFICACIONES
+
+%% ##### LATAM CREACION
+\input{WorkflowsDashboard/FlujosCuCo/Notificaciones/WFNotificacionCreacionLatam.tex}
+
+
+
+%% ##### CUSA CREACION
+\input{WorkflowsDashboard/FlujosCuCo/Notificaciones/WFNotificacionCreacionCusa.tex}
+
+
+
+%% ##### MODIFICACION
+\input{WorkflowsDashboard/FlujosCuCo/Notificaciones/WFNotificacionModificacion.tex}
+
+
+[CuCo V2.1] Reglas de BackEnd V2
 
 Flujo de trabajo que ejecuta las reglas de calidad desarrolladas. Se ejecuta de un módulo a otro por lo cual se ordena por nivel de prioridad.
 
@@ -168,116 +230,6 @@ Flujo de trabajo que ejecuta las reglas de calidad desarrolladas. Se ejecuta de 
     \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF13.png}
     \caption{Workflow: Reglas de BackEnd V2}
 \end{figure}
-
-%% ############### CARGA MASIVA ###########
-
-[CuCo] Carga Masiva - Nivel PUC V2
-
-Flujo de trabajo que ejecuta el proceso de carga masiva creación, modificación y bloqueo a nivel PUC. 
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWFMasivo/WFM01.png}
-    \caption{Workflow: Carga Masiva - Nivel PUC V2}
-\end{figure}
-
-[CuCo] Carga Masiva - Nivel Sociedad V2
-
-Flujo de trabajo que ejecuta el proceso de carga masiva creación, modificación y bloqueo a nivel sociedad.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWFMasivo/WFM02.png}
-    \caption{Workflow: Carga Masiva - Nivel Sociedad V2}
-\end{figure}
-%% ############# MASIVOS INDIVIDUALES
-
-[CuCo - Masivo - V2] Creación - Carga Masiva V2
-
-Flujo de trabajo que ejecuta proceso e inicializa validaciones de carga masiva de creación a nivel PUC 
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWFMasivo/CreacionMasivaPUC.png}
-    \caption{Workflow: [CuCo - Masivo - V2] Creación PUC - Carga Masiva V2}
-\end{figure}
-
-
-[CuCo - Masivo - V2] Modificación PUC - Carga Masiva V2
-
-Flujo de trabajo que ejecuta proceso e inicializa validaciones de carga masiva de modificación/ bloqueo/ desbloqueo a nivel PUC 
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWFMasivo/ModificacionMasivaPUC.png}
-    \caption{Workflow: [CuCo - Masivo - V2] Modificación PUC - Carga Masiva V2}
-\end{figure}
-
-[CuCo - Masivo - V2] Ampliación/Modificación - Carga Masiva V2
-
-Flujo de trabajo que ejecuta proceso e inicializa validaciones de carga masiva a nivel sociedad
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWFMasivo/AmpModMasivo.png}
-    \caption{Workflow: [CuCo - Masivo - V2] Ampliación/Modificación - Carga Masiva V2}
-\end{figure}
-
-
-%% ####### inicializadores generales
-
-[CuCo - Masivo - V2] Asignación Inicial - Carga Masiva V2
-
-Flujo de trabajo que ejecuta inicializa las precarga de datos en las tablas auxiliares de carga masiva.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWFMasivo/CuCoMasivoAsignacionInicial.png}
-    \caption{Workflow: [CuCo - Masivo - V2] Asignación Inicial - Carga Masiva V2}
-\end{figure}
-
-
-[CuCo - Masivo - V2] Envió de Correos - Carga Masiva V2
-
-Flujo de trabajo que ejecuta el envió de correos por bloques de mandantes a los validadores en cuestión de paso actual.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWFMasivo/CuCoMasivoMailTable.png}
-    \caption{Workflow: [CuCo - Masivo - V2] Envió de Correos - Carga Masiva V2}
-\end{figure}
-
-[CuCo - Masivo - V2] Validación - Carga Masiva V2
-
-Flujo de trabajo que ejecuta la validación del registro individual y en las tablas de gestión de la carga masiva.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWFMasivo/CuCoMasivoValidacion.png}
-    \caption{Workflow: [CuCo - Masivo - V2] Validación - Carga Masiva V2}
-\end{figure}
-
-[CuCo - Masivo - V2] Validación Solicitante- Carga Masiva V2
-
-Flujo de trabajo que se ejecuta cuando es negado un bloque de registros dentro el proceso, este se le asigna al solicitante para su validación.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWFMasivo/CuCoValidacionSolicitante.png}
-    \caption{Workflow: [CuCo - Masivo - V2] Validación Solicitante - Carga Masiva V2}
-\end{figure}
-
-
-[CuCo - Masivo - V2] Envió SAP Unidades - Carga Masiva V2
-
-Flujo de trabajo que se genera las solicitudes de integración por bloques de unidades de negocio, además de contener las actualizaciones finales a los registros en las tablas de gestión.
-
-\begin{figure}[H]
-    \centering
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWFMasivo/CuCoEnvioSAPUnidades.png}
-    \caption{Workflow: [CuCo - Masivo - V2] Envió SAP Unidades - Carga Masiva V2}
-\end{figure}
-
 
 \begin{quote}
   \textbf{Nota:} Para mejor información técnica de cada Workflow y script se puede consultar los anexos de:

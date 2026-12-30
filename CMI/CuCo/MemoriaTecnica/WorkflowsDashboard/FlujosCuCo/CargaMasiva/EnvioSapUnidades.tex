@@ -1,0 +1,64 @@
+\subsubsection{[CuCo - Masivo - V2.1] Envio SAP Unidades}
+
+Flujo de trabajo encargado de generar las solicitudes de integración por bloques de unidades de negocio. Además, contempla las actualizaciones finales de los registros en las tablas de gestión.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgEnvioSapUnidades/1.png}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Envio SAP Unidades - Inicio}
+\end{figure}
+
+\begin{itemize}
+    \item Crear ChilDataspace: Crea un espacio de datos hijo.
+    \item definir Additional Dataset: Actualiza la variable de contexto.
+    \item es Nivel (PUC, Sociedad, CUSA)?: Valida el tipo de proceso ejecutado.
+    \item Remplazo Placeholders historico: Actualiza la variable de contexto.
+    \item Define ConsultaBandera: 
+    \item Actualizar bandera (1): Actualiza el registro en la tabla auxiliar y define una bandera para enviar únicamente esos registros durante el proceso ejecutado.
+    \item Actualizar histórico: Actualiza el estado de los registros en la tabla histórica.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgEnvioSapUnidades/2.png}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Envio SAP Unidades (Parte 2)}
+\end{figure}
+
+\begin{itemize}
+    \item Generar Tabla: Genera una tabla con los registros que fueron aprobados.
+    \item Enviar Correo: Envía un correo electrónico al usuario creador para notificarle cuáles registros fueron aprobados.
+    \item Obten variable de OperacionHistorico: Obtiene una variable de la tabla de datos auxiliar de carga masiva y actualiza la variable de contexto.
+    \item Obten variable de userCreator: Obtiene una variable de la tabla de datos auxiliar de carga masiva y actualiza la variable de contexto.
+    \item es (Creación, Modificación, Bloqueo, Ampliación)?: Valida el tipo de operación que se está realizando.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgEnvioSapUnidades/3.png}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Envio SAP Unidades (Parte 3)}
+\end{figure}
+
+\begin{itemize}
+    \item es (Creación, Modificación, Bloqueo, Ampliación)?: Valida el tipo de operación que se está realizando.
+    \item Modifica Cuenta maestra (Mandante): Actualiza la tabla principal SKA1 con la información correspondiente a los registros.
+    \item Modifica Cuenta maestra (Sociedad): Actualiza la tabla principal SKB1 con la información correspondiente a los registros.
+    \item Modifica Cuenta maestra (Descripción): Actualiza la tabla principal SKAT con la información correspondiente a los registros.
+    \item Ingresar Cuenta maestra (Mandante): Inserta las cuentas contables correspondientes a los registros aprobados en la tabla principal SKA1.
+    \item Ingresar Cuenta maestra (Sociedad): Inserta las cuentas contables y las sociedades correspondientes a los registros aprobados en la tabla principal SKB1.
+    \item Ingresar Cuenta maestra (Descripción): Inserta las cuentas contables correspondientes a los registros aprobados en la tabla principal SKA1.
+    \item Modifica Descripciones: Actualiza las descripciones de las cuentas contables en el catálogo de Nivel 6.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgEnvioSapUnidades/4.png}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Envio SAP Unidades (Parte 4)}
+\end{figure}
+
+\begin{itemize}
+    \item Obtener Token: Genera un token con las credenciales proporcionadas.
+    \item Update Auth: Actualiza el campo de autorización en la configuración de la solicitud, de acuerdo con el proceso ejecutado.
+    \item Reemplaza Placeholders: Actualiza la variable de contexto.
+    \item Define dataspaceConsulta: Actualiza la variable de contexto.
+    \item Envio SAP: Crea una solicitud por mandante, de acuerdo con el proceso ejecutado.
+\end{itemize}

@@ -1,0 +1,97 @@
+\subsubsection{[CuCo V2.1] Carga Masiva - Nivel CUSA}
+
+Flujo de trabajo encargado de ejecutar el proceso de carga masiva para la creación, modificación y bloqueo de cuentas contables a nivel CUSA.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgNivelCUSA/1.png}
+    \caption{Workflow: [CuCo V2.1] Carga Masiva - Nivel CUSA - Inicio}
+\end{figure}
+
+\begin{itemize}
+    \item Define dataspace Variable: Define una variable de contexto.
+    \item Crea Solicitud: Tarea de usuario en la que se realiza la precarga de cuentas contables a nivel PUC.
+    \item obten ticket padre: Actualiza la variable de contexto.
+    \item Obten datos ska1: Obtiene los datos a nivel PUC de las cuentas que se agregan a la operación.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgNivelCUSA/2.png}
+    \caption{Workflow: [CuCo V2.1] Carga Masiva - Nivel CUSA (Parte 2)}
+\end{figure}
+
+\begin{itemize}
+    \item Obten datos skat: Obtiene los datos a nivel PUC de las cuentas que se agregan a la operación.
+    \item Define campo vacio o con datos: Actualiza los campos que contienen valores NULO para dejarlos vacíos.
+    \item Define dataspace Variable: Define una variable de contexto.
+    \item Es creacion?: Valida el tipo de proceso ejecutado.
+    \item Define campos de Nivel 6 - creación: Actualiza en los registros los campos que dependen del catálogo de Nivel 6.
+    \item Valores nulos o con guion: Valida que no existan campos con valor NULO o con guion dentro de los datos cargados desde Excel.
+    \item Validación: Existe relación entre la cuenta y la sociedad?: Durante el proceso de ampliación, valida que las sociedades agregadas no existan previamente en los datos de EBX.
+    \item Banderas Ampliacion: Valida que las asignaciones realizadas cumplan con las reglas de calidad establecidas.
+    \item Llena campos vacios - sin nivel 6: En caso de que se trate de una modificación, carga los datos históricos en los registros creados para la operación.
+    \item Obten datos Checks bloqueo ska1: Durante un proceso de creación, carga los checks de bloqueo correspondientes a los datos ingresados.
+\end{itemize}
+   
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgNivelCUSA/3.png}
+    \caption{Workflow: [CuCo V2.1] Carga Masiva - Nivel CUSA (Parte 3)}
+\end{figure}
+
+\begin{itemize}
+    \item Control de cambios: Carga los datos históricos en el apartado de control de cambios.
+    \item Banderas Ampliacion: Valida que las asignaciones realizadas cumplan con las reglas de calidad establecidas.
+    \item Validacion - (Creación, Ampliacion, Modificación, Bloqueo): Tarea de usuario en la que se validan las asignaciones realizadas en el archivo de Excel para verificar que sean correctas.
+    \item notificación: Muestra al usuario creador los registros que se van a procesar.
+    \item Ingresa a tabla [EBX] Sociedad - Cuenta Maestra: Crea los registros que se van a procesar en una tabla auxiliar a nivel sociedad.
+\end{itemize}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgNivelCUSA/4.png}
+    \caption{Workflow: [CuCo V2.1] Carga Masiva - Nivel CUSA (Parte 4)}
+\end{figure}
+
+\begin{itemize}
+    \item Crear Registro CARGA: Crea un registro de carga en el modelo de cargas masivas.
+    \item Obtener IDCarga: Obtiene el valor que se asignará a la variable de contexto.
+    \item Crea en CONTROL: Crea registros en la tabla de control de cargas masivas.
+    \item Define Consulta registros: Actualiza la variable de contexto.
+    \item Define NamePublication: Actualiza la variable de contexto.
+\end{itemize}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgNivelCUSA/5.png}
+    \caption{Workflow: [CuCo V2.1] Carga Masiva - Nivel CUSA (Parte 5)}
+\end{figure}
+
+\begin{itemize}
+    \item Email: Envía un correo electrónico al usuario solicitante.
+    \item Ejecuta flujo nivel sociedad: Ejecuta un subflujo para inicializar algunas variables.
+    Se ejecuta \ref{par:MasivoNivelCUSA}(\nameref{par:MasivoNivelCUSA}).
+\end{itemize}
+
+
+\paragraph{[CuCo - Masivo - V2.1] Ampliacion/Modificacion CUSA - Carga Masiva}
+\label{par:MasivoNivelCUSA}
+\mbox{}\\
+
+Flujo de trabajo encargado de ejecutar el proceso e inicializar las validaciones de la carga masiva a nivel CUSA.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgNivelCUSA/NivelCusa.png}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Ampliacion/Modificacion CUSA - Carga Masiva}
+\end{figure}
+
+\begin{itemize}
+    \item Define tabla historico: Actualiza la variable de contexto.
+    \item Configurar addtionalDataset: Actualiza la variable de contexto.
+    \item Genera consulta: Actualiza la variable de contexto.
+    \item Modifica Usuario 01: Asigna a los registros de la tabla auxiliar el usuario que realizó la creación.
+    \item Inicia Validaciones: Inicia dinámicamente el flujo de Asignación inicial (\nameref{subsubsec:AsignacionInicial}).
+\end{itemize}
