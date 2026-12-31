@@ -1,6 +1,6 @@
 \babel@toc {spanish}{}\relax 
 \contentsline {section}{\numberline {1}Modelo de Datos}{5}{section.1}%
-\contentsline {subsection}{\numberline {1.1}[CuCo] Cuentas Contables}{5}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.1}[CuCo] Cuentas Contables V2}{5}{subsection.1.1}%
 \contentsline {subsection}{\numberline {1.2}[CuCo] Cuentas Contables – Calidad}{6}{subsection.1.2}%
 \contentsline {subsection}{\numberline {1.3}[CuCo] Cuentas Contables Landing}{6}{subsection.1.3}%
 \contentsline {subsection}{\numberline {1.4}[CA] Customized Administration}{7}{subsection.1.4}%
@@ -18,15 +18,15 @@
 \contentsline {subsubsection}{\numberline {5.1.3}[CuCo] Catálogos - Importación de Data Lake – Maestro V2}{19}{subsubsection.5.1.3}%
 \contentsline {subsubsection}{\numberline {5.1.4}[CuCo V2.1] Importación de Tablas Principales}{19}{subsubsection.5.1.4}%
 \contentsline {subsubsection}{\numberline {5.1.5}[CuCo V2.1] Importación SKA1 V2}{20}{subsubsection.5.1.5}%
-\contentsline {subsubsection}{\numberline {5.1.6}[CuCo V2.1] Importación SKB1 V2}{20}{subsubsection.5.1.6}%
+\contentsline {subsubsection}{\numberline {5.1.6}[CuCo V2.1] Importación SKB1 V2}{21}{subsubsection.5.1.6}%
 \contentsline {subsubsection}{\numberline {5.1.7}[CuCo V2.1] Creación}{21}{subsubsection.5.1.7}%
 \contentsline {subsubsection}{\numberline {5.1.8}[CuCo V2.1] Modificación}{28}{subsubsection.5.1.8}%
 \contentsline {subsubsection}{\numberline {5.1.9}[CuCo V2.1] Creación}{36}{subsubsection.5.1.9}%
 \contentsline {subsubsection}{\numberline {5.1.10}[CuCo V2.1] Modificación Multimandante}{39}{subsubsection.5.1.10}%
 \contentsline {subsubsection}{\numberline {5.1.11}[CuCo V2.1] Ampliación de Cuenta}{43}{subsubsection.5.1.11}%
-\contentsline {subsubsection}{\numberline {5.1.12}[CuCo V2.1] Modificación Sociedad Simple}{48}{subsubsection.5.1.12}%
+\contentsline {subsubsection}{\numberline {5.1.12}[CuCo V2.1] Modificación Sociedad Simple}{49}{subsubsection.5.1.12}%
 \contentsline {subsubsection}{\numberline {5.1.13}[CuCo V2.1] Modificación Multisociedad}{53}{subsubsection.5.1.13}%
-\contentsline {subsubsection}{\numberline {5.1.14}[CuCo V2.1] Carga Masiva - Nivel PUC}{58}{subsubsection.5.1.14}%
+\contentsline {subsubsection}{\numberline {5.1.14}[CuCo V2.1] Carga Masiva - Nivel PUC}{59}{subsubsection.5.1.14}%
 \contentsline {paragraph}{[CuCo - Masivo - V2.1] Creación PUC}{61}{paragraph*.1}%
 \contentsline {paragraph}{[CuCo - Masivo - V2.1] Modificación PUC}{62}{paragraph*.2}%
 \contentsline {subsubsection}{\numberline {5.1.15}[CuCo V2.1] Carga Masiva - Nivel Sociedad}{63}{subsubsection.5.1.15}%

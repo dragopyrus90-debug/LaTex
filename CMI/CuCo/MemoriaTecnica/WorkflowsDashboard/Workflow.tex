@@ -36,21 +36,29 @@ Workflow que utiliza el flujo de trabajo de importación genérico descrito ante
     \caption{Workflow: Catálogos - Importación de Data Lake – Maestro.}
 \end{figure}
 
-\begin{table}[h]
+A continuación, se muestran los catálogos actualizados con la ejecución del proceso en cuestión.
+
+\begin{table}[H]
     \centering
-    \begin{tabular}{|l|l|}
+    \begin{tabularx}{\textwidth}{|l|X|}
         \hline
-        Nodo de Workflow & Tabla Destino \\
+        \textbf{Nodo de Workflow} & \textbf{Tabla Destino} \\
         \hline
-        Import T012T & Importación de información para el catálogo maestro de nombres de cuentas bancarias internas. \\   
+        Import T012T &
+        Importación de información para el catálogo maestro de nombres de cuentas bancarias internas. \\
         \hline
-        Import T036T & Importación de información para el catálogo maestro de textos de nivel de planificación. \\  
+        Import T036T &
+        Importación de información para el catálogo maestro de textos de nivel de planificación. \\
         \hline
-        Import T077S & Importación de información para el catálogo maestro de grupos de cuentas. \\  
+        Import T077S &
+        Importación de información para el catálogo maestro de grupos de cuentas. \\
         \hline
-        Import T004G & Importación de información para el catálogo maestro de grupos de status de campo. \\
+        Import T004G &
+        Importación de información para el catálogo maestro de grupos de status de campo. \\
         \hline
-    \end{tabular}
+    \end{tabularx}
+    \caption{Catálogos afectados por el workflow: Catálogos – Importación de Data Lake – Maestro.}
+    \label{tab:nodosWorkflowCatalogos}
 \end{table}
 
 \subsubsection{[CuCo V2.1] Importación de Tablas Principales}
@@ -63,21 +71,29 @@ Workflow que utiliza el flujo de trabajo de importación genérico descrito ante
     \caption{Workflow: [CuCo V2.1] Importación de Tablas Principales.}
 \end{figure}
 
+Cada uno de los nodos ejecuta un subflujo que realiza las importaciones correspondientes de cada tabla afectada.
+
 \begin{table}[H]
     \centering
-    \begin{tabular}{|l|l|}
+    \begin{tabularx}{\textwidth}{|l|X|}
         \hline
-        Nodo de Workflow & Tabla Destino \\
+        \textbf{Nodo de Workflow} & \textbf{Tabla Destino} \\
         \hline
-        Importación SKB1 Principal & Importación de datos para la tabla de Cuenta Maestra (Sociedad). \\   
+        Importación SKB1 Principal &
+        Ejecuta el flujo: [CuCo V2.1] Importación SKB1 V2.. \\
         \hline
-        Importación SKA1 Principal & Ejecuta el flujo: [CuCo V2.1] Importación SKA1 V2. \\  
+        Importación SKA1 Principal &
+        Ejecuta el flujo: [CuCo V2.1] Importación SKA1 V2. \\
         \hline
-        Importación SKAT & Importación de datos para la tabla SKAT del espacio de datos de calidad. \\  
+        Importación SKAT &
+        Importación de datos para la tabla SKAT del espacio de datos de calidad. \\
         \hline
-        Obtén país de sociedad & Proceso auxiliar para obtener el país relacionado con cada sociedad. \\
+        Obtén país de sociedad &
+        Proceso auxiliar para obtener el país relacionado con cada sociedad. \\
         \hline
-    \end{tabular}
+    \end{tabularx}
+    \caption{Nodos afectados en cada subflujo del proceso.}
+    \label{tab:nodosWorkflowSKB1}
 \end{table}
 
 \subsubsection{[CuCo V2.1] Importación SKA1 V2}
@@ -87,8 +103,10 @@ Workflow encargado de importar los datos de SKA1 de los diferentes mandantes y c
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF16.png}
-    \caption{Workflow: [CuCo V2.1] Importación SKA1 V2}
+    \caption{Workflow: [CuCo V2.1] Importación SKA1 V2.}
 \end{figure}
+
+Flujo que consiste en importar la información en un espacio de aterrizaje de datos, actualizar los registros con la información más reciente y, finalmente, insertar los nuevos registros que aún no se encuentran en EBX.
 
 \begin{table}[H]
     \centering
@@ -106,7 +124,7 @@ Workflow encargado de importar los datos de SKA1 de los diferentes mandantes y c
         Inserta las cuentas que se crearon en el Data Lake y que aún no existen en EBX. \\
         \hline
     \end{tabularx}
-    \caption{Descripción de los nodos del workflow}
+    \caption{Pasos efectuados durante el proceso de importación.}
     \label{tab:nodosWorkflow}
 \end{table}
 
@@ -118,8 +136,10 @@ Workflow encargado de importar los datos de SKB1 de los diferentes mandantes y c
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/SKB1.png}
-    \caption{Workflow: [CuCo V2.1] Importación SKB1 V2}
+    \caption{Workflow: [CuCo V2.1] Importación SKB1 V2.}
 \end{figure}
+
+Flujo que consiste en importar la información en un espacio de aterrizaje de datos, actualizar los registros con la información más reciente y, finalmente, insertar los nuevos registros que aún no se encuentran en EBX.
 
 \begin{table}[H]
     \centering
@@ -137,7 +157,7 @@ Workflow encargado de importar los datos de SKB1 de los diferentes mandantes y c
         Inserta las cuentas que se crearon en el Data Lake y que aún no existen en EBX. \\
         \hline
     \end{tabularx}
-    \caption{Descripción de los nodos del workflow SKB1}
+    \caption{Pasos efectuados durante el proceso de importación.}
     \label{tab:nodosWorkflowSKB1}
 \end{table}
 
@@ -228,7 +248,7 @@ Flujo de trabajo que ejecuta las reglas de calidad desarrolladas. Se ejecuta de 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/ImgWF/WF13.png}
-    \caption{Workflow: Reglas de BackEnd V2}
+    \caption{Workflow: Reglas de BackEnd V2.}
 \end{figure}
 
 \begin{quote}

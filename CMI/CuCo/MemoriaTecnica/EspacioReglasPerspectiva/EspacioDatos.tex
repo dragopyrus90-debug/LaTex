@@ -1,17 +1,17 @@
 \section{Espacio de datos}
 
-Los espacios de datos son contenedores que aíslan las diferentes versiones de la información de los conjuntos de datos. Para el área de Finanzas se han construido los siguientes espacios de datos (``dataspaces''):
+Los espacios de datos son contenedores que aíslan las diferentes versiones de la información de los conjuntos de datos. Para el área de Finanzas se han construido los siguientes espacios de datos \textbf{(dataspaces)}:
 
 \begin{enumerate}
-    \item [CA] Catálogos Maestros. Espacio que aloja los catálogos maestros dentro de CMI.
+    \item {[CA]} Catálogos Maestros. Espacio que aloja los catálogos maestros dentro de CMI.
 
-    \item [CuCo] Cuentas Contables – Landing V2. Espacio de aterrizaje de los datos.
+    \item {[CuCo]} Cuentas Contables – Landing V2. Espacio de aterrizaje de los datos.
     
-    \item [CuCo] Cuentas Contables V2. Espacio que contiene los datos relevantes de las Cuentas Contables.
+    \item {[CuCo]} Cuentas Contables V2. Espacio que contiene los datos relevantes de las Cuentas Contables.
     
-    \item [CuCo] Cuentas Contables – Calidad V2. Espacio destinado a la aplicación de las reglas de calidad.
+    \item {[CuCo]} Cuentas Contables – Calidad V2. Espacio destinado a la aplicación de las reglas de calidad.
     
-    \item [CA] Customized Administration. Espacio donde se configuran las solicitudes para el proceso de integración.
+    \item {[CA]} Customized Administration. Espacio donde se configuran las solicitudes para el proceso de integración.
     
     \item Histórico. Espacio donde se aloja el historial de los datos, además de contener el proceso de aprobación masiva, según corresponda.
 \end{enumerate}
@@ -19,9 +19,9 @@ Los espacios de datos son contenedores que aíslan las diferentes versiones de l
 
 \section{Reglas de Calidad}
 
-En este apartado se describen, de manera funcional, las reglas de calidad para el proceso de Cuentas Contables, las cuales se trabajaron con el equipo funcional de CMI. Estas son:
+En este apartado se describen, de manera funcional, las reglas de calidad para el proceso de Cuentas Contables, las cuales se trabajaron con el equipo funcional de CMI. Éstas son:
 
-\begin{itemize}
+\begin{enumerate}
     \item \textbf{Correcta longitud y formato de una cuenta contable}
     
     Una cuenta contable debe tener una longitud y un formato determinados para considerarse válida, por lo que se realizan las validaciones correspondientes.
@@ -46,7 +46,7 @@ En este apartado se describen, de manera funcional, las reglas de calidad para e
     
     Se verifica que las banderas correspondientes se encuentren desactivadas para considerar una cuenta como activa.
 
-\end{itemize}
+\end{enumerate}
 
 
 \section{Perspectivas de datos}
@@ -56,7 +56,7 @@ La perspectiva está asignada por roles o usuarios, y únicamente estos pueden t
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{EspacioReglasPerspectiva/ImgPerspectiva/PD01.png}
-    \caption{Ejemplo de perspectiva de CuCo}
+    \caption{Ejemplo de perspectiva de CuCo.}
 \end{figure}
 
 Para cambiar de perspectiva, es necesario seleccionar el acceso a perspectivas activas, el cual despliega una lista de las perspectivas disponibles para el usuario. Al hacer clic en una de ellas, se redirige automáticamente a la perspectiva elegida.
@@ -136,12 +136,12 @@ Para cambiar de perspectiva, es necesario seleccionar el acceso a perspectivas a
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{EspacioReglasPerspectiva/ImgPerspectiva/PD02.png}
-    \caption{Vista inicial al acceder a TIBCO EBX}
+    \caption{Vista inicial al acceder a TIBCO EBX.}
 \end{figure}
 
 Si el usuario cuenta con los permisos necesarios, al hacer clic sobre el apartado de perspectivas, podrá visualizar el acceso a otras perspectivas.
 
-En este caso, se hace referencia a la perspectiva avanzada, la cual tiene el nombre \textbf{``Advanced Perspective''} si la herramienta se encuentra en inglés; si se encuentra en español, se denomina \textbf{``Perspectiva Avanzada''}.
+En este caso, se hace referencia a la perspectiva avanzada, la cual tiene el nombre \textbf{Advanced Perspective} si la herramienta se encuentra en inglés; si se encuentra en español, se denomina \textbf{Perspectiva Avanzada}.
 
 Al hacer clic sobre este acceso, se redirecciona al usuario a la vista de administrador. Se puede confirmar el acceso a este apartado al visualizar los íconos señalados en la siguiente imagen.
 

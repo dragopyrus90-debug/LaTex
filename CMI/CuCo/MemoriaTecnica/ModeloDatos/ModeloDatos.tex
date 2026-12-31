@@ -2,7 +2,7 @@
 
 Un modelo de datos tiene el propósito de proporcionar el detalle de la definición de la estructura de la información que será gestionada en el repositorio, en términos de tipos de datos, relaciones y organización. Para el proceso de Finanzas (Cuentas Contables), se construyeron los siguientes modelos de datos:
 
-\subsection{[CuCo] Cuentas Contables}
+\subsection{[CuCo] Cuentas Contables V2}
 
 Modelo que contiene la información de las cuentas contables creadas. Dentro del modelo se encuentran definidas 14 tablas/entidades:
 
@@ -53,7 +53,7 @@ Modelo que contiene la información de las cuentas contables creadas. Dentro del
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{ModeloDatos/ImagenesModelosDatos/CuentasContablesNuevo.png}
-    \caption{Diagrama del modelo de datos de Cuentas Contables}
+    \caption{Diagrama del modelo de datos de Cuentas Contables.}
 \end{figure}%
 
 \begin{quote}
@@ -127,7 +127,7 @@ Dentro del proceso de carga masiva se hace uso de la entidad/tabla \textbf{WFMas
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{ModeloDatos/ImagenesModelosDatos/CustomizedAdministration.png}
-    \caption{Diagrama del modelo de datos del catálogo de Customized Administration}
+    \caption{Diagrama del modelo de datos del catálogo de Customized Administration.}
 \end{figure}
 
 \begin{quote}
@@ -161,7 +161,7 @@ Contiene distintas tablas que se utilizan como punto de referencia de la informa
 
     \item Indicadores de impuesto por mandante: Catálogo de distribución asociado al campo ``Categoría fiscal en el maestro de cuentas'', en los procesos a nivel Sociedad.
 
-    \item Cuentas Asociadas: Catálogo de distribución asociado al campo ``La cuenta es cuenta asociada'', en los procesos a nivel Sociedad.
+    \item Cuentas Asociadas: Catálogo de distribución asociado al campo \textbf{La cuenta es cuenta asociada}, en los procesos a nivel Sociedad.
 
     \item Nivel Cuentas:
     \begin{enumerate}
@@ -184,13 +184,13 @@ Contiene distintas tablas que se utilizan como punto de referencia de la informa
         Catálogo funcional que contiene la información del sexto nivel de una cuenta contable. Este nivel depende del quinto. Además, contiene la descripción de la cuenta y la cuenta alternativa.
     \end{enumerate}
 
-    \item Masterización Catálogos - Grupo Status de Campo: Catálogo unificado de todos los grupos de status de campo para los procesos a nivel Sociedad.
+    \item Masterización Catálogos - Grupo Status de Campo: Catálogo unificado de todos los grupos de estatus de campo para los procesos a nivel Sociedad.
 \end{enumerate}
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{ModeloDatos/ImagenesModelosDatos/CatalogosMaestros(2).png}
-    \caption{Diagrama del modelo de datos de catálogos maestros con respecto a cuentas contables}
+    \caption{Diagrama del modelo de datos de catálogos maestros con respecto a cuentas contables.}
 \end{figure}
 
 \begin{quote}
@@ -224,7 +224,7 @@ Modelo diseñado para llevar un historial de los datos y de su ciclo de vida.
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{ModeloDatos/ImagenesModelosDatos/TablasHistorico.png}
-    \caption{Diagrama del modelo de datos de Histórico}
+    \caption{Diagrama del modelo de datos de Histórico.}
 \end{figure}
 
 \begin{quote}
@@ -259,7 +259,7 @@ Modelo encargado de administrar el proceso de cargas masivas.
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{ModeloDatos/ImagenesModelosDatos/CECO_MASIVO_T.png}
-    \caption{Diagrama del modelo de datos de Carga Masiva}
+    \caption{Diagrama del modelo de datos de Carga Masiva.}
 \end{figure}
 
 \begin{quote}

@@ -70,7 +70,7 @@ Como funcionalidad adicional, se cuenta con una desviación para el mandante 420
 \end{figure}
 
 \begin{itemize}
-    \item Validación Cusa: Condición para determinar si se debe ejecutar el proceso de LATAM o el de CUSA.
+    \item Validación CUSA: Condición para determinar si se debe ejecutar el proceso de LATAM o el de CUSA.
     \item Modificacion de estado: Proceso encargado de modificar el estado final del registro.
     \item Ingresar Cuenta maestra (Mandante): Proceso de inserción de datos en la tabla SKA1 dentro de EBX.
     \item Ingresar Cuenta maestra (Descripción): Proceso de inserción de datos en la tabla SKAT dentro de EBX.
@@ -124,18 +124,6 @@ Como funcionalidad adicional, se cuenta con una desviación para el mandante 420
 \end{itemize}
 
 \textit{Flujo CUSA}
-
-\begin{figure}[H] 
-    \centering 
-    \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/Creacion/Creacion/C01.png} 
-    \caption{Workflow: [CuCo V2.1] Creación - CUSA (Parte 1).} 
-\end{figure}
-
-\begin{itemize} 
-    \item Update Token: Se actualiza el token en las variables de cabecera de la solicitud de creación LATAM. 
-    \item Reemplazo de variables: Se reemplazan las variables en la query de ejecución de la solicitud. 
-    \item Envío SAP: Se genera la solicitud con la query configurada, enviando los campos relevantes para su creación. 
-\end{itemize}
 
 \begin{figure}[H] 
     \centering 

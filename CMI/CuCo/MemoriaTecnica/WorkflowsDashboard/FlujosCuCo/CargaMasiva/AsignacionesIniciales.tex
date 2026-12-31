@@ -1,18 +1,18 @@
 \subsubsection{[CuCo - Masivo - V2.1] Asignacion Inicial}
 \label{subsubsec:AsignacionInicial}
 
-Flujo de trabajo que ejecuta inicializa las precarga de datos en las tablas auxiliares de carga masiva.
+Flujo de trabajo que inicializa la precarga de datos en las tablas auxiliares de carga masiva.
 
 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgAsignacionesIniciales/1.png}
-    \caption{Workflow: [CuCo - Masivo - V2.1] Asignacion Inicial - Inicio}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Asignacion Inicial - Inicio.}
 \end{figure}
 
 \begin{itemize}
     \item Update CONTROL: Se actualiza tabla de control.
-    \item Proceso NIvel (PUC, Sociedad, CUSA): Valida el tipo de proceso masivo en ejecución.
+    \item Proceso Nivel (PUC, Sociedad, CUSA): Valida el tipo de proceso masivo en ejecución.
     \item Crear Historico: Se crean registros en su tabla historica corresponfiente al proceso en cuestion.
     \item Define Link tabla aprobación: Se define el link de tabla historica por tipo de proceso.
     \item Obtiene variable de TipoProcesoMensaje: De la tabla auxiliar de carga masiva de obtiene el campo en cuestion y se actualiza una variable de contexto.
@@ -22,7 +22,7 @@ Flujo de trabajo que ejecuta inicializa las precarga de datos en las tablas auxi
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.8\textwidth]{WorkflowsDashboard/FlujosCuCo/CargaMasiva/ImgAsignacionesIniciales/2.png}
-    \caption{Workflow: [CuCo - Masivo - V2.1] Asignacion Inicial - Fin}
+    \caption{Workflow: [CuCo - Masivo - V2.1] Asignacion Inicial - Fin.}
 \end{figure}
 
 \begin{itemize}
